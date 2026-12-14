@@ -1,0 +1,11 @@
+bucket,bike_model,hires,share_of_model_pct
+1: under 10 min,Classic,5590855,37.4
+1: under 10 min,E-bike,803516,26.5
+2: 10 to 20 min,Classic,5243324,35.1
+2: 10 to 20 min,E-bike,1238544,40.9
+3: 20 to 30 min,Classic,2387890,16.0
+3: 20 to 30 min,E-bike,591637,19.5
+4: 30 to 60 min,Classic,1431872,9.6
+4: 30 to 60 min,E-bike,342783,11.3
+5: over an hour,Classic,275909,1.8
+5: over an hour,E-bike,54191,1.8

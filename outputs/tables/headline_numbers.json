@@ -1,0 +1,22 @@
+{
+  "journeys_raw": 18111447,
+  "journeys_clean": 17960521,
+  "removed_pct": 0.83,
+  "max_month_diff_pct": 0.29,
+  "months_within_005": 18,
+  "months": 24,
+  "hires_y1": 8942763,
+  "hires_y2": 9017758,
+  "hires_change_pct": 0.8,
+  "ebike_share_y1": 15.0,
+  "ebike_share_y2": 18.7,
+  "ebike_change_pct": 25.3,
+  "classic_change_pct": -3.5,
+  "ebike_median_min": 15.4,
+  "classic_median_min": 12.9,
+  "ebike_share_first_month": 7.9,
+  "ebike_share_last_month": 19.4,
+  "peak_8am": 3101,
+  "peak_5pm": 2860,
+  "official_to": "2026-11-01"
+}

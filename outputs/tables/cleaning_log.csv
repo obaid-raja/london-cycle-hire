@@ -1,0 +1,6 @@
+rule,hires,pct_of_all
+kept,17960521,99.167
+re-docked within a minute,138421,0.764
+longer than 24 hours,12321,0.068
+no end station,184,0.001
+outside the period,3,0.0
