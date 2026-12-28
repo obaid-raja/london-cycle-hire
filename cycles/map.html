@@ -1,56 +1,181 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
 <title>London | Rush-hour bike flows</title>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
-*{box-sizing:border-box}body{margin:0;color:#132e44;background:#f5f6f2;font:15px/1.45 system-ui}
-main{display:grid;grid-template-columns:365px 1fr;height:100vh}aside{padding:24px;overflow:auto}
-h1{font-size:30px;line-height:1.08;margin:12px 0}small{letter-spacing:1px;font-weight:bold}
-button,input{font:inherit;padding:10px;border:1px solid #ced7da;background:white;color:inherit;border-radius:6px}
-button{cursor:pointer}button[aria-pressed=true]{background:#132e44;color:white}input,.row{width:100%;margin-top:6px}
-.row{text-align:left;display:flex;justify-content:space-between;gap:10px}.row:hover{background:#e7eeef}
-#map{background:#dbe5eb}footer{font-size:13px;margin-top:20px}
-@media(max-width:760px){main{display:flex;flex-direction:column-reverse}#map{height:45vh}aside{height:55vh;padding:16px}}
+*{box-sizing:border-box}
+body{margin:0;color:#162d42;background:#f7f8f6;font:15px/1.45 system-ui,sans-serif}
+main{display:grid;grid-template-columns:360px 1fr;height:100vh;height:100dvh}
+aside{padding:24px;overflow:auto;box-shadow:2px 0 14px #132e441a;z-index:1}
+h1{font-size:30px;line-height:1.08;margin:12px 0;letter-spacing:-1px}
+small{letter-spacing:1.4px;font-weight:750;color:#24615e}
+button,input{font:inherit;padding:10px;border:1px solid #ced7da;background:white;color:inherit;border-radius:8px}
+button{cursor:pointer}button:hover{background:#ebf2f4}
+button[aria-pressed=true]{background:#162d42;color:#fff;border-color:#162d42}
+input,.row{width:100%;margin-top:6px}
+.row{display:flex;text-align:left;justify-content:space-between;gap:10px;font-size:14px}
+.row.active{outline:2px solid #162d42;outline-offset:-2px}
+#count,footer{font-size:13px;color:#42596b}#count{margin:12px 0 4px}footer{margin-top:20px}
+.choices{display:flex;gap:6px}.choices button{flex:1;font-size:14px;font-weight:600}
+.legend{display:flex;gap:14px;font-size:14px;margin:15px 0 10px}
+#map{background:#edece6;position:relative;overflow:hidden;min-width:0}
+canvas{position:absolute;width:100%;height:100%;cursor:grab;touch-action:none}
+nav{position:absolute;right:12px;top:12px;display:flex;gap:4px}
+nav button,#details{box-shadow:0 2px 8px #102e441a}
+nav button{font-weight:650;min-width:40px;padding:8px 11px}
+#details{position:absolute;bottom:30px;left:12px;width:min(350px,calc(100% - 24px));background:white;border-radius:12px;padding:14px;font-size:14px}
+#details button{float:right;margin-left:6px;padding:2px 8px;font-size:18px}
+#details strong{display:block;font-size:16px}#details b{display:block;margin:6px 0}
+.credit{position:absolute;right:0;bottom:0;background:#ffffffdf;padding:3px 6px;font-size:11px;color:#304d62}
+@media(max-width:760px){main{display:flex;flex-direction:column-reverse}#map{height:46%}aside{height:54%;padding:16px}h1{font-size:24px}#details{padding:9px;font-size:12px}#details strong{font-size:14px}}
 </style>
 <main><aside><small>TfL / JUN 2024 – MAY 2026</small>
 <h1>Where do London’s bikes go?</h1>
-<p>Net bikes per weekday, ranked by the size of the imbalance. Larger circles show stronger flows.</p>
-<button id="am">07–10</button> <button id="pm">16–19</button>
-<p><b style="color:#b44316">● More departures</b> · <b style="color:#006c74">● More returns</b></p>
+<p>Stations ranked by net bike flow per weekday. Larger circles show stronger imbalances.</p>
+<div class="choices"><button id="am">07:00–10:00</button><button id="pm">16:00–19:00</button></div>
+<div class="legend"><b style="color:#af4117">● More departures</b><b style="color:#006c74">● More returns</b></div>
 <input id="search" type="search" placeholder="Find a docking station" aria-label="Find a docking station">
 <p id="count" aria-live="polite"></p><div id="list"></div>
 <footer>Powered by TfL Open Data. Net flow measures completed journeys. Actual bike and dock availability is unknown. Coordinates use the current station directory.</footer>
-</aside><div id="map" aria-label="Station flow map"></div></main>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</aside>
+<section id="map" aria-label="London station flow map">
+<canvas id="plot" aria-label="Drag to pan and scroll to zoom. Use the searchable list for station details."></canvas>
+<nav aria-label="Map controls"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="reset">Fit map</button></nav>
+<div id="details" hidden aria-live="polite"><button id="close" aria-label="Close details">×</button><strong id="name"></strong><b id="net"></b><span id="counts"></span></div>
+<a class="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a>
+</section></main>
 <script>
-const data=__DATA__, el=id=>document.getElementById(id);
-const map=window.L && L.map('map',{preferCanvas:true}).setView([51.51,-.12],12);
-if(map) L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
-else el('map').textContent='Connect to the internet and reload for map tiles. The station rankings work offline.';
-const layer=map && L.layerGroup().addTo(map);
-let peak='AM';
-function draw(){
-  el('am').setAttribute('aria-pressed',peak==='AM');
-  el('pm').setAttribute('aria-pressed',peak==='PM');
-  const rows=data.filter(r=>r.peak===peak && r.station.toLowerCase().includes(el('search').value.trim().toLowerCase()))
-    .sort((a,b)=>Math.abs(b.net_per_day)-Math.abs(a.net_per_day));
-  el('list').replaceChildren();
-  if(layer) layer.clearLayers();
-  el('count').textContent=rows.filter(r=>r.lat!=null).length+' of '+rows.length+' stations with coordinates';
-  for(const r of rows){
-    const n=r.net_per_day,color=n<0?'#b44316':n>0?'#006c74':'#667788';
-    const label=(n>0?'+':'')+n.toFixed(2);
-    const info=document.createElement('div');
-    info.textContent=r.station+' · '+label+' bikes per weekday · '+r.departures.toLocaleString()+' departures and '+r.arrivals.toLocaleString()+' returns over '+r.weekdays+' weekdays';
-    const row=document.createElement('button'), value=document.createElement('b');
-    row.className='row';row.textContent=r.station;value.textContent=label;value.style.color=color;
-    row.append(value);el('list').append(row);
-    if(map && r.lat!=null){
-      const marker=L.circleMarker([r.lat,r.lon],{radius:3+Math.sqrt(Math.abs(n))*1.6,color,weight:1,fillOpacity:.72}).bindPopup(info).addTo(layer);
-      row.onclick=()=>{map.setView(marker.getLatLng(),16);marker.openPopup()};
-    }else row.onclick=()=>{row.textContent=info.textContent+(r.lat==null?' · No coordinates':'')};
+const data=__DATA__, base=__BASEMAP__;
+const el=id=>document.getElementById(id), canvas=el('plot'), ctx=canvas.getContext('2d');
+const paths={};
+for(const key of ['parks','main','roads','river']) paths[key]=new Path2D(base[key]);
+for(const r of data) {
+  r.x=(r.lon+.12)*69300; r.y=(51.51-r.lat)*111200;
+  r.colour=r.net_per_day<0?'#b54111':r.net_per_day>0?'#006c74':'#637381';
+  r.label=(r.net_per_day>0?'+':'')+r.net_per_day.toFixed(2);
+}
+const all=data.filter(r=>r.lat!=null);
+let rows=[], dots=[], selected=null, peak='AM', w,h,cx,cy,scale,minimum,frame;
+function bounds(points){
+  const xs=points.map(r=>r.x),ys=points.map(r=>r.y);
+  return [Math.min(...xs),Math.max(...xs),Math.min(...ys),Math.max(...ys)];
+}
+const [left,right,topY,bottom]=bounds(all);
+function fit(){
+  const visible=rows.filter(r=>r.lat!=null);
+  const [l,r,t,b]=bounds(visible.length?visible:all);
+  cx=(l+r)/2;cy=(t+b)/2;
+  scale=Math.max(minimum,Math.min(.45,(w-50)/Math.max(1,r-l),(h-65)/Math.max(1,b-t)));
+  schedule();
+}
+function resize(){
+  w=canvas.clientWidth;h=canvas.clientHeight;
+  canvas.width=Math.round(w*devicePixelRatio);canvas.height=Math.round(h*devicePixelRatio);
+  minimum=Math.max(.001,Math.min((w-50)/(right-left),(h-65)/(bottom-topY)));
+  fit();
+}
+function schedule(){
+  cx=Math.min(right,Math.max(left,cx));cy=Math.min(bottom,Math.max(topY,cy));
+  if(!frame) frame=requestAnimationFrame(render);
+}
+function render(){
+  frame=null;
+  ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+  ctx.clearRect(0,0,w,h);
+  ctx.save();ctx.translate(w/2,h/2);ctx.scale(scale,scale);ctx.translate(-cx,-cy);
+  ctx.fillStyle='#c5dfc6';ctx.fill(paths.parks);
+  ctx.lineCap='round';ctx.lineJoin='round';
+  for(const [key,colour,width] of [['roads','#fff',Math.max(.85/scale,10)],['main','#fff',Math.max(1.65/scale,18)],['river','#89c5df',210]]){
+    ctx.strokeStyle=colour;ctx.lineWidth=width;ctx.stroke(paths[key]);
+  }
+  ctx.restore();
+  dots=[];
+  for(let i=rows.length-1;i>=0;i--){
+    const r=rows[i];if(r.lat==null)continue;
+    const x=w/2+(r.x-cx)*scale,y=h/2+(r.y-cy)*scale;
+    if(x< -40||y< -40||x>w+40||y>h+40)continue;
+    const radius=Math.min(6,2+scale*16)+Math.sqrt(Math.abs(r.net_per_day))*Math.min(1.65,Math.sqrt(scale)*5);
+    dots.push({x,y,radius,r});
+    ctx.beginPath();ctx.arc(x,y,radius,0,Math.PI*2);
+    ctx.fillStyle=r.colour+'c9';ctx.fill();ctx.strokeStyle='#ffffffcc';ctx.lineWidth=.8;ctx.stroke();
+  }
+  const taken=[];
+  ctx.font='600 '+(w<550?10:12)+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';
+  for(const [mx,my,name] of base.labels){
+    const x=w/2+(mx-cx)*scale,y=h/2+(my-cy)*scale;
+    if(y<14||y>h-24||x<0||x>w)continue;
+    const half=ctx.measureText(name).width/2;
+    if(x<half||x>w-half||taken.some(p=>Math.abs(p.y-y)<32&&Math.abs(p.x-x)<half+p.half+22)) continue;
+    if(dots.some(d=>d.radius>7&&Math.abs(d.x-x)<half+d.radius&&Math.abs(d.y-y)<d.radius+6))continue;
+    taken.push({x,y,half});ctx.lineWidth=3;ctx.strokeStyle='#fafaf5ee';ctx.strokeText(name,x,y);
+    ctx.fillStyle='#3d5262';ctx.fillText(name,x,y);
+  }
+  const mark=dots.find(d=>d.r===selected);
+  if(mark){
+    ctx.beginPath();ctx.arc(mark.x,mark.y,mark.radius+3,0,Math.PI*2);
+    ctx.lineWidth=2.5;ctx.strokeStyle='#142c44';ctx.stroke();
   }
 }
-for(const id of ['am','pm']) el(id).onclick=()=>{peak=id.toUpperCase();if(map)map.setView([51.51,-.12],12);draw()};
-el('search').oninput=draw;draw();
+function select(r){
+  selected=r;
+  document.querySelector('.row.active')?.classList.remove('active');
+  el('details').hidden=!r;
+  if(r){
+    el('row-'+r.station_id).classList.add('active');
+    el('name').textContent=r.station;
+    el('net').textContent=r.label+' bikes per weekday · '+peak;
+    el('net').style.color=r.colour;
+    el('counts').textContent=r.departures.toLocaleString('en-GB')+' departures and '+r.arrivals.toLocaleString('en-GB')+' returns over '+r.weekdays+' weekdays.'+(r.lat==null?' No coordinates available.':'');
+    if(r.lat!=null){cx=r.x;cy=r.y;scale=Math.max(.4,scale)}
+  }
+  schedule();
+}
+function update(){
+  el('am').setAttribute('aria-pressed',peak==='AM');el('pm').setAttribute('aria-pressed',peak==='PM');
+  const term=el('search').value.trim().toLowerCase();
+  rows=data.filter(r=>r.peak===peak&&r.station.toLowerCase().includes(term)).sort((a,b)=>Math.abs(b.net_per_day)-Math.abs(a.net_per_day));
+  el('list').replaceChildren();
+  el('count').textContent=rows.length?rows.filter(r=>r.lat!=null).length+' of '+rows.length+' stations mapped':'No matching stations';
+  for(const r of rows){
+    const row=document.createElement('button'),value=document.createElement('b');
+    row.className='row';row.id='row-'+r.station_id;row.textContent=r.station;value.textContent=r.label;value.style.color=r.colour;
+    row.append(value);el('list').append(row);row.onclick=()=>select(r);
+  }
+  select(null);fit();
+}
+function zoom(factor,x=w/2,y=h/2){
+  const next=Math.max(minimum,Math.min(1.6,scale*factor));
+  cx+=(x-w/2)*(1/scale-1/next);cy+=(y-h/2)*(1/scale-1/next);scale=next;schedule();
+}
+let drag=null;
+canvas.onpointerdown=e=>{
+  canvas.setPointerCapture(e.pointerId);
+  drag={x:e.clientX,y:e.clientY,cx,cy};canvas.style.cursor='grabbing';
+};
+function hit(x,y){
+  let best=null,distance=Infinity;
+  for(const d of dots){
+    const delta=Math.hypot(x-d.x,y-d.y);
+    if(delta<=Math.max(6,d.radius)&&delta<distance){best=d.r;distance=delta}
+  }
+  return best;
+}
+canvas.onpointermove=e=>{
+  if(drag){
+    cx=drag.cx-(e.clientX-drag.x)/scale;cy=drag.cy-(e.clientY-drag.y)/scale;schedule();
+  }else{
+    const r=hit(e.offsetX,e.offsetY);
+    canvas.style.cursor=r?'pointer':'grab';canvas.title=r?r.station+' · '+r.label:'';
+  }
+};
+canvas.onpointerup=e=>{
+  if(drag&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<4)select(hit(e.offsetX,e.offsetY));
+  drag=null;canvas.style.cursor='grab';
+};
+canvas.onpointercancel=()=>{drag=null};
+canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0015),e.offsetX,e.offsetY)},{passive:false});
+el('plus').onclick=()=>zoom(1.6);el('minus').onclick=()=>zoom(1/1.6);
+el('reset').onclick=()=>{select(null);fit()};el('close').onclick=()=>select(null);
+for(const id of ['am','pm'])el(id).onclick=()=>{peak=id.toUpperCase();update()};
+el('search').oninput=update;resize();update();new ResizeObserver(resize).observe(canvas);
 </script></html>

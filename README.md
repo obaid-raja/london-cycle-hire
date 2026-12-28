@@ -8,7 +8,9 @@
 ![Data](https://img.shields.io/badge/Data-TfL_Open_Data-0f9d8a)
 ![Rows](https://img.shields.io/badge/Journeys-18.1_million-7c4dff)
 
-**[Interactive station map](outputs/map.html)** · Select **Download raw file** on GitHub and open the saved HTML file in a browser. Switch peaks, search by station or select a circle. Map tiles and Leaflet require an internet connection. The ranked list works offline.
+**[Interactive station map](outputs/map.html)** · Select **Download raw file** on GitHub and open the saved HTML file in a browser. The map and rankings work offline. Switch between morning and evening, search for a station or select a circle to see its totals.
+
+[![Morning bike flows across London, with net departures in orange and returns in teal](outputs/figures/station-map.png)](outputs/map.html)
 
 ## At a glance
 
@@ -100,6 +102,8 @@ pip install pytest && pytest      # tests: date formats, cleaning rules, hourly 
 ---
 
 Data: Powered by TfL Open Data ([cycle hire usage statistics](https://cycling.data.tfl.gov.uk/)). Official daily hire counts: Transport for London via the [London Datastore](https://data.london.gov.uk/dataset/number-bicycle-hires), Open Government Licence.
-Station coordinates from [TfL BikePoint](https://api.tfl.gov.uk/BikePoint). Daily weather from [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aggregated for London local days. Map by Leaflet with © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+Station coordinates from [TfL BikePoint](https://api.tfl.gov.uk/BikePoint). Daily weather from [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aggregated for London local days.
+
+Offline map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The [London extract](data/london.json) is available under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/). It includes major roads, parks, neighbourhood labels and the Thames centreline, drawn at a schematic width. To rebuild it, export the Overpass query in [cycles/basemap.py](cycles/basemap.py) as raw JSON and run `python -m cycles.basemap extract.json` before running the SQL pipeline.
 
 Built by **Obaid Ullah Masood Raja** · [LinkedIn](https://www.linkedin.com/in/raja-obaid) · [More projects](https://github.com/obaid-raja)
