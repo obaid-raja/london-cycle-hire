@@ -1,15 +1,14 @@
-# London's Bike Share: Who Rides, When, and Where the Bikes Run Out
+# London's Bike Share: When People Ride and Where Bikes Accumulate
 
-**Every Santander Cycles hire in London from June 2024 to May 2026, 18.1 million journeys, analysed in SQL. How is demand changing, are e-bikes replacing classic bikes, and which docking stations run empty at rush hour?**
+**Every Santander Cycles hire in London from June 2024 to May 2026, 18.1 million journeys, analysed in SQL. How is demand changing, are e-bikes replacing classic bikes, and where do departures most outweigh returns at rush hour?**
 
 [![tests](https://github.com/obaid-raja/london-cycle-hire/actions/workflows/tests.yml/badge.svg)](https://github.com/obaid-raja/london-cycle-hire/actions/workflows/tests.yml)
 ![SQL](https://img.shields.io/badge/SQL-DuckDB-FFF000?logo=duckdb&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Data](https://img.shields.io/badge/Data-TfL_Open_Data-0f9d8a)
 ![Rows](https://img.shields.io/badge/Journeys-18.1_million-7c4dff)
-![Status](https://img.shields.io/badge/Status-in_progress-E97627)
 
-> **Work in progress.** Done so far: downloading and cleaning two years of journey files, reconciling them with TfL's official hire counts, and the demand and e-bike analysis. Next: which docking stations empty and fill at rush hour (the rebalancing problem), the effect of weather, and an interactive map.
+**[Interactive station map](outputs/map.html)** · Select **Download raw file** on GitHub and open the saved HTML file in a browser. Switch peaks, search by station or select a circle. Map tiles and Leaflet require an internet connection. The ranked list works offline.
 
 ## At a glance
 
@@ -21,7 +20,7 @@
 
 Bike share only works if there is a bike at the station when someone wants one, and a free dock where they want to leave it. That depends on when and where people ride, and on what they ride. TfL publishes every hire: start and end station, time, bike, bike type and duration. Two years of it is 18 million rows.
 
-## Findings so far
+## Findings
 
 **1. Demand is flat, but the mix is changing fast.** Hires rose just **0.8%**, from 8.94 million (June 2024 to May 2025) to 9.02 million (June 2025 to May 2026). Within that, **e-bike hires rose 25% and classic hires fell 3.5%**. E-bikes went from 8% of hires in June 2024 to 18% by early 2025, and have edged up to 19% since. The extra 341,000 e-bike hires were largely offset by 266,000 fewer classic hires.
 
@@ -34,6 +33,19 @@ Bike share only works if there is a bike at the station when someone wants one, 
 **3. E-bike trips are longer.** The median e-bike hire lasts **15.4 minutes**, against 12.9 for a classic bike. Only 26% of e-bike hires are under 10 minutes, against 37% of classic hires, and 41% last 10 to 20 minutes. Because e-bikes are also faster, the longer hires suggest they are used for longer journeys, not just to save effort on the same ones.
 
 ![Trip length by bike type](outputs/figures/3_trip_length.png)
+
+**4. Waterloo reverses direction at rush hour.** At Waterloo Station 3 an average of **149 more bikes left than arrived** from 07:00 to 10:00 on weekdays. From 16:00 to 19:00, **148 more arrived than left**. Queen Street 1 in Bank gained 68 bikes each morning. Prioritise bike supply at Waterloo and free docks in Bank before the morning peak. Check live inventory before moving bikes.
+
+[Station flows](outputs/tables/station_flows.csv) count starts and ends independently across 520 weekdays, including holidays and zero-activity days. Terminal numbers are padded to six digits. The current TfL directory locates 788 of 829 historical IDs. Closures and station moves can affect comparisons. The data cannot tell us when a station was empty or full, how many hires were lost, or how operators redistributed bikes.
+
+**5. Wet weekends showed a larger drop in hires.** On each day with at least 1 mm of precipitation, I compared hires with the mean for days below 1 mm in the same calendar month and year, separating weekdays and weekends.
+
+| Wet days | Mean hires | Matched dry mean | Difference |
+|---|---:|---:|---:|
+| 168 weekdays | 24,020 | 27,188 | −11.7% |
+| 71 weekend days | 17,119 | 20,198 | −15.2% |
+
+Each wet day has equal weight. [Daily weather and hires](outputs/tables/weather.csv) cover all 730 days. Central London weather is a proxy for the network. Temperature, holidays and events may also explain differences, so this comparison cannot establish causation.
 
 ## The SQL
 
@@ -49,6 +61,8 @@ All analysis is in [`sql/`](sql/), run in order by [`run_sql.py`](run_sql.py) on
 | [`06_year_on_year.sql`](sql/06_year_on_year.sql) | First year against second, by bike type | `CASE` periods, `FILTER` aggregates |
 | [`07_hourly_profile.sql`](sql/07_hourly_profile.sql) | When do people ride? | count per day and hour, then average over days of each type |
 | [`08_trip_length.sql`](sql/08_trip_length.sql) | How long are hires, by bike type? | `CASE` buckets, window `sum() OVER (PARTITION BY ...)` |
+| [09_station_flows.sql](sql/09_station_flows.sql) | Where do bikes accumulate? | UNION ALL of endpoints, peak aggregation, terminal join |
+| [10_weather.sql](sql/10_weather.sql) | How do wet days compare? | Daily join and filtered window average |
 
 ## How I built it
 
@@ -76,6 +90,7 @@ python -m venv .venv
 .venv\Scripts\activate            # Windows  (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
 python run_sql.py --download      # download two years of TfL files (about 3 GB of CSV, stored as 290 MB of Parquet)
+python -m cycles.context          # optional refresh of bundled station and weather snapshots before rerunning SQL
 python run_sql.py                 # re-run the SQL on files already downloaded
 pip install pytest && pytest      # tests: date formats, cleaning rules, hourly averages, TfL reconciliation, every query runs
 ```
@@ -85,4 +100,6 @@ pip install pytest && pytest      # tests: date formats, cleaning rules, hourly 
 ---
 
 Data: Powered by TfL Open Data ([cycle hire usage statistics](https://cycling.data.tfl.gov.uk/)). Official daily hire counts: Transport for London via the [London Datastore](https://data.london.gov.uk/dataset/number-bicycle-hires), Open Government Licence.
+Station coordinates from [TfL BikePoint](https://api.tfl.gov.uk/BikePoint). Daily weather from [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aggregated for London local days. Map by Leaflet with © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 Built by **Obaid Ullah Masood Raja** · [LinkedIn](https://www.linkedin.com/in/raja-obaid) · [More projects](https://github.com/obaid-raja)

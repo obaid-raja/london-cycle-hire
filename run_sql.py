@@ -8,6 +8,7 @@ Every number comes from a .sql file in sql/. Python only runs the files, saves t
 import argparse
 import json
 
+from cycles.map import build as build_map
 from cycles import data, db, figures as G
 
 OUT = db.ROOT / "outputs"
@@ -37,6 +38,7 @@ def main():
         res[f[3:-4]] = db.run_file(con, f)
         res[f[3:-4]].to_csv(TABLES / f"{f[3:-4]}.csv", index=False)
     con.close()
+    build_map(res["station_flows"])
 
     rec, clean, mon = res["reconciliation"], res["cleaning_log"].set_index("rule"), res["monthly"]
     yoy = res["year_on_year"].set_index("period")

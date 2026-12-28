@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>London | Rush-hour bike flows</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#132e44;background:#f5f6f2;font:15px/1.45 system-ui}
+main{display:grid;grid-template-columns:365px 1fr;height:100vh}aside{padding:24px;overflow:auto}
+h1{font-size:30px;line-height:1.08;margin:12px 0}small{letter-spacing:1px;font-weight:bold}
+button,input{font:inherit;padding:10px;border:1px solid #ced7da;background:white;color:inherit;border-radius:6px}
+button{cursor:pointer}button[aria-pressed=true]{background:#132e44;color:white}input,.row{width:100%;margin-top:6px}
+.row{text-align:left;display:flex;justify-content:space-between;gap:10px}.row:hover{background:#e7eeef}
+#map{background:#dbe5eb}footer{font-size:13px;margin-top:20px}
+@media(max-width:760px){main{display:flex;flex-direction:column-reverse}#map{height:45vh}aside{height:55vh;padding:16px}}
+</style>
+<main><aside><small>TfL / JUN 2024 – MAY 2026</small>
+<h1>Where do London’s bikes go?</h1>
+<p>Net bikes per weekday, ranked by the size of the imbalance. Larger circles show stronger flows.</p>
+<button id="am">07–10</button> <button id="pm">16–19</button>
+<p><b style="color:#b44316">● More departures</b> · <b style="color:#006c74">● More returns</b></p>
+<input id="search" type="search" placeholder="Find a docking station" aria-label="Find a docking station">
+<p id="count" aria-live="polite"></p><div id="list"></div>
+<footer>Powered by TfL Open Data. Net flow measures completed journeys. Actual bike and dock availability is unknown. Coordinates use the current station directory.</footer>
+</aside><div id="map" aria-label="Station flow map"></div></main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id);
+const map=window.L && L.map('map',{preferCanvas:true}).setView([51.51,-.12],12);
+if(map) L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+else el('map').textContent='Connect to the internet and reload for map tiles. The station rankings work offline.';
+const layer=map && L.layerGroup().addTo(map);
+let peak='AM';
+function draw(){
+  el('am').setAttribute('aria-pressed',peak==='AM');
+  el('pm').setAttribute('aria-pressed',peak==='PM');
+  const rows=data.filter(r=>r.peak===peak && r.station.toLowerCase().includes(el('search').value.trim().toLowerCase()))
+    .sort((a,b)=>Math.abs(b.net_per_day)-Math.abs(a.net_per_day));
+  el('list').replaceChildren();
+  if(layer) layer.clearLayers();
+  el('count').textContent=rows.filter(r=>r.lat!=null).length+' of '+rows.length+' stations with coordinates';
+  for(const r of rows){
+    const n=r.net_per_day,color=n<0?'#b44316':n>0?'#006c74':'#667788';
+    const label=(n>0?'+':'')+n.toFixed(2);
+    const info=document.createElement('div');
+    info.textContent=r.station+' · '+label+' bikes per weekday · '+r.departures.toLocaleString()+' departures and '+r.arrivals.toLocaleString()+' returns over '+r.weekdays+' weekdays';
+    const row=document.createElement('button'), value=document.createElement('b');
+    row.className='row';row.textContent=r.station;value.textContent=label;value.style.color=color;
+    row.append(value);el('list').append(row);
+    if(map && r.lat!=null){
+      const marker=L.circleMarker([r.lat,r.lon],{radius:3+Math.sqrt(Math.abs(n))*1.6,color,weight:1,fillOpacity:.72}).bindPopup(info).addTo(layer);
+      row.onclick=()=>{map.setView(marker.getLatLng(),16);marker.openPopup()};
+    }else row.onclick=()=>{row.textContent=info.textContent+(r.lat==null?' · No coordinates':'')};
+  }
+}
+for(const id of ['am','pm']) el(id).onclick=()=>{peak=id.toUpperCase();if(map)map.setView([51.51,-.12],12);draw()};
+el('search').oninput=draw;draw();
+</script></html>

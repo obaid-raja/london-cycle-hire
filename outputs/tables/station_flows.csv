@@ -1,0 +1,1659 @@
+station_id,station,peak,departures,arrivals,weekdays,net_per_day,lat,lon
+001072,"Waterloo Station 3, Waterloo",AM,79041,1499,520,-149.12,51.503791,-0.112824
+002696,"Waterloo Station 1, Waterloo",AM,47123,8504,520,-74.27,51.504027,-0.113864
+001011,"Argyle Street, Kings Cross",AM,31362,6512,520,-47.79,51.529416,-0.123944
+002692,"Waterloo Station 2, Waterloo",AM,23864,898,520,-44.17,51.503919,-0.113426
+001035,"Boston Place, Marylebone",AM,18124,5680,520,-23.93,51.522511,-0.162298
+200246,"Eagle Wharf Road, Hoxton",AM,14927,3270,520,-22.42,51.53356,-0.09315
+001004,"Doric Way , Somers Town",AM,11222,2693,520,-16.4,51.528833,-0.13225
+001226,"Macclesfield Rd, St Lukes",AM,9782,1706,520,-15.53,51.529423,-0.097122
+200105,"Bonny Street, Camden Town",AM,9554,1593,520,-15.31,51.541603,-0.138853
+003423,"Maida Vale, Maida Vale",AM,9028,1144,520,-15.16,51.529857,-0.183486
+001017,"Great Dover Street, The Borough",AM,8612,757,520,-15.11,51.497382,-0.089446
+300252,"Canada Water Station, Rotherhithe",AM,9131,1440,520,-14.79,51.498439,-0.04915
+200137,"Caldwell Street, Stockwell",AM,8583,1101,520,-14.39,51.477839,-0.116493
+200077,"Vicarage Crescent, Battersea",AM,8735,1573,520,-13.77,51.472876,-0.176267
+200098,"Aintree Street, Fulham",AM,7802,720,520,-13.62,51.481021,-0.209973
+300050,"Walworth Square, Walworth",AM,8939,1940,520,-13.46,51.491327,-0.096518
+300225,"Normandy Road, Stockwell",AM,8007,1010,520,-13.46,51.473874,-0.11258
+001131,"Graham Street, Angel",AM,9134,2154,520,-13.42,51.532661,-0.099981
+200152,"Pitfield Street North,Hoxton",AM,11000,4063,520,-13.34,51.53558,-0.08249
+001093,"Kennington Cross, Kennington",AM,10348,3505,520,-13.16,51.48894,-0.111435
+001070,"Bricklayers Arms, Borough",AM,8283,1470,520,-13.1,51.495061,-0.085814
+200034,"Wapping Lane, Wapping",AM,9011,2272,520,-12.96,51.504749,-0.057544
+001103,"Gloucester Street, Pimlico",AM,7868,1187,520,-12.85,51.490962,-0.139625
+010624,"Strata, Elephant & Castle",AM,9812,3188,520,-12.74,51.493146,-0.099828
+300079,"London Street, Paddington",AM,13640,7068,520,-12.64,51.515117,-0.173712
+300043,"St. Peter's Terrace, Fulham",AM,8119,1555,520,-12.62,51.478939,-0.208485
+003460,"Warwick Square, Pimlico",AM,7825,1278,520,-12.59,51.489856,-0.141923
+200038,"Ackroyd Drive, Bow",AM,8215,1740,520,-12.45,51.520398,-0.026768
+300209,"Albert Square, Stockwell",AM,7864,1420,520,-12.39,51.47659,-0.118256
+002637,"Bermondsey Street, Bermondsey",AM,9144,2970,520,-11.87,51.497855,-0.081608
+200159,"Goldsmith's Row, Haggerston",AM,7987,1821,520,-11.86,51.531864,-0.066035
+200084,"Doddington Grove, Kennington",AM,7711,1570,520,-11.81,51.486929,-0.102996
+002586,"Cloudesley Road, Angel",AM,6597,505,520,-11.72,,
+300008,"Normand Park, West Kensington",AM,8327,2259,520,-11.67,51.484386,-0.204815
+300207,"Gauden Road, Clapham",AM,7761,1696,520,-11.66,51.464995,-0.130908
+003426,"Lansdowne Drive, Hackney Central",AM,6964,958,520,-11.55,51.539834,-0.062806
+300065,"Clapham Common North Side, Clapham Common",AM,6615,652,520,-11.47,51.461343,-0.159322
+000998,"Lollard Street, Vauxhall",AM,7161,1215,520,-11.43,51.49288,-0.114934
+001096,"Bayswater Road, Hyde Park",AM,7926,2015,520,-11.37,51.511933,-0.174411
+022178,"Lindfield Street, Poplar",AM,6919,1057,520,-11.27,51.513757,-0.020467
+002679,"George Row, Bermondsey",AM,7559,1773,520,-11.13,51.498585,-0.068981
+003490,"Southwick Street, Paddington",AM,6682,900,520,-11.12,51.515953,-0.169249
+200011,"Furze Green, Bow",AM,6836,1133,520,-10.97,51.519265,-0.021345
+300061,"Crimscott Street, Bermondsey",AM,7129,1437,520,-10.95,51.495598,-0.078893
+300024,"Dunston Road , Haggerston",AM,7505,1815,520,-10.94,51.536585,-0.075885
+200196,"Simpson Street, Clapham Junction",AM,7451,1767,520,-10.93,51.470847,-0.170703
+200017,"Lancaster Gate , Bayswater",AM,7606,1930,520,-10.92,51.511654,-0.179668
+001183,"Bramham Gardens, Earl's Court",AM,7948,2300,520,-10.86,51.490163,-0.190393
+300045,"Albert Bridge Road, Battersea Park",AM,7025,1417,520,-10.78,51.474392,-0.163347
+001051,"Shoreditch Park, Hoxton",AM,7751,2158,520,-10.76,51.534042,-0.086379
+200213,"Durant Street, Bethnal Green",AM,6927,1349,520,-10.73,51.528681,-0.06555
+000993,"Drummond Street , Euston",AM,6591,1017,520,-10.72,51.527326,-0.136052
+001147,"Clifton Road, Maida Vale",AM,6738,1166,520,-10.72,51.525575,-0.179592
+200173,"Courland Grove, Wandsworth Road",AM,6688,1113,520,-10.72,51.472918,-0.132102
+200248,"Pitfield Street Central, Hoxton",AM,6432,872,520,-10.69,51.53213,-0.08299
+003427,"Fanshaw Street, Hoxton",AM,8585,3044,520,-10.66,51.529537,-0.083353
+200147,"Salmon Lane, Limehouse",AM,6592,1062,520,-10.63,51.514115,-0.033828
+200223,"Ashmole Estate, Oval",AM,6313,808,520,-10.59,51.482678,-0.117661
+001079,"Endsleigh Gardens, Euston",AM,9838,4408,520,-10.44,51.526838,-0.130504
+300212,"Birkenhead Street, King's Cross",AM,9645,4223,520,-10.43,51.530199,-0.122299
+001213,"Curlew Street, Shad Thames",AM,9413,4067,520,-10.28,51.502279,-0.074189
+300063,"Burgess Park Albany Road, Walworth",AM,7253,1966,520,-10.17,51.48224,-0.094284
+022177,"Christian Street, Whitechapel",AM,6586,1320,520,-10.13,51.513074,-0.064094
+022176,"Reardon Street, Wapping",AM,6150,898,520,-10.1,51.506946,-0.058681
+001187,"St. John's Wood Road, St. John's Wood",AM,6135,901,520,-10.07,51.527294,-0.174653
+000979,"Wenlock Road , Hoxton",AM,8106,2944,520,-9.93,51.530991,-0.093903
+002667,"Tower Wharf, Bermondsey",AM,7124,2019,520,-9.82,51.500845,-0.074704
+001130,"Grove End Road, St. John's Wood",AM,5737,634,520,-9.81,51.530889,-0.17677
+200169,"Ashley Crescent, Battersea",AM,7186,2096,520,-9.79,51.467185,-0.152248
+200133,"South Lambeth Road, Vauxhall",AM,7718,2635,520,-9.78,51.481747,-0.124642
+300092,"Hertford Road, De Beauvoir Town",AM,6714,1632,520,-9.77,,
+001135,"Claverton Street, Pimlico",AM,5681,675,520,-9.63,51.484839,-0.138089
+300051,"Hibbert Street, Battersea",AM,6592,1623,520,-9.56,51.46517,-0.180389
+300013,"Austin Road, Battersea Park",AM,6674,1727,520,-9.51,51.474376,-0.155442
+300247,"Cranmer Road, Stockwell",AM,8526,3598,520,-9.48,51.479601,-0.111471
+300048,"Stainsby Road , Poplar",AM,5815,891,520,-9.47,51.515427,-0.023565
+200201,"Battersea Church Road, Battersea",AM,7006,2090,520,-9.45,51.476964,-0.174347
+001227,"Devonshire Terrace, Bayswater",AM,6581,1720,520,-9.35,51.51348,-0.17977
+200064,"Regent's Row , Haggerston",AM,8863,4005,520,-9.34,51.535678,-0.062546
+001118,"Hampton Street, Walworth",AM,7120,2281,520,-9.31,51.49217,-0.101536
+200110,"Bishop's Bridge Road West, Bayswater",AM,6605,1788,520,-9.26,51.51616,-0.18697
+200026,"Greenland Road, Camden Town",AM,6504,1695,520,-9.25,51.539099,-0.141728
+002690,"City Road, Angel",AM,6258,1457,520,-9.23,51.530344,-0.100168
+001157,"Black Lion Gate, Kensington Gardens",AM,8416,3671,520,-9.13,51.509908,-0.187842
+200115,"Flamborough Street, Limehouse",AM,8458,3726,520,-9.1,51.512871,-0.038986
+300053,"Stephendale Road, Sands End",AM,6408,1717,520,-9.02,51.46822,-0.190346
+200132,"Gaywood  Street, Elephant & Castle",AM,6199,1522,520,-8.99,51.49605,-0.104193
+000989,"Murray Grove , Hoxton",AM,6210,1538,520,-8.98,51.53089,-0.089782
+300010,"Surrey Lane, Battersea",AM,5971,1304,520,-8.97,51.47518,-0.16716
+300069,"Harcourt Terrace, West Brompton",AM,6308,1648,520,-8.96,51.487958,-0.187404
+001016,"Hereford Road, Bayswater",AM,6072,1423,520,-8.94,51.513735,-0.193487
+001186,"Belvedere Road 1, South Bank",AM,8599,3969,520,-8.9,51.506133,-0.114686
+200021,"Hermitage Court, Wapping",AM,5367,747,520,-8.88,51.504719,-0.063531
+200020,"Shadwell Station, Shadwell",AM,6313,1703,520,-8.87,51.511088,-0.057159
+200029,"Finlay Street, Fulham",AM,5655,1078,520,-8.8,51.476885,-0.215895
+200153,"Blythe Road, Olympia",AM,5528,961,520,-8.78,51.496927,-0.2135
+300060,"Brandon Street, Walworth",AM,5319,752,520,-8.78,51.489102,-0.091548
+200167,"Twig Folly Bridge, Mile End",AM,6222,1692,520,-8.71,51.530326,-0.042744
+200174,"Mostyn Grove, Bow",AM,4910,391,520,-8.69,51.530535,-0.025492
+001195,"St. George's Square, Pimlico",AM,6591,2089,520,-8.66,51.488226,-0.135635
+200129,"Charlotte Terrace, Angel",AM,4918,423,520,-8.64,51.536392,-0.112721
+300068,"Humbolt Road, Fulham",AM,5807,1318,520,-8.63,51.483217,-0.21186
+200126,"Usk Road, Clapham Junction",AM,5363,895,520,-8.59,51.463489,-0.182126
+200045,"Garnet Street, Shadwell",AM,5127,693,520,-8.53,51.508447,-0.055167
+200016,"Castlehaven Road, Camden Town",AM,6017,1613,520,-8.47,51.542138,-0.145393
+300031,"Islington Green, Angel",AM,8977,4594,520,-8.43,51.536384,-0.102757
+300011,"Victoria Park Road, Hackney Central",AM,5744,1370,520,-8.41,51.536424,-0.054162
+001165,"Riverlight North, Nine Elms",AM,8230,3864,520,-8.4,51.482362,-0.136123
+000990,"Cotton Garden Estate, Kennington",AM,5080,716,520,-8.39,51.490757,-0.106323
+200181,"Richmond Way, Shepherd's Bush",AM,5530,1182,520,-8.36,51.500353,-0.217515
+001190,"Kennington Lane Rail Bridge, Vauxhall",AM,10425,6085,520,-8.35,51.486343,-0.122492
+300239,"Victory Place, Walworth",AM,4840,516,520,-8.32,51.492807,-0.091938
+010629,"Rotherhithe Roundabout, Rotherhithe",AM,5267,976,520,-8.25,51.499169,-0.055846
+001076,"Walnut Tree Walk, Vauxhall",AM,5789,1516,520,-8.22,51.493686,-0.111014
+001203,"Eastbourne Mews, Paddington",AM,12756,8480,520,-8.22,51.516417,-0.179135
+300206,"Saltoun Road, Brixton",AM,5189,923,520,-8.2,51.460232,-0.115375
+001027,"Warwick Avenue Station, Maida Vale",AM,6037,1780,520,-8.19,51.523344,-0.183846
+200114,"Orbel Street, Battersea",AM,5584,1369,520,-8.11,51.474535,-0.17021
+001174,"Alderney Street, Pimlico",AM,6297,2085,520,-8.1,51.488057,-0.140741
+300213,"Monier Road, Hackney Wick",AM,5590,1394,520,-8.07,51.540311,-0.02163
+200086,"Ilchester Gardens, Bayswater",AM,6343,2157,520,-8.05,51.51244,-0.19096
+300071,"Elgin Avenue, Maida Hill",AM,5022,858,520,-8.01,51.524309,-0.201234
+300081,"Haggerston Road, Haggerston",AM,5720,1564,520,-7.99,51.539328,-0.074284
+300004,"Harris Academy, Bermondsey",AM,4844,705,520,-7.96,51.492668,-0.07235
+300023,"All Saints Church, Portobello",AM,6170,2030,520,-7.96,51.51632,-0.202608
+200175,"Wandsworth Rd, Isley Court, Wandsworth Road",AM,5760,1626,520,-7.95,51.469259,-0.141812
+300070,"Imperial Wharf Station, Sands End",AM,7725,3630,520,-7.88,51.474665,-0.183165
+300001,"Sandilands Road, Walham Green",AM,6170,2078,520,-7.87,51.473611,-0.191803
+200179,"Silverthorne Road, Battersea",AM,5420,1334,520,-7.86,51.472865,-0.148059
+200250,"Cleveland Way, Stepney",AM,6665,2582,520,-7.85,51.520893,-0.051394
+022166,"Albert Gardens, Stepney",AM,4985,914,520,-7.83,51.51328,-0.047784
+300229,"Sidney Road, Stockwell",AM,4753,687,520,-7.82,51.469202,-0.119022
+200116,"Vereker Road, West Kensington",AM,5668,1609,520,-7.81,,
+001155,"Regency Street, Westminster",AM,6012,1968,520,-7.78,51.49206,-0.132224
+200190,"Queen's Circus, Battersea Park",AM,6499,2458,520,-7.77,51.477619,-0.149551
+022174,"Granby Street, Shoreditch",AM,6150,2114,520,-7.76,51.525645,-0.069543
+200207,"Hartington Road, Stockwell",AM,5204,1171,520,-7.76,51.47787,-0.126874
+000966,"New Kent Road, The Borough",AM,5824,1798,520,-7.74,51.494436,-0.092921
+200093,"Thurtle Road, Haggerston",AM,4835,810,520,-7.74,51.534776,-0.071881
+200165,"Wellington Row, Bethnal Green",AM,5455,1430,520,-7.74,51.528222,-0.069743
+001214,"Kensington Olympia Station, Olympia",AM,5165,1152,520,-7.72,51.498157,-0.209494
+001106,"Rampayne Street, Pimlico",AM,7109,3107,520,-7.7,51.489975,-0.132845
+001134,"Warwick Road, Olympia",AM,6734,2732,520,-7.7,51.496712,-0.205284
+200252,"Bow Church Station, Bow",AM,5923,1935,520,-7.67,51.528169,-0.018703
+200158,"Whiston Road, Haggerston",AM,4928,979,520,-7.59,51.534464,-0.076341
+300235,"York Way, Kings Cross",AM,5982,2034,520,-7.59,51.541596,-0.125441
+300097,"Gwendwr Road, West Kensington",AM,4608,689,520,-7.54,51.491026,-0.209121
+001150,"Queensway, Kensington Gardens",AM,6509,2599,520,-7.52,51.51031,-0.187402
+001073,"Kennington Road Post Office, Oval",AM,5506,1628,520,-7.46,51.484788,-0.110683
+001166,"Bell Street , Marylebone",AM,8100,4221,520,-7.46,51.522029,-0.165842
+300038,"Star Road, West Kensington",AM,4699,831,520,-7.44,51.487244,-0.205279
+200209,"Shepherd's Bush Road North, Shepherd's Bush",AM,5362,1513,520,-7.4,51.501594,-0.222293
+003477,"Porchester Place, Paddington",AM,6295,2464,520,-7.37,51.514746,-0.165164
+300040,"Ada Street, Hackney Central",AM,5952,2129,520,-7.35,51.535716,-0.060291
+200083,"Pritchard's Road, Bethnal Green",AM,6199,2407,520,-7.29,51.532091,-0.061419
+200256,"Sutton Street, Shadwell",AM,5482,1691,520,-7.29,51.511066,-0.053558
+200208,"Sugden Road, Clapham",AM,4869,1111,520,-7.23,51.465123,-0.157788
+200134,"Albany Street, The Regent's Park",AM,4624,869,520,-7.22,51.528302,-0.144465
+200215,"Greyhound Road, Hammersmith",AM,4836,1089,520,-7.21,51.486062,-0.214428
+300036,"Teversham Lane, Stockwell",AM,4429,684,520,-7.2,51.476149,-0.123258
+200121,"Shoreditch Court, Haggerston",AM,5079,1350,520,-7.17,51.539083,-0.070329
+300059,"The Blue, Bermondsey",AM,4652,932,520,-7.15,51.492221,-0.062513
+300073,"Prince of Wales Drive, Battersea Park",AM,4545,825,520,-7.15,51.475153,-0.159169
+200027,"Ford Road, Old Ford",AM,4983,1270,520,-7.14,51.532513,-0.033085
+200006,"Hewison Street, Old Ford",AM,4483,774,520,-7.13,51.533283,-0.028155
+300035,"Carnegie Street, King's Cross",AM,4728,1022,520,-7.13,51.535467,-0.116191
+200229,"Fulham Park Road, Fulham",AM,4643,963,520,-7.08,51.473471,-0.20782
+001041,"Westbourne Grove, Bayswater",AM,5354,1684,520,-7.06,51.515529,-0.19024
+002698,"Aberdeen Place, St. John's Wood",AM,4371,709,520,-7.04,51.524826,-0.176268
+300054,"Chesilton Road, Fulham",AM,5170,1531,520,-7.0,51.475698,-0.205876
+200199,"Stanley Grove, Battersea",AM,4054,425,520,-6.98,51.470475,-0.15213
+200013,"Aston Street, Stepney",AM,4818,1200,520,-6.96,51.516,-0.038775
+200234,"Bancroft Road, Bethnal Green",AM,4915,1308,520,-6.94,51.526041,-0.047218
+003481,"Rodney Road , Walworth",AM,4190,592,520,-6.92,51.491484,-0.09022
+200025,"London Fields, Hackney Central",AM,7797,4202,520,-6.91,51.54119,-0.058826
+003467,"Dock Street, Wapping",AM,7132,3547,520,-6.89,51.509786,-0.068161
+200211,"Union Grove, Wandsworth Road",AM,5013,1434,520,-6.88,51.472993,-0.133972
+300210,"Halford Road, West Kensington",AM,6537,2977,520,-6.85,51.483911,-0.197609
+300203,"Euston Square Gardens, Euston",AM,5746,2195,520,-6.83,51.527068,-0.131861
+300248,"Sopwith Way, Battersea Park",AM,4994,1442,520,-6.83,51.481121,-0.149035
+001081,"Liverpool Road (N1 Centre), Angel",AM,5278,1745,520,-6.79,51.534504,-0.106992
+001133,"Baylis Road, Waterloo",AM,10871,7361,520,-6.75,51.501444,-0.110699
+200014,"Gunmakers Lane, Old Ford",AM,4202,702,520,-6.73,51.535179,-0.03338
+002633,"Palace Gardens Terrace, Notting Hill",AM,5794,2303,520,-6.71,51.508605,-0.193764
+200069,"Knaresborough Place, Earl's Court",AM,5334,1843,520,-6.71,51.493631,-0.190603
+200219,"Osiers Road, Wandsworth",AM,4789,1317,520,-6.68,51.46067,-0.198735
+001049,"Finsbury Leisure Centre, St. Luke's",AM,8144,4702,520,-6.62,51.526008,-0.096317
+300006,"Clapham South, Clapham South",AM,4970,1528,520,-6.62,51.452997,-0.148651
+300014,"Falcon Road, Clapham Junction",AM,10244,6827,520,-6.57,51.466633,-0.169821
+200030,"Driffield Road, Old Ford",AM,4579,1173,520,-6.55,51.534137,-0.037366
+200002,"Jubilee Street, Stepney",AM,4501,1101,520,-6.54,51.515975,-0.053177
+300027,"Mile End Park Leisure Centre, Mile End",AM,5243,1844,520,-6.54,51.520597,-0.032566
+001031,"Nesham Street, Wapping",AM,7500,4135,520,-6.47,51.507131,-0.06691
+200131,"Clarkson Street, Bethnal Green",AM,4262,932,520,-6.4,51.528692,-0.059091
+300047,"Alfreda Street, Battersea Park",AM,4282,959,520,-6.39,51.47505,-0.150908
+200003,"Cheshire Street, Bethnal Green",AM,4741,1432,520,-6.36,51.52388,-0.065076
+200054,"Jubilee Crescent, Cubitt Town",AM,3543,271,520,-6.29,51.493381,-0.007542
+003491,"Princes Square, Bayswater",AM,3981,757,520,-6.2,51.513489,-0.191351
+200241,"Bonner Gate, Victoria Park",AM,4801,1583,520,-6.19,51.53341,-0.049591
+200198,"Seymour Place, Marylebone",AM,6352,3136,520,-6.18,51.520331,-0.163667
+000962,"Stamford Street, South Bank",AM,6574,3380,520,-6.14,51.505569,-0.111606
+001173,"Gloucester Terrace, Bayswater",AM,4759,1583,520,-6.11,51.517919,-0.188098
+200007,"Holden Street, Battersea",AM,3941,765,520,-6.11,51.46879,-0.15823
+001039,"Wapping High Street, Wapping",AM,3743,584,520,-6.08,51.504904,-0.06797
+200194,"Clarence Walk, Stockwell",AM,4019,861,520,-6.07,51.470732,-0.126994
+003492,"Putney Pier, Wandsworth",AM,4127,993,520,-6.03,51.466907,-0.216573
+200023,"Heath Road, Battersea",AM,3661,525,520,-6.03,51.468669,-0.146544
+300028,"Everington Street, Fulham",AM,3928,799,520,-6.02,51.483356,-0.216305
+000965,"Tachbrook Street, Victoria",AM,5198,2081,520,-5.99,51.492111,-0.138364
+001001,"West Cromwell Road, Earl's Court",AM,3866,794,520,-5.91,51.493724,-0.198286
+200081,"Coomer Place, West Kensington",AM,5212,2155,520,-5.88,51.48357,-0.202038
+001205,"Black Prince Road, Vauxhall",AM,4760,1713,520,-5.86,51.490867,-0.116911
+003470,"Great Percy Street, Clerkenwell",AM,4435,1387,520,-5.86,51.528915,-0.11548
+200032,"Kennington Oval, Oval",AM,5027,1992,520,-5.84,51.483145,-0.113134
+002680,"Harrowby Street, Marylebone",AM,3987,974,520,-5.79,51.517372,-0.164207
+200037,"Rectory Square, Stepney",AM,4120,1109,520,-5.79,51.518369,-0.043371
+001099,"Frampton Street, Paddington",AM,3870,872,520,-5.77,51.523353,-0.175116
+002641,"New North Road 2, Hoxton",AM,3453,457,520,-5.76,51.53114,-0.086016
+003434,"Sancroft Street, Vauxhall",AM,3441,446,520,-5.76,51.489479,-0.115156
+200220,"Blythe Road West, Shepherd's Bush",AM,3909,912,520,-5.76,51.49968,-0.221791
+001162,"Dorset Square, Marylebone",AM,7501,4510,520,-5.75,51.522596,-0.161113
+003468,"Margery Street, Clerkenwell",AM,4564,1574,520,-5.75,51.526599,-0.112432
+200041,"Antill Road, Mile End",AM,3853,862,520,-5.75,51.528224,-0.037471
+003479,"Old Brompton Road, South Kensington",AM,4997,2027,520,-5.71,51.490945,-0.18119
+001140,"Grosvenor Road, Pimlico",AM,3435,472,520,-5.7,51.485357,-0.142207
+003502,"Palissy Street, Shoreditch",AM,4286,1329,520,-5.69,51.526293,-0.073955
+001005,"Eversholt Street , Camden Town",AM,3904,977,520,-5.63,51.533005,-0.136792
+001176,"Waterloo Road, South Bank",AM,5114,2186,520,-5.63,51.50486,-0.113001
+001055,"Wellington Road, St. John's Wood",AM,4707,1789,520,-5.61,51.533043,-0.172528
+001208,"Dickens Square, Borough",AM,3770,854,520,-5.61,51.496791,-0.093913
+200255,"Devons Road, Bow",AM,4064,1147,520,-5.61,51.52512,-0.015578
+300204,"Victoria Rise, Clapham Common",AM,3473,557,520,-5.61,51.461376,-0.147804
+300049,"Aylward Street, Stepney",AM,3563,653,520,-5.6,51.51563,-0.049067
+200247,"Globe Town Market, Bethnal Green",AM,4402,1496,520,-5.59,51.528869,-0.047548
+001023,"River Street , Clerkenwell",AM,3997,1103,520,-5.57,51.529163,-0.10997
+300211,"Ossulston Street, Somers Town",AM,5963,3072,520,-5.56,51.5293,-0.128279
+001154,"Kennington Road, Vauxhall",AM,4977,2102,520,-5.53,51.495718,-0.110889
+200240,"Ferndale Road, Brixton",AM,5334,2469,520,-5.51,51.464019,-0.115781
+200102,"Harford Street, Mile End",AM,3860,1000,520,-5.5,51.521564,-0.039264
+003422,"Charlbert Street, St. John's Wood",AM,3700,854,520,-5.47,51.5343,-0.168074
+200182,"Rainville Road, Hammersmith",AM,3903,1057,520,-5.47,51.483732,-0.223852
+002693,"Shouldham Street, Marylebone",AM,4176,1340,520,-5.45,51.51809,-0.163609
+200236,"Greenberry Street, St.John's Wood",AM,3202,379,520,-5.43,51.53256,-0.16862
+010628,"Cleaver Street, Kennington",AM,3755,980,520,-5.34,51.488105,-0.110121
+200024,"Queensbridge Road, Haggerston",AM,3669,896,520,-5.33,51.53385,-0.06992
+001120,"Chepstow Villas, Notting Hill",AM,3964,1208,520,-5.3,51.512136,-0.201554
+200148,"Ansell House, Stepney",AM,5317,2560,520,-5.3,51.520019,-0.05438
+300080,"Culvert Road, Battersea",AM,3384,630,520,-5.3,51.471095,-0.15785
+001178,"Cleveland Gardens, Bayswater",AM,3896,1155,520,-5.27,51.515607,-0.183118
+200080,"Russell Gardens, Olympia",AM,3402,672,520,-5.25,51.500088,-0.211316
+300041,"Finnis Street, Bethnal Green",AM,3948,1230,520,-5.23,51.524583,-0.058631
+001047,"Falkirk Street, Hoxton",AM,4482,1767,520,-5.22,51.53095,-0.078505
+200221,"Crabtree Lane, Fulham",AM,4202,1497,520,-5.2,51.482944,-0.219346
+200113,"Smugglers Way, Wandsworth",AM,4521,1841,520,-5.15,51.461083,-0.191722
+300100,"Limburg Road, Clapham Junction",AM,3203,537,520,-5.13,51.461923,-0.165297
+200155,"Gascoyne Road, Victoria Park",AM,3742,1087,520,-5.11,51.541515,-0.038557
+001102,"Leman Street, Aldgate",AM,6018,3369,520,-5.09,51.512363,-0.069542
+200119,"Dorothy Road, Clapham Junction",AM,3766,1123,520,-5.08,51.465064,-0.16375
+001000,"Vauxhall Cross, Vauxhall",AM,8992,6380,520,-5.02,51.485917,-0.124469
+001121,"Lexham Gardens, Kensington",AM,4515,1924,520,-4.98,51.495866,-0.191933
+200232,"Preston's Road, Cubitt Town",AM,3051,474,520,-4.96,51.499286,-0.009152
+200073,"Cephas Street, Bethnal Green",AM,3648,1076,520,-4.95,51.522561,-0.054883
+200176,"Sheepcote Lane, Battersea",AM,4054,1498,520,-4.92,51.470538,-0.163041
+300056,"Mile End Stadium, Mile End",AM,3383,827,520,-4.92,51.518541,-0.034903
+001029,"Windsor Terrace, Hoxton",AM,6963,4413,520,-4.9,51.529154,-0.093421
+200188,"Neville Gill Close, Wandsworth",AM,3167,619,520,-4.9,51.454752,-0.195197
+001030,"Lisson Grove, St. John's Wood",AM,3309,768,520,-4.89,51.526448,-0.17219
+001128,"Westbourne Green, Westbourne",AM,3457,916,520,-4.89,51.522168,-0.192814
+200079,"Ram Street, Wandsworth",AM,5002,2468,520,-4.87,51.457529,-0.192165
+001212,"Concert Hall Approach, South Bank",AM,3249,734,520,-4.84,51.504841,-0.115153
+200149,"Watney Street, Shadwell",AM,4441,1940,520,-4.81,51.511542,-0.056667
+200039,"Sail Street, Vauxhall",AM,4091,1597,520,-4.8,51.495656,-0.114605
+001038,"Harrington Square 1, Camden Town",AM,4449,1966,520,-4.78,51.533019,-0.139174
+001189,"Long Lane , Bermondsey",AM,5346,2859,520,-4.78,51.499075,-0.085666
+003459,"Collingham Gardens, Earl's Court",AM,4687,2210,520,-4.76,51.491615,-0.186753
+200156,"Pott Street, Bethnal Green",AM,4083,1614,520,-4.75,51.527152,-0.058005
+002636,"Prince Albert Road, The Regent's Park",AM,3394,947,520,-4.71,51.535892,-0.160854
+022175,"Canton Street, Poplar",AM,2941,498,520,-4.7,51.511811,-0.025626
+300236,"Bevington Road West, North Kensington",AM,4743,2303,520,-4.69,51.5212,-0.208888
+200239,"Old Montague Street, Whitechapel",AM,4165,1739,520,-4.67,51.51793,-0.067937
+001113,"Trebovir Road, Earl's Court",AM,5297,2874,520,-4.66,51.490853,-0.19617
+300205,"Cromer Street, Bloomsbury",AM,3741,1329,520,-4.64,51.528279,-0.119558
+022173,"Old Ford Road, Bethnal Green",AM,2937,529,520,-4.63,51.531127,-0.048017
+200004,"Lightermans Road, Millwall",AM,3780,1390,520,-4.6,51.499041,-0.020157
+300230,"Wynne Road, Stockwell",AM,2693,305,520,-4.59,51.469217,-0.112686
+200195,"St Martins Close, Camden Town",AM,3235,879,520,-4.53,51.538792,-0.138535
+200109,"Alpha Grove, Millwall",AM,3060,709,520,-4.52,51.497304,-0.022793
+000994,"Tanner Street, Bermondsey",AM,6312,3983,520,-4.48,51.500647,-0.0786
+300009,"World's End Place, West Chelsea",AM,4710,2380,520,-4.48,51.481805,-0.180274
+300246,"Belvedere Road 2, South Bank",AM,4348,2022,520,-4.47,51.50621,-0.114842
+022170,"Kennington Station, Kennington",AM,3868,1565,520,-4.43,51.488852,-0.105593
+003496,"St Mary's Hospital, Paddington",AM,7372,5105,520,-4.36,51.518268,-0.171103
+300037,"Ravenscourt Park Station, Hammersmith",AM,4728,2463,520,-4.36,51.494223,-0.236769
+200123,"Burdett Road, Mile End",AM,3494,1232,520,-4.35,51.516196,-0.029137
+001175,"Mallory Street, Marylebone",AM,2891,637,520,-4.33,51.525051,-0.166304
+001057,"Hardwick Street, Clerkenwell",AM,3582,1343,520,-4.31,51.527842,-0.108068
+022161,"Vincent Street, Pimlico",AM,4399,2174,520,-4.28,51.493072,-0.129925
+300094,"Plough Terrace, Clapham Junction",AM,3376,1148,520,-4.28,51.462305,-0.175407
+200162,"Watney Market, Stepney",AM,3233,1014,520,-4.27,51.514222,-0.055656
+300216,"Gas Holders, Battersea Park",AM,8091,5871,520,-4.27,51.477966,-0.147857
+200145,"Gloucester Avenue, Camden Town",AM,2994,783,520,-4.25,51.537349,-0.147154
+300087,"Imperial Road, Sands End",AM,3265,1057,520,-4.25,51.475142,-0.187278
+200192,"Fawcett Close, Battersea",AM,2569,376,520,-4.22,51.469161,-0.174485
+300046,"Alma Road, Wandsworth",AM,2382,220,520,-4.16,51.457991,-0.184806
+300039,"Wendon Street, Old Ford",AM,2795,652,520,-4.12,51.536039,-0.026262
+200018,"Spindrift Avenue, Millwall",AM,2477,340,520,-4.11,51.49109,-0.018716
+001013,"St. Chad's Street, King's Cross",AM,3242,1111,520,-4.1,51.530059,-0.120973
+300057,"Westbourne Park Road, Portobello",AM,2858,727,520,-4.1,51.51787,-0.201005
+001091,"St. John's Wood Church, The Regent's Park",AM,3154,1034,520,-4.08,51.530529,-0.167515
+200124,"Clarendon Road, Avondale",AM,2672,552,520,-4.08,51.51323,-0.211593
+001019,"Ampton Street , Clerkenwell",AM,3608,1499,520,-4.06,51.52728,-0.118295
+300090,"Blenheim Crescent, Ladbroke Grove",AM,3510,1399,520,-4.06,51.515108,-0.208565
+300012,"Irene Road, Parsons Green",AM,3274,1172,520,-4.04,51.473763,-0.19701
+300200,"East Village, Queen Elizabeth Olympic Park",AM,3243,1140,520,-4.04,51.546326,-0.009935
+001200,"Ontario Street, Elephant & Castle",AM,4665,2572,520,-4.03,51.49652,-0.101384
+002701,"Columbia Road, Shoreditch",AM,5709,3621,520,-4.02,51.528187,-0.075375
+300232,"Riverlight South, Nine Elms",AM,4107,2041,520,-3.97,,
+010625,"Penfold Street, Marylebone",AM,2673,626,520,-3.94,51.522892,-0.171681
+001112,"Nutford Place, Marylebone",AM,3717,1692,520,-3.89,51.516517,-0.164393
+200049,"St. Katharine's Way, Tower",AM,3991,1990,520,-3.85,51.505697,-0.070542
+200186,"Nantes Close, Wandsworth",AM,2579,576,520,-3.85,51.46193,-0.180791
+300062,"South Bermondsey Station, Bermondsey",AM,2580,581,520,-3.84,51.488067,-0.057774
+200227,"Westfield Library Corner, Shepherd's Bush",AM,3531,1540,520,-3.83,51.506093,-0.224223
+200057,"Belford House, Haggerston",AM,2224,251,520,-3.79,51.536654,-0.07023
+200071,"Hoxton Street, Hoxton",AM,3060,1092,520,-3.78,51.52959,-0.0801
+300020,"West Kensington Station, West Kensington",AM,3110,1143,520,-3.78,51.49087,-0.206029
+300215,"St John's Crescent, Brixton",AM,2346,448,520,-3.65,51.466232,-0.113179
+002694,"Clapham Common Station, Clapham Common",AM,5963,4078,520,-3.63,51.461388,-0.139221
+001105,"LMU Commercial Road, Whitechapel",AM,4307,2427,520,-3.62,51.514924,-0.066078
+002648,"Waterloo Bridge, South Bank",AM,3039,1161,520,-3.61,51.505354,-0.113656
+022181,"Camley Street, Camden Town",AM,2772,907,520,-3.59,,
+001224,"Vauxhall Street, Vauxhall",AM,4621,2764,520,-3.57,51.486965,-0.116625
+300003,"Eel Brook Common, Walham Green",AM,3101,1244,520,-3.57,51.476259,-0.193254
+200051,"Percival Street, Finsbury",AM,3886,2073,520,-3.49,51.526153,-0.102208
+300089,"Ormonde Gate, Chelsea",AM,4305,2492,520,-3.49,51.487964,-0.161765
+002682,"Turquoise Island, Notting Hill",AM,3731,1927,520,-3.47,51.514311,-0.200838
+000983,"Euston Road, Euston",AM,3862,2065,520,-3.46,51.526236,-0.134407
+001167,"South Wharf Road, Paddington",AM,7394,5602,520,-3.45,,
+200180,"South Park, Sands End",AM,3733,1939,520,-3.45,51.467064,-0.193502
+300253,"Bermondsey Station, Bermondsey",AM,4710,2921,520,-3.44,51.497995,-0.063471
+001054,"East Road, Hoxton",AM,4920,3150,520,-3.4,51.528673,-0.087459
+200118,"Albert Street, Camden Town",AM,2869,1100,520,-3.4,51.537706,-0.144801
+001127,"Risinghill Street, Angel",AM,2521,759,520,-3.39,,
+002686,"Royal College Street, Camden Town",AM,4463,2707,520,-3.38,51.536264,-0.133952
+300044,"Putney Bridge Road, East Putney",AM,2390,656,520,-3.33,51.461999,-0.20624
+003478,"Guildhouse Street, Victoria",AM,2911,1215,520,-3.26,,
+300019,"Felsham Road, Putney",AM,2724,1049,520,-3.22,51.464786,-0.215618
+003498,"Geraldine Street, Elephant & Castle",AM,2599,939,520,-3.19,51.496127,-0.106
+200062,"William Morris Way, Sands End",AM,3848,2188,520,-3.19,51.468819,-0.184318
+200112,"Cadogan Close, Victoria Park",AM,3688,2034,520,-3.18,51.542118,-0.028941
+200217,"Disraeli Road, Putney",AM,3399,1743,520,-3.18,51.46161,-0.216145
+000992,"St. John Street, Finsbury",AM,4012,2364,520,-3.17,51.52836,-0.104724
+003444,"Penywern Road, Earl's Court",AM,4677,3030,520,-3.17,51.491593,-0.192369
+300015,"Binfield Road, Stockwell",AM,5482,3861,520,-3.12,51.472509,-0.122831
+001104,"Claremont Square, Angel",AM,3223,1604,520,-3.11,,
+300227,"Timber Lodge, Queen Elizabeth Olympic Park",AM,2063,458,520,-3.09,51.546805,-0.014691
+001117,"Lambeth North Station, Waterloo",AM,3499,1902,520,-3.07,51.49914,-0.112031
+200135,"Selby Street, Whitechapel",AM,3420,1836,520,-3.05,51.521905,-0.063386
+003439,"Tavistock Place, Bloomsbury",AM,3758,2189,520,-3.02,51.52625,-0.123509
+300055,"Stewart's Road, Wandsworth Road",AM,2507,945,520,-3.0,51.473116,-0.137235
+300034,"St. Mark's Road, North Kensington",AM,3006,1453,520,-2.99,51.51687,-0.213872
+001210,"Nevern Place, Earl's Court",AM,2573,1026,520,-2.98,51.493343,-0.194757
+001095,"LSBU (Borough Road), Elephant & Castle",AM,2653,1124,520,-2.94,51.498744,-0.103132
+002589,"Pembridge Villas, Notting Hill",AM,2771,1240,520,-2.94,51.511084,-0.197524
+022169,"Wren Street, Holborn",AM,4811,3294,520,-2.92,51.524564,-0.116279
+022172,"Bromley High Street, Bow",AM,2784,1269,520,-2.91,51.528828,-0.013258
+200033,"Philpot Street, Whitechapel",AM,4026,2529,520,-2.88,51.515256,-0.058641
+200177,"Santos Road, Wandsworth",AM,1663,166,520,-2.88,51.457059,-0.200806
+200243,"St. John's Park, Cubitt Town",AM,1792,299,520,-2.87,51.496454,-0.009506
+300029,"Lee Valley VeloPark, Queen Elizabeth Olympic Park",AM,2367,885,520,-2.85,51.549369,-0.015717
+200151,"Hoxton Station, Hoxton",AM,5598,4128,520,-2.83,51.531091,-0.075901
+200160,"Langdon Park, Poplar",AM,1739,279,520,-2.81,51.51549,-0.013475
+200091,"Wandsworth Town Station, Wandsworth",AM,3785,2350,520,-2.76,51.460864,-0.187427
+001010,"Cartwright Gardens , Bloomsbury",AM,4179,2755,520,-2.74,51.526357,-0.125979
+200120,"Grant Road East, Clapham Junction",AM,6647,5220,520,-2.74,51.464894,-0.173029
+300095,"Michael Road, Walham Green",AM,3034,1610,520,-2.74,51.477276,-0.18921
+300077,"Ingrave Street, Clapham Junction",AM,1791,410,520,-2.66,51.467454,-0.172293
+300078,"Oxford Road, Putney",AM,1885,520,520,-2.63,51.460792,-0.212607
+001046,"Vauxhall Bridge , Pimlico",AM,2604,1243,520,-2.62,51.488365,-0.129361
+200047,"Bethnal Green Garden, Bethnal Green",AM,3105,1750,520,-2.61,51.52568,-0.055312
+200218,"Addison Road, Holland Park",AM,3002,1651,520,-2.6,51.504199,-0.210941
+001222,"Goswell Road (City Uni), Finsbury",AM,4209,2870,520,-2.58,51.528246,-0.101026
+200143,"Lancaster Drive, Blackwall",AM,1699,356,520,-2.58,51.503143,-0.008428
+200019,"Malmesbury Road, Bow",AM,1510,176,520,-2.57,51.529452,-0.027616
+200043,"Bishop's Avenue, Fulham",AM,2655,1337,520,-2.53,51.473036,-0.214749
+003448,"Webber Street , Southwark",AM,6545,5233,520,-2.52,51.500693,-0.102091
+003471,"Chadwell Street, Angel",AM,2953,1651,520,-2.5,51.530515,-0.106408
+200065,"Lansdowne Walk, Ladbroke Grove",AM,1594,301,520,-2.49,51.509591,-0.204666
+200015,"Ladbroke Grove Central, Ladbroke Grove",AM,1471,182,520,-2.48,51.511624,-0.205921
+200063,"Mexfield Road, East Putney",AM,1807,518,520,-2.48,51.45682,-0.202802
+001188,"London Zoo Car Park, The Regent's Park",AM,2028,762,520,-2.43,51.536922,-0.150181
+002665,"Lord's, St. John's Wood",AM,1729,468,520,-2.42,51.529121,-0.171185
+001137,"Harper Road, The Borough",AM,2791,1550,520,-2.39,51.498597,-0.096191
+003454,"Denyer Street, Knightsbridge",AM,3332,2110,520,-2.35,51.493583,-0.165101
+200106,"Spanish Road, Clapham Junction",AM,1488,279,520,-2.33,51.459225,-0.180884
+200127,"East India DLR, Blackwall",AM,2213,1004,520,-2.33,51.509474,-0.002275
+001223,"Buxton Street 1, Shoreditch",AM,1737,535,520,-2.31,51.521776,-0.068856
+200028,"Elysium Place, Fulham",AM,2068,876,520,-2.29,51.471079,-0.207842
+001116,"Emperor's Gate, South Kensington",AM,4410,3229,520,-2.27,51.495362,-0.185296
+200022,"Saunders Ness Road, Cubitt Town",AM,1790,616,520,-2.26,51.487129,-0.009001
+200150,"Cantrell Road, Bow",AM,1801,630,520,-2.25,51.521564,-0.022694
+003505,"Marloes Road, Kensington",AM,2031,879,520,-2.22,51.496481,-0.192404
+200170,"Esmond Street, Putney",AM,1692,540,520,-2.22,51.462312,-0.211468
+022167,"Millharbour, Millwall",AM,1484,341,520,-2.2,51.496137,-0.019355
+003441,"Vicarage Gate, Kensington",AM,2264,1145,520,-2.15,51.504723,-0.192538
+200154,"Hansard Mews, Holland Park",AM,2261,1150,520,-2.14,51.503802,-0.215808
+200012,"Stepney Green Station, Stepney",AM,5443,4352,520,-2.1,51.521889,-0.04667
+002585,"Orsett Terrace, Bayswater",AM,2049,965,520,-2.08,51.517932,-0.183716
+001058,"Orchard Place, Blackwall Tunnel",AM,3744,2678,520,-2.05,51.510212,0.004979
+002687,"Brick Lane Market, Shoreditch",AM,2683,1616,520,-2.05,51.522617,-0.071653
+003485,"Tyers Gate, Bermondsey",AM,3954,2889,520,-2.05,51.500889,-0.083159
+300245,"Clapham Road, Lingham Street, Stockwell",AM,2567,1506,520,-2.04,51.471433,-0.12367
+200035,"Walmer Road, Avondale",AM,1906,850,520,-2.03,51.510101,-0.211358
+300042,"Upper Richmond Road, Putney",AM,2294,1238,520,-2.03,51.459715,-0.212145
+200235,"Manbre Road, Hammersmith",AM,2213,1160,520,-2.02,51.485743,-0.223616
+200237,"Parson's Green , Parson's Green",AM,4748,3697,520,-2.02,51.472817,-0.199783
+200078,"Aberfeldy Street, Poplar",AM,2117,1080,520,-1.99,51.513548,-0.005659
+200168,"Southern Grove, Bow",AM,2223,1188,520,-1.99,51.523538,-0.030556
+200191,"Spencer Park, Wandsworth Common",AM,1415,385,520,-1.98,51.45787,-0.174691
+200244,"Hollybush Gardens, Bethnal Green",AM,1926,908,520,-1.96,51.527607,-0.057133
+300082,"Bridge Avenue, Hammersmith",AM,4344,3332,520,-1.95,51.492084,-0.229116
+300091,"Hortensia Road, West Brompton",AM,3532,2523,520,-1.94,51.481765,-0.185273
+200108,"Bishop's Bridge Road East, Bayswater",AM,2728,1730,520,-1.92,51.5171,-0.18377
+200122,"Hawley Crescent, Camden Town",AM,2036,1044,520,-1.91,51.541007,-0.14326
+300072,"Broadley Terrace, Marylebone",AM,3327,2333,520,-1.91,51.524561,-0.165668
+022159,"Ebury Bridge, Pimlico",AM,4196,3209,520,-1.9,51.490491,-0.149186
+010631,"Holland Park, Kensington",AM,1458,482,520,-1.88,51.502319,-0.200742
+001216,"Swan Street, The Borough",AM,4314,3346,520,-1.86,51.500296,-0.092762
+300026,"All Saints' Road, Portobello",AM,2272,1306,520,-1.86,51.519042,-0.204764
+300058,"The Vale, Chelsea",AM,3594,2652,520,-1.81,51.485121,-0.174971
+300064,"Ranelagh Gardens, Fulham",AM,1608,674,520,-1.8,51.467601,-0.206827
+001111,"St. Pancras Way, Camden Town",AM,1046,127,520,-1.77,51.537071,-0.13285
+200070,"Arlington Road, Camden Town",AM,2394,1471,520,-1.77,51.539957,-0.145246
+300098,"Hurlingham Park, Parsons Green",AM,1266,347,520,-1.77,51.470131,-0.20464
+200216,"Clements Road, Bermondsey",AM,1910,1005,520,-1.74,51.4954,-0.061698
+001066,"Calshot Street , King's Cross",AM,2409,1521,520,-1.71,51.53136,-0.117069
+200205,"Montserrat Road , Putney",AM,1490,601,520,-1.71,51.463211,-0.21555
+001148,"Queen Mother Sports Centre, Victoria",AM,4472,3589,520,-1.7,51.493573,-0.139956
+300244,"The Metropolitan, Portobello",AM,1646,765,520,-1.69,51.520509,-0.200804
+300033,"Putney Rail Station, Putney",AM,1549,676,520,-1.68,51.460717,-0.216526
+200254,"Teviot Street, Poplar",AM,965,108,520,-1.65,51.518811,-0.011662
+001190444,"Kennington Lane Rail Bridge, Vauxhall_OLD",AM,2105,1251,520,-1.64,,
+200111,"Abbotsbury Road, Holland Park",AM,1354,502,520,-1.64,51.501391,-0.205991
+002670,"Paddington Green, Paddington",AM,1924,1079,520,-1.63,51.520205,-0.174593
+200242,"Merchant Street, Bow",AM,1787,943,520,-1.62,51.526578,-0.027581
+200187,"Morie Street, Wandsworth",AM,1311,472,520,-1.61,51.459953,-0.190184
+300007,"Rifle Place, Avondale",AM,1925,1114,520,-1.56,51.509224,-0.216016
+003487,"Campden Hill Road, Notting Hill",AM,1874,1070,520,-1.55,51.506584,-0.199004
+200009,"Stebondale Street, Cubitt Town",AM,1049,244,520,-1.55,51.489096,-0.009205
+200185,"St. John's Road, Clapham Junction",AM,4028,3224,520,-1.55,51.462392,-0.168292
+001182,"Notting Hill Gate Station, Notting Hill",AM,5490,4719,520,-1.48,51.509353,-0.196422
+200046,"Napier Avenue, Millwall",AM,1191,422,520,-1.48,51.487679,-0.021582
+001196,"Vincent Square, Westminster",AM,2486,1729,520,-1.46,51.493985,-0.136928
+003442,"Abingdon Villas, Kensington",AM,2735,1991,520,-1.43,51.497387,-0.197245
+001060,"Torrens Street, Angel",AM,1813,1110,520,-1.35,51.532199,-0.10548
+2001454444,"Gloucester Avenue, Camden Town_OLD",AM,866,172,520,-1.33,,
+022160,"Chelsea Bridge, Pimlico",AM,2006,1324,520,-1.31,51.485821,-0.149004
+200059,"Crisp Road, Hammersmith",AM,3555,2904,520,-1.25,51.488108,-0.226606
+200146,"Newby Place, Poplar",AM,1587,939,520,-1.25,51.508896,-0.012413
+200166,"Southerton Road, Hammersmith",AM,3490,2857,520,-1.22,51.494499,-0.228188
+200184,"Erin Close, Walham Green",AM,3310,2675,520,-1.22,51.479463,-0.195777
+200067,"Princedale Road , Holland Park",AM,2322,1694,520,-1.21,51.506465,-0.208486
+200058,"Northdown Street, King's Cross",AM,2986,2364,520,-1.2,51.531066,-0.11934
+300030,"Thorndike Close, West Chelsea",AM,2584,1962,520,-1.2,51.480898,-0.183853
+001143,"Kensington Church Street, Kensington",AM,3836,3218,520,-1.19,51.503157,-0.191496
+000973,"Bethnal Green Road, Shoreditch",AM,7347,6741,520,-1.17,51.523648,-0.074754
+002635,"Agar Grove, Camden Town",AM,1269,683,520,-1.13,51.542891,-0.132253
+200204,"Northfields, Wandsworth",AM,1109,530,520,-1.11,51.460951,-0.200667
+300076,"Lots Road, West Chelsea",AM,2491,1912,520,-1.11,51.479573,-0.179038
+300002,"Brook Green South, Brook Green",AM,2820,2252,520,-1.09,51.494347,-0.215804
+200040,"Broomhouse Lane, Parsons Green",AM,1283,722,520,-1.08,51.468418,-0.199135
+001136,"London Zoo,  The Regent's Park",AM,1352,798,520,-1.07,51.535836,-0.156285
+001115,"Ilchester Place, Kensington",AM,1167,622,520,-1.05,51.500743,-0.202759
+200025444,"London Fields, Hackney Central_OLD",AM,1186,680,520,-0.97,,
+200161,"Clinton Road, Mile End",AM,2178,1682,520,-0.95,51.525941,-0.036017
+001171,"New Road 1 , Whitechapel",AM,5323,4847,520,-0.92,51.518154,-0.062697
+200060,"Drayton Gardens, West Chelsea",AM,6739,6272,520,-0.9,51.487196,-0.179369
+200082,"St. Mary & St. Michael Church, Stepney",AM,861,393,520,-0.9,51.51417,-0.052099
+200089,"Chrisp Street Market, Poplar",AM,1365,897,520,-0.9,51.5112,-0.014438
+200224,"Colet Gardens, Hammersmith",AM,753,290,520,-0.89,51.491093,-0.216493
+300088,"Queensdale Road, Shepherd's Bush",AM,1352,895,520,-0.88,51.50659,-0.216104
+300067,"Grenfell Road, Avondale",AM,1686,1244,520,-0.85,51.5129,-0.214762
+200171,"Peterborough Road, Sands End",AM,1940,1510,520,-0.83,51.46904,-0.196274
+200031,"East Ferry Road, Cubitt Town",AM,794,406,520,-0.75,51.49447,-0.014409
+001082,"Borough Road, Elephant & Castle",AM,3854,3486,520,-0.71,51.498898,-0.10044
+200200,"Great Suffolk Street, The Borough",AM,3736,3373,520,-0.7,51.501732,-0.100292
+200134444,"Albany Street, The Regent's Park_OLD",AM,423,72,520,-0.68,,
+200251,"Bow Road Station, Bow",AM,3942,3590,520,-0.68,51.527058,-0.025296
+001018,"Phillimore Gardens, Kensington",AM,4277,3938,520,-0.65,51.499606,-0.197574
+200061,"Westfield Southern Terrace ,Shepherd's Bush",AM,1180,843,520,-0.65,51.506256,-0.218337
+200042,"York Hall, Bethnal Green",AM,3269,2936,520,-0.64,51.528936,-0.055894
+300084,"Sirdar Road, Avondale",AM,520,196,520,-0.62,51.510928,-0.214594
+300085,"Freston Road, Avondale",AM,1041,721,520,-0.62,51.512981,-0.219486
+200076,"Westminster Bridge Road, Elephant & Castle",AM,1127,815,520,-0.6,51.498386,-0.107913
+200214,"Woodstock Grove, Shepherd's Bush",AM,4259,3972,520,-0.55,51.504038,-0.2174
+001110,"Palace Gate, Kensington Gardens",AM,3065,2788,520,-0.53,51.502042,-0.1844
+200090,"Pennington Street, Wapping",AM,3568,3290,520,-0.53,51.508622,-0.065006
+001026,"Roscoe Street, St. Luke's",AM,3321,3049,520,-0.52,51.522954,-0.094934
+001087,"Belgrave Road, Victoria",AM,5686,5416,520,-0.52,,
+001146,"Tysoe Street, Clerkenwell",AM,3949,3677,520,-0.52,51.526443,-0.109256
+200083444,"Pritchard's Road, Bethnal Green_OLD",AM,545,278,520,-0.51,,
+001033,"Paddington Street, Marylebone",AM,3679,3420,520,-0.5,51.520583,-0.154701
+001036,"Crawford Street, Marylebone",AM,4473,4259,520,-0.41,51.52026,-0.157183
+002639,"King Edward Walk, Waterloo",AM,1106,900,520,-0.4,51.453118,-0.104955
+003463,"Argyll Road, Kensington",AM,1800,1663,520,-0.26,51.500401,-0.195455
+001108,"North Wharf Road, Paddington",AM,4979,4852,520,-0.24,51.518623,-0.176603
+200050,"Naval Row, Blackwall",AM,1079,993,520,-0.17,51.508981,-0.00699
+200053,"Killick Street, King's Cross",AM,1357,1271,520,-0.17,51.5338,-0.118677
+0011884444,"London Zoo Car Park, The Regent's Park_OLD",AM,100,27,520,-0.14,,
+200056,"Vauxhall Walk, Vauxhall",AM,2069,2003,520,-0.13,51.488124,-0.120903
+0011274444,"Risinghill Street, Angel_OLD",AM,95,43,520,-0.1,,
+001194,"Westminster University, Marylebone",AM,1721,1667,520,-0.1,51.522481,-0.154907
+200092,"Mudchute DLR, Cubitt Town",AM,432,398,520,-0.07,51.490645,-0.014582
+300052,"Parsons Green Station, Parsons Green",AM,5804,5768,520,-0.07,51.475089,-0.201968
+200142,"Hammersmith Road, Hammersmith",AM,5351,5321,520,-0.06,51.493267,-0.21985
+300086,"Fulham Broadway, Walham Green",AM,6645,6630,520,-0.03,51.479932,-0.194116
+001219444,"Lower Marsh, Waterloo_OLD",AM,64,53,520,-0.02,,
+200191444,"Spencer Park, Wandsworth Common_OLD",AM,52,44,520,-0.02,,
+010626,Mechanical Workshop Penton,AM,0,2,520,0.0,,
+003428,"Pancras Road, King's Cross",AM,2145,2164,520,0.04,51.534123,-0.129386
+022168,Mechanical Workshop Clapham,AM,2,25,520,0.04,,
+300201,"Coram Street, Bloomsbury",AM,2662,2690,520,0.05,51.524,-0.126409
+001219,"Lower Marsh, Waterloo",AM,3813,3858,520,0.09,51.500139,-0.113935
+300241444,"Handyside Street, King's Cross_OLD",AM,493,568,520,0.14,,
+001172,"Queen's Gate (South), South Kensington",AM,3449,3539,520,0.17,51.492479,-0.178433
+003433,"Sadlers Sports Centre, Finsbury",AM,5843,5934,520,0.17,51.524868,-0.099489
+300032444,"Victoria & Albert Museum, South Kensington_OLD",AM,20,106,520,0.17,,
+300005,"Ethelburga Estate, Battersea Park",AM,8710,8821,520,0.21,51.477292,-0.164786
+200141444,"Westfield Ariel Way, White City_OLD",AM,614,740,520,0.24,,
+000986,"Finsbury Library , Finsbury",AM,3012,3144,520,0.25,51.526717,-0.104298
+003445,"Shoreditch High Street, Shoreditch",AM,5323,5454,520,0.25,51.526377,-0.07813
+200238,"Westferry DLR, Limehouse",AM,4235,4365,520,0.25,51.509303,-0.025996
+3429444,"Abbey Orchard Street, Westminster_OLD",AM,30,185,520,0.3,,
+001050,"Park Road (Baker Street), The Regent's Park",AM,4975,5144,520,0.33,51.524517,-0.158963
+001059444,"Albert Embankment, Vauxhall_OLD",AM,388,565,520,0.34,,
+001101,"Knightsbridge, Hyde Park",AM,293,493,520,0.38,51.502757,-0.155349
+1020444,"Leonard Circus , Shoreditch_OLD",AM,59,256,520,0.38,,
+003446,"De Vere Gardens, Kensington",AM,2226,2431,520,0.39,51.501737,-0.18498
+300226,"Copper Box Arena, Queen Elizabeth Olympic Park",AM,2014,2233,520,0.42,51.544909,-0.020542
+200189,"Phene Street, Chelsea",AM,3879,4130,520,0.48,51.484984,-0.167919
+003435,"Gloucester Road (Central), South Kensington",AM,1727,2012,520,0.55,51.496462,-0.183289
+001209,"Empire Square, The Borough",AM,5075,5375,520,0.58,51.500823,-0.08974
+001179,"Chelsea Green, Chelsea",AM,2764,3114,520,0.67,51.490664,-0.166485
+300101,"Little Brook Green, Brook Green",AM,1989,2357,520,0.71,51.496664,-0.223868
+200125,"Putney Bridge Station, Fulham",AM,1855,2241,520,0.74,51.468814,-0.210279
+003430,"Central House, Aldgate",AM,4400,4790,520,0.75,51.515231,-0.07015
+000996,"Borough High Street, The Borough",AM,3816,4262,520,0.86,51.500694,-0.094524
+001059,"Albert Embankment, Vauxhall",AM,2376,2825,520,0.86,51.490435,-0.122806
+200222,"Danvers Street, West Chelsea",AM,2564,3022,520,0.88,51.482567,-0.172078
+200172,"Lansdowne Road, Ladbroke Grove",AM,3224,3689,520,0.89,51.507481,-0.205535
+003483,"Fashion Street, Whitechapel",AM,1981,2479,520,0.96,51.51838,-0.073438
+300217,"Here East North, Queen Elizabeth Olympic Park",AM,546,1057,520,0.98,51.548731,-0.022606
+001078,"Lambeth Road, Vauxhall",AM,2979,3526,520,1.05,,
+001088,"Triangle Car Park, Hyde Park",AM,1579,2133,520,1.07,51.506451,-0.170279
+300099,"Adeline Place, Bloomsbury",AM,161,744,520,1.12,51.517632,-0.129985
+200097,"Beryl Road, Hammersmith",AM,3010,3611,520,1.16,51.488144,-0.222456
+022183,"Crinan Street, King's Cross",AM,1124,1734,520,1.17,51.534474,-0.122203
+001083,"Commercial Street, Shoreditch",AM,1936,2590,520,1.26,51.52127,-0.075578
+003440,"Royal Avenue 1, Chelsea",AM,1071,1727,520,1.26,51.489932,-0.162727
+0010684444,"Norton Folgate, Liverpool Street_OLD",AM,139,802,520,1.27,,
+003472,"Colombo Street, Southwark",AM,1202,1875,520,1.29,,
+300219,"Here East South, Queen Elizabeth Olympic Park",AM,305,985,520,1.31,51.546532,-0.020597
+010621,"Upper Grosvenor Street, Mayfair",AM,216,900,520,1.32,51.51013,-0.155757
+001085444,"Old Quebec Street, Marylebone_OLD",AM,870,1566,520,1.34,,
+300233,"Aquatic Centre, Queen Elizabeth Olympic Park",AM,971,1743,520,1.48,51.541482,-0.010437
+001199,"The Tennis Courts, The Regent's Park",AM,1562,2381,520,1.57,51.525367,-0.153463
+003429444,"Abbey Orchard Street, Westminster_OLD",AM,151,966,520,1.57,,
+200136444,"BBC White City, White City_OLD",AM,215,1055,520,1.62,,
+200230444,"Maplin Street, Mile End_OLD",AM,452,1292,520,1.62,,
+300224,"New Spring Gardens Walk, Vauxhall",AM,2117,2959,520,1.62,51.487807,-0.122759
+200233,"South Quay East, Canary Wharf",AM,136,989,520,1.64,51.50196,-0.016251
+010632,"Kensington Town Hall, Kensington",AM,960,1832,520,1.68,51.501945,-0.194392
+001069,"Eaton Square, Belgravia",AM,764,1650,520,1.7,51.496544,-0.150905
+002703,"Fire Brigade Pier, Vauxhall",AM,3007,3983,520,1.88,51.493699,-0.121394
+022164,"Eaton Square (South), Belgravia",AM,1471,2504,520,1.99,51.494561,-0.153933
+200141,"Westfield Ariel Way, White City",AM,2215,3258,520,2.01,51.509158,-0.224103
+003462,"Royal Avenue 2, Chelsea",AM,1978,3035,520,2.03,51.490083,-0.162418
+000976,"Longford Street, The Regent's Park",AM,2192,3253,520,2.04,51.525595,-0.144083
+200010,"Manresa Road, Chelsea",AM,3160,4219,520,2.04,51.486892,-0.170983
+010623,"Greycoat Street , Westminster",AM,1450,2522,520,2.06,51.494591,-0.134234
+001020444,"Leonard Circus , Shoreditch_OLD",AM,323,1422,520,2.11,,
+200138,"Heron Quays DLR, Canary Wharf",AM,131,1251,520,2.15,51.502661,-0.021596
+300021,"Podium, Queen Elizabeth Olympic Park",AM,2213,3347,520,2.18,51.538718,-0.011889
+001025,"Bolsover Street, Fitzrovia",AM,3845,5025,520,2.27,51.523518,-0.143613
+300241,"Handyside Street, King's Cross",AM,4856,6129,520,2.45,51.53724,-0.124807
+001144,"Poured Lines, Bankside",AM,1710,2997,520,2.48,51.506692,-0.103137
+001024,"Park Street, Bankside",AM,751,2053,520,2.5,51.505974,-0.092754
+001180,"Bourne Street, Belgravia",AM,2169,3542,520,2.64,51.490959,-0.153233
+001217,"Serpentine Car Park, Hyde Park",AM,4950,6355,520,2.7,51.505014,-0.17306
+300022,"Evesham Street, Avondale",AM,499,1968,520,2.83,51.511486,-0.21819
+001160,"Craven Street, Strand",AM,7163,8660,520,2.88,51.508103,-0.126021
+000978,"Russell Square Station, Bloomsbury",AM,2813,4343,520,2.94,51.523418,-0.124121
+300018,"Charing Cross Hospital, Hammersmith",AM,3483,5015,520,2.95,51.487285,-0.217995
+000967,"Golden Lane, Barbican",AM,2512,4056,520,2.97,51.521747,-0.094475
+010630,"George Place Mews, Marylebone",AM,2868,4414,520,2.97,51.516892,-0.158249
+001138,"Elizabeth Bridge, Victoria",AM,4860,6455,520,3.07,51.492369,-0.147478
+001009,"Taviton Street, Bloomsbury",AM,3455,5073,520,3.11,51.52505,-0.131161
+001107,"Gloucester Road Station, South Kensington",AM,5705,7370,520,3.2,51.494185,-0.18267
+300234,"Stratford Station, Stratford",AM,2843,4509,520,3.2,51.541793,-0.00481
+001037,"Park Lane , Hyde Park",AM,1175,2871,520,3.26,51.510017,-0.157275
+003425,"Northington Street , Holborn",AM,4598,6417,520,3.5,51.522264,-0.114079
+300221,"Battersea Power Station, Battersea Park",AM,4326,6175,520,3.56,51.483507,-0.147714
+000964,"Bath Street, St. Luke's",AM,6279,8143,520,3.58,51.525893,-0.090847
+000959,"Milroy Walk, South Bank",AM,2932,4839,520,3.67,,
+003482,"Beaumont Street, Marylebone",AM,4012,6015,520,3.85,51.522008,-0.151359
+001231,"Queen's Gate, Kensington Gardens",AM,2322,4348,520,3.9,51.501715,-0.179854
+022163,"Southwark Station 2, Southwark",AM,5192,7246,520,3.95,,
+001022,"Brunswick Square, Bloomsbury",AM,2690,4804,520,4.07,51.523951,-0.122502
+003457,"Rochester Row, Westminster",AM,2861,4981,520,4.08,51.495827,-0.135478
+003461,"Sloane Avenue, Knightsbridge",AM,3475,5595,520,4.08,51.493184,-0.167894
+300075,"Upcerne Road, West Chelsea",AM,1983,4157,520,4.18,51.478169,-0.182435
+001065,"Aldersgate Street, Barbican",AM,7638,9830,520,4.22,51.520841,-0.09734
+001158,"St. Martin's Street, West End",AM,280,2512,520,4.29,,
+001169,"Grosvenor Crescent, Belgravia",AM,581,2829,520,4.32,51.501352,-0.153194
+001141,"Kingsway, Covent Garden",AM,488,2812,520,4.47,51.514409,-0.118478
+003465,"Eccleston Place, Victoria",AM,9723,12091,520,4.55,51.49395,-0.147624
+003500,"Baldwin Street, St. Luke's",AM,3855,6227,520,4.56,51.527025,-0.088542
+003421,"Red Lion Square, Holborn",AM,1628,4008,520,4.58,51.519435,-0.119123
+300093,"Park Lane, Mayfair",AM,447,2835,520,4.59,51.505426,-0.150817
+003450,"Great Titchfield Street, Fitzrovia",AM,3107,5502,520,4.61,51.520253,-0.141327
+300237,"Tate Modern, Bankside",AM,2913,5315,520,4.62,51.506725,-0.098807
+001142,"Tooley Street, Bermondsey",AM,10388,12802,520,4.64,51.503493,-0.07962
+200001,"Limerston Street, West Chelsea",AM,8432,10855,520,4.66,51.485587,-0.18119
+003447,"Gloucester Road (North), Kensington",AM,2480,4930,520,4.71,51.497924,-0.183834
+000961,"Union Street, The Borough",AM,3929,6393,520,4.74,51.503688,-0.098497
+001002,"Holy Trinity Brompton, Knightsbridge",AM,2966,5439,520,4.76,51.497056,-0.168917
+200249,"Queen Mary's, Mile End",AM,2898,5377,520,4.77,51.522507,-0.041378
+001114,"Pont Street, Knightsbridge",AM,2644,5129,520,4.78,51.496886,-0.161203
+001097,"Northumberland Avenue, Strand",AM,2444,4939,520,4.8,51.506767,-0.123702
+003473,"Belgrave Square, Belgravia",AM,1588,4127,520,4.88,51.499412,-0.152317
+002660,"Frith Street, Soho",AM,754,3295,520,4.89,51.513103,-0.131213
+002685,"South Kensington Station, South Kensington",AM,5204,7766,520,4.93,51.494412,-0.173881
+001021,"Bouverie Street, Temple",AM,212,2791,520,4.96,,
+001094,"Wright's Lane, Kensington",AM,4792,7374,520,4.97,51.500397,-0.193068
+001156,"Bedford Way, Bloomsbury",AM,1692,4349,520,5.11,51.523673,-0.128377
+200144,"Sea Containers, South Bank",AM,4443,7105,520,5.12,,
+300083,"Duke Street Hill, London Bridge",AM,13846,16575,520,5.25,51.506304,-0.087262
+003469,"Cadogan Place, Knightsbridge",AM,1660,4455,520,5.38,51.494645,-0.158105
+200210,"Westbridge Road, Battersea",AM,6008,8812,520,5.39,51.477684,-0.170329
+200206,"Chicheley Street, South Bank",AM,7340,10149,520,5.4,51.502698,-0.116747
+003497,"Rathbone Street, Fitzrovia",AM,1731,4574,520,5.47,51.518162,-0.135025
+022182,"South Parade, Chelsea",AM,1717,4583,520,5.51,51.48902,-0.17524
+300243,"Good's Way, King's Cross",AM,3915,6781,520,5.51,51.534667,-0.125078
+200157,"Fournier Street, Whitechapel",AM,1828,4707,520,5.54,51.519362,-0.074431
+001201,"Bank of England Museum, Bank",AM,2428,5384,520,5.68,51.514441,-0.087587
+002681,"Harriet Street, Knightsbridge",AM,1359,4342,520,5.74,51.50058,-0.158837
+200193,"Snowsfields, London Bridge",AM,4254,7271,520,5.8,51.502153,-0.083632
+200036,"Bell Lane, Liverpool Street",AM,3136,6197,520,5.89,51.517475,-0.075855
+001085,"Old Quebec Street, Marylebone",AM,3794,6864,520,5.9,51.514577,-0.158264
+001077,"Royal London Hospital, Whitechapel",AM,8758,11841,520,5.93,51.518675,-0.06111
+002695,"Cadogan Gardens, Chelsea",AM,2749,5858,520,5.98,51.492462,-0.159919
+200005,"New Cavendish Street, Marylebone",AM,2661,5811,520,6.06,51.519167,-0.147983
+001075,"Hyde Park Corner, Hyde Park",AM,4719,7880,520,6.08,51.503117,-0.15352
+001089,"Queen's Gate (Central), South Kensington",AM,3154,6353,520,6.15,51.493967,-0.178732
+001218,"Flood Street, Chelsea",AM,4558,7799,520,6.23,51.488023,-0.166878
+000981,"British Museum, Bloomsbury",AM,2689,5938,520,6.25,51.51908,-0.124678
+001122,"Ashley Place, Victoria",AM,3199,6479,520,6.31,51.49616,-0.140947
+003436,"Derry Street, Kensington",AM,4635,7944,520,6.36,51.501364,-0.191462
+001109,"Wellington Arch, Hyde Park",AM,1741,5056,520,6.38,51.50274,-0.149569
+002669,"Charlotte Street, Fitzrovia",AM,1111,4433,520,6.39,51.51953,-0.135777
+002587,"Wormwood Street, Liverpool Street",AM,18973,22339,520,6.47,51.516154,-0.082422
+001206,"Montpelier Street, Knightsbridge",AM,2892,6383,520,6.71,51.498884,-0.165471
+001090,"Warren Street Station, Euston",AM,6497,9990,520,6.72,51.524438,-0.138019
+300238,"Southwark Street, Bankside",AM,777,4294,520,6.76,51.505409,-0.098341
+300032,"Victoria & Albert Museum, South Kensington",AM,297,3849,520,6.83,51.495898,-0.173009
+001071,"Tower Gardens , Tower",AM,2615,6197,520,6.89,51.509506,-0.075459
+001163,"Wardour Street, Soho",AM,1646,5284,520,7.0,51.512515,-0.133201
+001228,"Southampton Street, Strand",AM,2275,5917,520,7.0,51.510701,-0.121723
+001053,"Clerkenwell Green, Clerkenwell",AM,4581,8248,520,7.05,51.52326,-0.104708
+003432,"Farringdon Lane, Clerkenwell",AM,2024,5690,520,7.05,51.52352,-0.10834
+001032,"New Inn Yard, Shoreditch",AM,3357,7036,520,7.08,51.524526,-0.079248
+300228,"Westferry Circus, Canary Wharf",AM,2649,6352,520,7.12,51.505703,-0.027772
+003464,"Green Street, Mayfair",AM,1960,5712,520,7.22,51.512276,-0.157436
+000975,"Theobald's Road , Holborn",AM,3417,7253,520,7.38,51.520596,-0.116688
+001193,"Kensington Gore, Knightsbridge",AM,272,4159,520,7.47,51.501432,-0.178656
+001164,"Portland Place, Marylebone",AM,4173,8100,520,7.55,51.520715,-0.145211
+200068,"Somerset House, Strand",AM,857,4844,520,7.67,51.509943,-0.117619
+001015,"New Globe Walk, Bankside",AM,1792,5806,520,7.72,51.507385,-0.09644
+001230,"Millennium Hotel, Mayfair",AM,511,4543,520,7.75,51.510919,-0.151126
+001124,"Sumner Place, South Kensington",AM,2128,6211,520,7.85,51.491211,-0.173715
+003494,"Foley Street, Fitzrovia",AM,4188,8268,520,7.85,51.519181,-0.140485
+002683,"Millbank Tower, Pimlico",AM,1444,5565,520,7.92,51.491884,-0.125674
+000988,"Great Russell Street, Bloomsbury",AM,1425,5569,520,7.97,51.517727,-0.127854
+000969,"Gower Place , Euston",AM,2720,6875,520,7.99,51.525227,-0.135188
+300025,"Archbishop's Park, Waterloo",AM,1268,5508,520,8.15,51.498241,-0.117495
+002699,"Snow Hill, Farringdon",AM,3065,7378,520,8.29,51.517334,-0.103604
+003506,"Stanhope Gate, Mayfair",AM,328,4691,520,8.39,51.506864,-0.150666
+001042,"Woodstock Street, Mayfair",AM,573,4966,520,8.45,51.514105,-0.147301
+001040,"West Smithfield Rotunda, Farringdon",AM,5859,10350,520,8.64,51.518218,-0.100791
+003504,"Moor Street, Soho",AM,1667,6184,520,8.69,51.513527,-0.13011
+001126,"North Audley Street, Mayfair",AM,1020,5560,520,8.73,51.512911,-0.153645
+022165,"Fisherman's Walk West, Canary Wharf",AM,472,5025,520,8.76,51.50623,-0.02296
+200183,"Battersea Park Road, Nine Elms",AM,8842,13447,520,8.86,51.479501,-0.14177
+001207,"Tavistock Street, Covent Garden",AM,693,5310,520,8.88,51.511968,-0.120718
+200197,"Barons Court Station, West Kensington",AM,3017,7655,520,8.92,51.490217,-0.215087
+003452,"Panton Street, West End",AM,1152,5799,520,8.94,51.509639,-0.13151
+003493,"South Audley Street, Mayfair",AM,457,5137,520,9.0,51.50923,-0.151289
+001170,"Horseferry Road, Westminster",AM,4003,8775,520,9.18,51.494816,-0.130458
+001177,"Seville Street, Knightsbridge",AM,1439,6234,520,9.22,51.501855,-0.159237
+022158,"Exhibition Road Museums 1, South Kensington",AM,665,5530,520,9.36,51.496468,-0.173796
+003486,"St. Luke's Church, Chelsea",AM,3155,8028,520,9.37,51.489716,-0.170194
+200052,"Exhibition Road Museums 2, South Kensington",AM,690,5583,520,9.41,51.495947,-0.173689
+003455,"Arundel Street, Temple",AM,779,5772,520,9.6,51.511726,-0.113855
+200178,"Buckingham Gate, Westminster",AM,1730,6813,520,9.78,51.498865,-0.137424
+300074,"Newton Street, Covent Garden",AM,812,5920,520,9.82,51.516128,-0.120909
+001192,"Embankment (Savoy), Strand",AM,452,5587,520,9.88,51.509631,-0.119047
+001145,"Bucknall Street, Covent Garden",AM,2252,7395,520,9.89,51.51615,-0.128417
+002662,"Butler Place, Westminster",AM,2094,7242,520,9.9,51.497829,-0.13544
+003458,"Waterloo Place, St. James's",AM,565,5715,520,9.9,51.506633,-0.131773
+200088,"Clarges Street, Mayfair",AM,887,6036,520,9.9,51.507326,-0.145827
+001028,"William IV Street, Strand",AM,4768,9973,520,10.01,51.509462,-0.124749
+001132,"Albert Gate, Hyde Park",AM,3634,8958,520,10.24,51.502953,-0.158456
+001191,"Barbican Centre, Barbican",AM,1049,6411,520,10.31,51.520044,-0.092176
+001152,"Marylebone Lane, Marylebone",AM,1969,7381,520,10.41,51.514759,-0.148105
+300231,"Lambeth Palace Road, Waterloo",AM,4648,10097,520,10.48,51.500089,-0.116628
+200008,"Portman Square, Marylebone",AM,1315,6792,520,10.53,51.516204,-0.155525
+003489,"Broadwick Street, Soho",AM,2597,8079,520,10.54,51.513684,-0.13558
+200074,"Bury Place, Holborn",AM,918,6403,520,10.55,51.51742,-0.123189
+300208,"Lavington Street, Bankside",AM,1423,6964,520,10.66,51.505224,-0.098031
+001123,"Southampton Place, Holborn",AM,1135,6708,520,10.72,51.517606,-0.121328
+000991,"Crosswall, Tower",AM,11577,17174,520,10.76,51.511594,-0.077121
+003420,"Sedding Street, Sloane Square",AM,3858,9461,520,10.78,51.49313,-0.156876
+003456,"Portugal Street, Holborn",AM,118,5729,520,10.79,51.514943,-0.116146
+001045,"Jewry Street, Aldgate",AM,2729,8349,520,10.81,51.513406,-0.076793
+002678,"Farm Street, Mayfair",AM,533,6156,520,10.81,51.509351,-0.147449
+003484,"Houghton Street, Strand",AM,198,5884,520,10.93,51.51362,-0.116764
+001086,"Baker Street, Marylebone",AM,4440,10189,520,11.06,51.518913,-0.156166
+200230,"Maplin Street, Mile End",AM,3305,9130,520,11.2,51.525501,-0.032267
+300242,"Allington Street, Victoria",AM,9755,15586,520,11.21,51.496863,-0.142943
+010627,"Grosvenor Square, Mayfair",AM,2063,7908,520,11.24,51.51217,-0.150481
+000972,"Hampstead Road, Euston",AM,5392,11270,520,11.3,51.525542,-0.138231
+001129,"Sun Street, Liverpool Street",AM,4673,10583,520,11.37,51.520009,-0.083935
+003451,"Golden Square, Soho",AM,1833,7764,520,11.41,51.511897,-0.137043
+200203,"King Edward Street, St Pauls",AM,494,6441,520,11.44,51.51601,-0.0985
+001139,"Carey Street, Holborn",AM,332,6308,520,11.49,51.51501,-0.112753
+001006,"Percy Street, Bloomsbury",AM,1435,7414,520,11.5,51.51863,-0.132676
+000970,"Scala Street, Fitzrovia",AM,1671,7759,520,11.71,51.519914,-0.136039
+003424,"Broadcasting House, Marylebone",AM,1918,8018,520,11.73,51.518117,-0.144228
+001007,"Drury Lane, Covent Garden",AM,2663,8847,520,11.89,51.51477,-0.122219
+001098,"Lower Thames Street, Monument",AM,647,6872,520,11.97,51.509301,-0.084985
+300250,"Temple Gardens, Temple",AM,1486,7715,520,11.98,51.510981,-0.108322
+200136,"BBC White City, White City",AM,2064,8338,520,12.07,51.514767,-0.225786
+003431,"Grafton Street, Mayfair",AM,219,6511,520,12.1,51.509992,-0.143495
+001229,"High Holborn , Covent Garden",AM,2371,8754,520,12.28,51.516398,-0.124257
+003501,"Clifton Street, Shoreditch",AM,639,7124,520,12.47,51.523196,-0.083067
+001153,"Pall Mall East, West End",AM,1641,8145,520,12.51,51.50777,-0.130699
+200048,"Page Street, Westminster",AM,5845,12353,520,12.52,51.493978,-0.127554
+000974,"Guilford Street , Bloomsbury",AM,4382,10895,520,12.53,51.523346,-0.120202
+001034,"Bruton Street, Mayfair",AM,175,6725,520,12.6,51.510736,-0.144165
+001008,"Hatton Wall, Holborn",AM,4454,11019,520,12.63,51.521661,-0.109006
+001202,"Wellington Street , Strand",AM,2225,8849,520,12.74,51.511756,-0.119643
+002649,"Sardinia Street, Holborn",AM,152,6785,520,12.76,51.515208,-0.117863
+001084,"Pindar Street, Liverpool Street",AM,485,7171,520,12.86,51.520955,-0.083493
+001184,"St. Mary Axe, Aldgate",AM,1536,8304,520,13.02,51.514225,-0.08066
+003488,"Charles II Street, West End",AM,650,7436,520,13.05,51.508446,-0.131961
+003437,"Curzon Street, Mayfair",AM,545,7346,520,13.08,51.507069,-0.145904
+300214,"Blackfriars Road, Southwark",AM,2644,9457,520,13.1,,
+300202,"Kings Gate House, Westminster",AM,784,7635,520,13.18,51.497698,-0.137598
+001012,"Christopher Street, Liverpool Street",AM,1309,8367,520,13.57,51.521283,-0.084605
+001225,"George Street, Marylebone",AM,2445,9508,520,13.58,51.517703,-0.154106
+001197,"Sackville Street, Mayfair",AM,597,7722,520,13.7,51.510048,-0.138846
+001068,"Norton Folgate, Liverpool Street",AM,1955,9143,520,13.82,51.521113,-0.078869
+003476,"Hinde Street, Marylebone",AM,2303,9500,520,13.84,51.516814,-0.151926
+000963,"Bankside Mix, Bankside",AM,2751,10012,520,13.96,51.505817,-0.100186
+001159,"Berry Street, Clerkenwell",AM,3106,10391,520,14.01,51.522853,-0.099994
+001061,"Stonecutter Street, Holborn",AM,170,7678,520,14.44,51.515809,-0.10527
+003507,"Store Street, Bloomsbury",AM,2505,10095,520,14.6,51.519572,-0.13214
+200231,"Abingdon Green, Westminster",AM,1401,8991,520,14.6,51.49764,-0.125972
+000995,"Little Argyll Street, West End",AM,2166,9979,520,15.03,51.514499,-0.141423
+200099,"Upper Bank Street, Canary Wharf",AM,1277,9165,520,15.17,51.503083,-0.017676
+001064,"Old Street Station, St. Luke's",AM,5897,13948,520,15.48,51.525615,-0.088532
+200044,"New Fetter Lane, Holborn",AM,1232,9302,520,15.52,51.517428,-0.107987
+003429,"Abbey Orchard Street, Westminster",AM,1770,9846,520,15.53,51.498125,-0.132102
+003499,"Prince Consort Road, Knightsbridge",AM,614,8710,520,15.57,51.499806,-0.176415
+002688,"Clifford Street, Mayfair",AM,298,8402,520,15.58,51.510662,-0.142345
+003480,"Smith Square, Westminster",AM,3241,11440,520,15.77,51.495805,-0.127575
+300249,"Westminster Pier, Westminster",AM,2506,10709,520,15.78,51.501513,-0.123823
+001063,"Wood Street, Guildhall",AM,817,9136,520,16.0,51.517008,-0.093885
+001003,"Chapel Place, Marylebone",AM,886,9226,520,16.04,51.515308,-0.147203
+000971,"Godliman Street, St. Paul's",AM,1146,9551,520,16.16,51.512484,-0.099141
+001044,"The Guildhall, Guildhall",AM,386,8808,520,16.2,51.515735,-0.09308
+200101,"Monument Street, Monument",AM,2443,10873,520,16.21,51.50964,-0.08497
+002691,"Howland Street, Fitzrovia",AM,4280,12881,520,16.54,51.520994,-0.139016
+001020,"Leonard Circus , Shoreditch",AM,3151,11968,520,16.96,51.524696,-0.084439
+001204,"Queen's Gate (North), Kensington",AM,996,9817,520,16.96,51.501026,-0.180246
+000985,"Hatton Garden, Holborn",AM,2996,11963,520,17.24,51.518825,-0.108028
+000968,"Warwick Row, Westminster",AM,5212,14231,520,17.34,51.497998,-0.14296
+200066,"Import Dock, Canary Wharf",AM,991,10064,520,17.45,51.505772,-0.01646
+001062,"Braham Street, Aldgate",AM,5730,15025,520,17.88,51.514233,-0.073537
+002677,"Natural History Museum, South Kensington",AM,1220,10591,520,18.02,51.495592,-0.179077
+300220,"Farringdon Street, Holborn",AM,800,10190,520,18.06,51.516785,-0.104947
+000980,"Malet Street, Bloomsbury",AM,2772,12200,520,18.13,51.52168,-0.130431
+001221,"St. George Street, Mayfair",AM,885,10397,520,18.29,51.51196,-0.142783
+003449,"Breams Buildings, Holborn",AM,760,10278,520,18.3,51.515937,-0.111778
+002666,"Howick Place, Westminster",AM,3948,13651,520,18.66,51.496753,-0.138733
+001211,"Bunhill Row, Moorgate",AM,3485,13214,520,18.71,51.520858,-0.089887
+200096,"Green Park Station, Mayfair",AM,2528,12259,520,18.71,51.506613,-0.142844
+300240,"Lincoln's Inn Fields, Holborn",AM,620,10484,520,18.97,51.516277,-0.118272
+001056,"Finsbury Square , Moorgate",AM,1648,11704,520,19.34,51.520962,-0.085634
+200212,"Blackfriars Station, St. Paul's",AM,7360,17456,520,19.42,51.511934,-0.103078
+200226,"Kingsway Southbound, Strand",AM,372,10601,520,19.67,51.513875,-0.117774
+300222,"Fore Street, Guildhall",AM,1609,11902,520,19.79,51.518093,-0.091401
+200253,"Fore Street Avenue, Guildhall",AM,1129,11694,520,20.32,51.517842,-0.090075
+001151,"Whitehall Place, Strand",AM,4642,15900,520,21.65,51.506543,-0.123179
+001048,"Queen Victoria Street, St. Paul's",AM,1177,12617,520,22.0,51.511961,-0.097441
+001080,"Great Tower Street, Monument",AM,5304,16813,520,22.13,51.510484,-0.082989
+001100,"Strand, Strand",AM,1553,13097,520,22.2,51.512582,-0.115057
+003495,"Wells Street, Fitzrovia",AM,2196,13781,520,22.28,51.517344,-0.138072
+000960,"Hop Exchange, The Borough",AM,5881,18051,520,23.4,51.504627,-0.091773
+200072,"Houndsditch, Aldgate",AM,2364,14621,520,23.57,51.514449,-0.077178
+200202,"Storey's Gate, Westminster",AM,1875,14137,520,23.58,51.500703,-0.129698
+022171,"Red Lion Street, Holborn",AM,2288,14798,520,24.06,51.51824,-0.11655
+022179,"Exhibition Road, Knightsbridge",AM,4616,17748,520,25.25,51.499917,-0.174554
+001043,"Museum of London, Barbican",AM,3167,16354,520,25.36,51.517821,-0.096496
+200163,"Jubilee Plaza, Canary Wharf",AM,1215,14734,520,26.0,51.5034,-0.020242
+200094,"St. Bride Street, Holborn",AM,1200,15127,520,26.78,51.514665,-0.104583
+300096,"Tallis Street, Temple",AM,1835,15827,520,26.91,51.511891,-0.107349
+000997,"Worship Street, Shoreditch",AM,1606,16059,520,27.79,51.521668,-0.079608
+001220,"Imperial College, Knightsbridge",AM,3029,17727,520,28.27,51.499428,-0.179702
+000984,"Finsbury Circus, Liverpool Street",AM,10534,26113,520,29.96,51.517075,-0.086685
+022180,"Cheapside, Bank",AM,3577,21594,520,34.65,51.51397,-0.09294
+001052,"Soho Square , Soho",AM,2397,20670,520,35.14,51.515631,-0.132328
+001161,"Brushfield Street, Liverpool Street",AM,5688,26372,520,39.78,51.518908,-0.079249
+001074,"Newgate Street , St. Paul's",AM,1543,26095,520,47.22,51.515768,-0.099894
+001092,"Moorfields, Moorgate",AM,5884,32156,520,50.52,51.519069,-0.088285
+200128,"Queen Street 2, Bank",AM,4603,32653,520,53.94,51.511246,-0.093051
+000982,"Holborn Circus, Holborn",AM,2559,32119,520,56.85,51.51795,-0.108657
+001067,"St. James's Square, St. James's",AM,3091,36360,520,63.98,51.507424,-0.134621
+000999,"Queen Street 1, Bank",AM,6032,41615,520,68.43,51.511553,-0.09294
+001074,"Newgate Street , St. Paul's",PM,21709,2999,520,-35.98,51.515768,-0.099894
+200128,"Queen Street 2, Bank",PM,23202,5663,520,-33.73,51.511246,-0.093051
+000999,"Queen Street 1, Bank",PM,25531,8750,520,-32.27,51.511553,-0.09294
+022180,"Cheapside, Bank",PM,23373,7118,520,-31.26,51.51397,-0.09294
+001067,"St. James's Square, St. James's",PM,24096,8432,520,-30.12,51.507424,-0.134621
+001092,"Moorfields, Moorgate",PM,22089,6746,520,-29.51,51.519069,-0.088285
+000982,"Holborn Circus, Holborn",PM,18716,4721,520,-26.91,51.51795,-0.108657
+000997,"Worship Street, Shoreditch",PM,15132,2720,520,-23.87,51.521668,-0.079608
+001043,"Museum of London, Barbican",PM,13038,2519,520,-20.23,51.517821,-0.096496
+200044,"New Fetter Lane, Holborn",PM,12695,2399,520,-19.8,51.517428,-0.107987
+022171,"Red Lion Street, Holborn",PM,13868,3831,520,-19.3,51.51824,-0.11655
+300220,"Farringdon Street, Holborn",PM,10779,1363,520,-18.11,51.516785,-0.104947
+001161,"Brushfield Street, Liverpool Street",PM,21257,12121,520,-17.57,51.518908,-0.079249
+200094,"St. Bride Street, Holborn",PM,11870,2855,520,-17.34,51.514665,-0.104583
+001204,"Queen's Gate (North), Kensington",PM,10714,1866,520,-17.02,51.501026,-0.180246
+003495,"Wells Street, Fitzrovia",PM,13449,4663,520,-16.9,51.517344,-0.138072
+000980,"Malet Street, Bloomsbury",PM,14959,6546,520,-16.18,51.52168,-0.130431
+003449,"Breams Buildings, Holborn",PM,10177,1806,520,-16.1,51.515937,-0.111778
+000985,"Hatton Garden, Holborn",PM,12016,3649,520,-16.09,51.518825,-0.108028
+001048,"Queen Victoria Street, St. Paul's",PM,11090,2855,520,-15.84,51.511961,-0.097441
+001100,"Strand, Strand",PM,13652,5569,520,-15.54,51.512582,-0.115057
+002677,"Natural History Museum, South Kensington",PM,10389,2490,520,-15.19,51.495592,-0.179077
+200163,"Jubilee Plaza, Canary Wharf",PM,11010,3185,520,-15.05,51.5034,-0.020242
+001220,"Imperial College, Knightsbridge",PM,13619,5808,520,-15.02,51.499428,-0.179702
+001062,"Braham Street, Aldgate",PM,13519,5849,520,-14.75,51.514233,-0.073537
+300096,"Tallis Street, Temple",PM,9889,2247,520,-14.7,51.511891,-0.107349
+001211,"Bunhill Row, Moorgate",PM,12596,4989,520,-14.63,51.520858,-0.089887
+000984,"Finsbury Circus, Liverpool Street",PM,18816,11930,520,-13.24,51.517075,-0.086685
+300222,"Fore Street, Guildhall",PM,8862,2080,520,-13.04,51.518093,-0.091401
+200202,"Storey's Gate, Westminster",PM,13811,7085,520,-12.93,51.500703,-0.129698
+001056,"Finsbury Square , Moorgate",PM,9455,2923,520,-12.56,51.520962,-0.085634
+200072,"Houndsditch, Aldgate",PM,9216,2739,520,-12.46,51.514449,-0.077178
+200253,"Fore Street Avenue, Guildhall",PM,7910,1527,520,-12.28,51.517842,-0.090075
+200212,"Blackfriars Station, St. Paul's",PM,15099,8768,520,-12.18,51.511934,-0.103078
+001003,"Chapel Place, Marylebone",PM,9740,3547,520,-11.91,51.515308,-0.147203
+300240,"Lincoln's Inn Fields, Holborn",PM,8905,2735,520,-11.87,51.516277,-0.118272
+002691,"Howland Street, Fitzrovia",PM,10741,4622,520,-11.77,51.520994,-0.139016
+000971,"Godliman Street, St. Paul's",PM,9274,3174,520,-11.73,51.512484,-0.099141
+001184,"St. Mary Axe, Aldgate",PM,9438,3357,520,-11.69,51.514225,-0.08066
+003507,"Store Street, Bloomsbury",PM,9298,3260,520,-11.61,51.519572,-0.13214
+200101,"Monument Street, Monument",PM,11886,5935,520,-11.44,51.50964,-0.08497
+001052,"Soho Square , Soho",PM,18671,12744,520,-11.4,51.515631,-0.132328
+001129,"Sun Street, Liverpool Street",PM,11412,5497,520,-11.38,51.520009,-0.083935
+001068,"Norton Folgate, Liverpool Street",PM,8292,2394,520,-11.34,51.521113,-0.078869
+001020,"Leonard Circus , Shoreditch",PM,9317,3455,520,-11.27,51.524696,-0.084439
+001159,"Berry Street, Clerkenwell",PM,9162,3308,520,-11.26,51.522853,-0.099994
+200048,"Page Street, Westminster",PM,9759,3956,520,-11.16,51.493978,-0.127554
+300249,"Westminster Pier, Westminster",PM,14809,9026,520,-11.12,51.501513,-0.123823
+200226,"Kingsway Southbound, Strand",PM,8343,2568,520,-11.11,51.513875,-0.117774
+200203,"King Edward Street, St Pauls",PM,6960,1212,520,-11.05,51.51601,-0.0985
+001080,"Great Tower Street, Monument",PM,14964,9316,520,-10.86,51.510484,-0.082989
+003429,"Abbey Orchard Street, Westminster",PM,7951,2305,520,-10.86,51.498125,-0.132102
+000974,"Guilford Street , Bloomsbury",PM,10423,4873,520,-10.67,51.523346,-0.120202
+002649,"Sardinia Street, Holborn",PM,7937,2427,520,-10.6,51.515208,-0.117863
+001008,"Hatton Wall, Holborn",PM,10960,5490,520,-10.52,51.521661,-0.109006
+200096,"Green Park Station, Mayfair",PM,11870,6463,520,-10.4,51.506613,-0.142844
+001063,"Wood Street, Guildhall",PM,6363,1017,520,-10.28,51.517008,-0.093885
+300202,"Kings Gate House, Westminster",PM,6969,1649,520,-10.23,51.497698,-0.137598
+001044,"The Guildhall, Guildhall",PM,6483,1168,520,-10.22,51.515735,-0.09308
+200099,"Upper Bank Street, Canary Wharf",PM,8987,3704,520,-10.16,51.503083,-0.017676
+200136,"BBC White City, White City",PM,7746,2468,520,-10.15,51.514767,-0.225786
+001034,"Bruton Street, Mayfair",PM,6783,1561,520,-10.04,51.510736,-0.144165
+200066,"Import Dock, Canary Wharf",PM,8813,3590,520,-10.04,51.505772,-0.01646
+001151,"Whitehall Place, Strand",PM,13021,7815,520,-10.01,51.506543,-0.123179
+300231,"Lambeth Palace Road, Waterloo",PM,10438,5291,520,-9.9,51.500089,-0.116628
+000963,"Bankside Mix, Bankside",PM,8494,3434,520,-9.73,51.505817,-0.100186
+001045,"Jewry Street, Aldgate",PM,8276,3242,520,-9.68,51.513406,-0.076793
+200231,"Abingdon Green, Westminster",PM,8388,3369,520,-9.65,51.49764,-0.125972
+300214,"Blackfriars Road, Southwark",PM,8389,3444,520,-9.51,,
+003480,"Smith Square, Westminster",PM,8066,3221,520,-9.32,51.495805,-0.127575
+001225,"George Street, Marylebone",PM,8002,3166,520,-9.3,51.517703,-0.154106
+001139,"Carey Street, Holborn",PM,6584,1759,520,-9.28,51.51501,-0.112753
+002666,"Howick Place, Westminster",PM,10205,5408,520,-9.22,51.496753,-0.138733
+001221,"St. George Street, Mayfair",PM,7422,2690,520,-9.1,51.51196,-0.142783
+000972,"Hampstead Road, Euston",PM,9392,4680,520,-9.06,51.525542,-0.138231
+003456,"Portugal Street, Holborn",PM,6139,1480,520,-8.96,51.514943,-0.116146
+003499,"Prince Consort Road, Knightsbridge",PM,7598,2955,520,-8.93,51.499806,-0.176415
+001086,"Baker Street, Marylebone",PM,7806,3166,520,-8.92,51.518913,-0.156166
+002688,"Clifford Street, Mayfair",PM,6236,1648,520,-8.82,51.510662,-0.142345
+000970,"Scala Street, Fitzrovia",PM,6528,2017,520,-8.68,51.519914,-0.136039
+002683,"Millbank Tower, Pimlico",PM,6321,1828,520,-8.64,51.491884,-0.125674
+001006,"Percy Street, Bloomsbury",PM,8490,4103,520,-8.44,51.51863,-0.132676
+003501,"Clifton Street, Shoreditch",PM,5648,1274,520,-8.41,51.523196,-0.083067
+003488,"Charles II Street, West End",PM,7758,3435,520,-8.31,51.508446,-0.131961
+001197,"Sackville Street, Mayfair",PM,9544,5237,520,-8.28,51.510048,-0.138846
+003494,"Foley Street, Fitzrovia",PM,7961,3656,520,-8.28,51.519181,-0.140485
+001012,"Christopher Street, Liverpool Street",PM,6242,1977,520,-8.2,51.521283,-0.084605
+001193,"Kensington Gore, Knightsbridge",PM,6307,2111,520,-8.07,51.501432,-0.178656
+003484,"Houghton Street, Strand",PM,6653,2464,520,-8.06,51.51362,-0.116764
+003424,"Broadcasting House, Marylebone",PM,8079,3891,520,-8.05,51.518117,-0.144228
+001152,"Marylebone Lane, Marylebone",PM,8489,4326,520,-8.01,51.514759,-0.148105
+300208,"Lavington Street, Bankside",PM,6577,2497,520,-7.85,51.505224,-0.098031
+001061,"Stonecutter Street, Holborn",PM,4595,527,520,-7.82,51.515809,-0.10527
+002699,"Snow Hill, Farringdon",PM,7489,3460,520,-7.75,51.517334,-0.103604
+000975,"Theobald's Road , Holborn",PM,7341,3323,520,-7.73,51.520596,-0.116688
+001201,"Bank of England Museum, Bank",PM,9491,5479,520,-7.72,51.514441,-0.087587
+002662,"Butler Place, Westminster",PM,6238,2286,520,-7.6,51.497829,-0.13544
+003476,"Hinde Street, Marylebone",PM,9319,5365,520,-7.6,51.516814,-0.151926
+001084,"Pindar Street, Liverpool Street",PM,4649,701,520,-7.59,51.520955,-0.083493
+300032,"Victoria & Albert Museum, South Kensington",PM,4879,950,520,-7.56,51.495898,-0.173009
+022179,"Exhibition Road, Knightsbridge",PM,15502,11618,520,-7.47,51.499917,-0.174554
+001170,"Horseferry Road, Westminster",PM,7950,4086,520,-7.43,51.494816,-0.130458
+001098,"Lower Thames Street, Monument",PM,5277,1428,520,-7.4,51.509301,-0.084985
+200008,"Portman Square, Marylebone",PM,6602,2752,520,-7.4,51.516204,-0.155525
+200074,"Bury Place, Holborn",PM,6399,2583,520,-7.34,51.51742,-0.123189
+003486,"St. Luke's Church, Chelsea",PM,6578,2791,520,-7.28,51.489716,-0.170194
+300250,"Temple Gardens, Temple",PM,7343,3625,520,-7.15,51.510981,-0.108322
+000969,"Gower Place , Euston",PM,7215,3571,520,-7.01,51.525227,-0.135188
+003431,"Grafton Street, Mayfair",PM,5004,1362,520,-7.0,51.509992,-0.143495
+003451,"Golden Square, Soho",PM,9317,5689,520,-6.98,51.511897,-0.137043
+001177,"Seville Street, Knightsbridge",PM,7427,3815,520,-6.95,51.501855,-0.159237
+001064,"Old Street Station, St. Luke's",PM,16072,12466,520,-6.93,51.525615,-0.088532
+200052,"Exhibition Road Museums 2, South Kensington",PM,5583,2050,520,-6.79,51.495947,-0.173689
+000968,"Warwick Row, Westminster",PM,12889,9383,520,-6.74,51.497998,-0.14296
+022158,"Exhibition Road Museums 1, South Kensington",PM,6497,3018,520,-6.69,51.496468,-0.173796
+001206,"Montpelier Street, Knightsbridge",PM,8092,4647,520,-6.63,51.498884,-0.165471
+002678,"Farm Street, Mayfair",PM,4765,1332,520,-6.6,51.509351,-0.147449
+001090,"Warren Street Station, Euston",PM,14048,10680,520,-6.48,51.524438,-0.138019
+001015,"New Globe Walk, Bankside",PM,5611,2291,520,-6.38,51.507385,-0.09644
+001132,"Albert Gate, Hyde Park",PM,15660,12362,520,-6.34,51.502953,-0.158456
+001164,"Portland Place, Marylebone",PM,6553,3265,520,-6.32,51.520715,-0.145211
+000995,"Little Argyll Street, West End",PM,15594,12326,520,-6.28,51.514499,-0.141423
+001123,"Southampton Place, Holborn",PM,6756,3496,520,-6.27,51.517606,-0.121328
+001124,"Sumner Place, South Kensington",PM,5209,1985,520,-6.2,51.491211,-0.173715
+200210,"Westbridge Road, Battersea",PM,8287,5085,520,-6.16,51.477684,-0.170329
+001009,"Taviton Street, Bloomsbury",PM,7600,4432,520,-6.09,51.52505,-0.131161
+200178,"Buckingham Gate, Westminster",PM,6627,3469,520,-6.07,51.498865,-0.137424
+002587,"Wormwood Street, Liverpool Street",PM,25134,21982,520,-6.06,51.516154,-0.082422
+003437,"Curzon Street, Mayfair",PM,5601,2468,520,-6.03,51.507069,-0.145904
+001053,"Clerkenwell Green, Clerkenwell",PM,8357,5225,520,-6.02,51.52326,-0.104708
+200249,"Queen Mary's, Mile End",PM,6908,3839,520,-5.9,51.522507,-0.041378
+001040,"West Smithfield Rotunda, Farringdon",PM,9032,5980,520,-5.87,51.518218,-0.100791
+001229,"High Holborn , Covent Garden",PM,8686,5636,520,-5.87,51.516398,-0.124257
+003458,"Waterloo Place, St. James's",PM,7031,3985,520,-5.86,51.506633,-0.131773
+001191,"Barbican Centre, Barbican",PM,6762,3803,520,-5.69,51.520044,-0.092176
+003506,"Stanhope Gate, Mayfair",PM,4259,1299,520,-5.69,51.506864,-0.150666
+001230,"Millennium Hotel, Mayfair",PM,4435,1492,520,-5.66,51.510919,-0.151126
+300025,"Archbishop's Park, Waterloo",PM,4709,1774,520,-5.64,51.498241,-0.117495
+200088,"Clarges Street, Mayfair",PM,4123,1204,520,-5.61,51.507326,-0.145827
+300238,"Southwark Street, Bankside",PM,4929,2067,520,-5.5,51.505409,-0.098341
+001085,"Old Quebec Street, Marylebone",PM,8015,5210,520,-5.39,51.514577,-0.158264
+003432,"Farringdon Lane, Clerkenwell",PM,5865,3092,520,-5.33,51.52352,-0.10834
+300242,"Allington Street, Victoria",PM,14009,11254,520,-5.3,51.496863,-0.142943
+001042,"Woodstock Street, Mayfair",PM,4730,1981,520,-5.29,51.514105,-0.147301
+003489,"Broadwick Street, Soho",PM,9096,6348,520,-5.28,51.513684,-0.13558
+001145,"Bucknall Street, Covent Garden",PM,9976,7237,520,-5.27,51.51615,-0.128417
+000988,"Great Russell Street, Bloomsbury",PM,6164,3429,520,-5.26,51.517727,-0.127854
+003455,"Arundel Street, Temple",PM,5279,2562,520,-5.22,51.511726,-0.113855
+010627,"Grosvenor Square, Mayfair",PM,6818,4103,520,-5.22,51.51217,-0.150481
+000981,"British Museum, Bloomsbury",PM,7315,4630,520,-5.16,51.51908,-0.124678
+003425,"Northington Street , Holborn",PM,7059,4399,520,-5.12,51.522264,-0.114079
+001218,"Flood Street, Chelsea",PM,10646,8010,520,-5.07,51.488023,-0.166878
+001071,"Tower Gardens , Tower",PM,8845,6237,520,-5.02,51.509506,-0.075459
+300228,"Westferry Circus, Canary Wharf",PM,6651,4085,520,-4.93,51.505703,-0.027772
+003464,"Green Street, Mayfair",PM,7445,4888,520,-4.92,51.512276,-0.157436
+001202,"Wellington Street , Strand",PM,10643,8185,520,-4.73,51.511756,-0.119643
+003420,"Sedding Street, Sloane Square",PM,8213,5763,520,-4.71,51.49313,-0.156876
+300074,"Newton Street, Covent Garden",PM,4719,2303,520,-4.65,51.516128,-0.120909
+300237,"Tate Modern, Bankside",PM,6775,4363,520,-4.64,51.506725,-0.098807
+001126,"North Audley Street, Mayfair",PM,6777,4384,520,-4.6,51.512911,-0.153645
+003461,"Sloane Avenue, Knightsbridge",PM,5210,2853,520,-4.53,51.493184,-0.167894
+003447,"Gloucester Road (North), Kensington",PM,5863,3548,520,-4.45,51.497924,-0.183834
+003421,"Red Lion Square, Holborn",PM,4398,2099,520,-4.42,51.519435,-0.119123
+200005,"New Cavendish Street, Marylebone",PM,6373,4084,520,-4.4,51.519167,-0.147983
+022165,"Fisherman's Walk West, Canary Wharf",PM,4773,2494,520,-4.38,51.50623,-0.02296
+003450,"Great Titchfield Street, Fitzrovia",PM,5308,3068,520,-4.31,51.520253,-0.141327
+200206,"Chicheley Street, South Bank",PM,10675,8442,520,-4.29,51.502698,-0.116747
+001075,"Hyde Park Corner, Hyde Park",PM,22022,19834,520,-4.21,51.503117,-0.15352
+001156,"Bedford Way, Bloomsbury",PM,4714,2545,520,-4.17,51.523673,-0.128377
+003497,"Rathbone Street, Fitzrovia",PM,4331,2191,520,-4.12,51.518162,-0.135025
+300241,"Handyside Street, King's Cross",PM,6005,3899,520,-4.05,51.53724,-0.124807
+001192,"Embankment (Savoy), Strand",PM,4395,2312,520,-4.01,51.509631,-0.119047
+002703,"Fire Brigade Pier, Vauxhall",PM,4355,2283,520,-3.98,51.493699,-0.121394
+003482,"Beaumont Street, Marylebone",PM,5641,3620,520,-3.89,51.522008,-0.151359
+001228,"Southampton Street, Strand",PM,8150,6169,520,-3.81,51.510701,-0.121723
+001065,"Aldersgate Street, Barbican",PM,8941,7008,520,-3.72,51.520841,-0.09734
+300075,"Upcerne Road, West Chelsea",PM,3498,1579,520,-3.69,51.478169,-0.182435
+003493,"South Audley Street, Mayfair",PM,3558,1643,520,-3.68,51.50923,-0.151289
+000961,"Union Street, The Borough",PM,5865,3963,520,-3.66,51.503688,-0.098497
+001153,"Pall Mall East, West End",PM,7541,5649,520,-3.64,51.50777,-0.130699
+001101,"Knightsbridge, Hyde Park",PM,2797,913,520,-3.62,51.502757,-0.155349
+001114,"Pont Street, Knightsbridge",PM,5447,3568,520,-3.61,51.496886,-0.161203
+003469,"Cadogan Place, Knightsbridge",PM,4226,2418,520,-3.48,51.494645,-0.158105
+001089,"Queen's Gate (Central), South Kensington",PM,4914,3111,520,-3.47,51.493967,-0.178732
+022182,"South Parade, Chelsea",PM,4050,2255,520,-3.45,51.48902,-0.17524
+001021,"Bouverie Street, Temple",PM,2206,423,520,-3.43,,
+003457,"Rochester Row, Westminster",PM,4925,3140,520,-3.43,51.495827,-0.135478
+002669,"Charlotte Street, Fitzrovia",PM,4626,2872,520,-3.37,51.51953,-0.135777
+200036,"Bell Lane, Liverpool Street",PM,6377,4637,520,-3.35,51.517475,-0.075855
+001032,"New Inn Yard, Shoreditch",PM,6740,5013,520,-3.32,51.524526,-0.079248
+002685,"South Kensington Station, South Kensington",PM,8538,6810,520,-3.32,51.494412,-0.173881
+200144,"Sea Containers, South Bank",PM,6996,5316,520,-3.23,,
+000960,"Hop Exchange, The Borough",PM,17231,15556,520,-3.22,51.504627,-0.091773
+200001,"Limerston Street, West Chelsea",PM,8314,6639,520,-3.22,51.485587,-0.18119
+002681,"Harriet Street, Knightsbridge",PM,4740,3069,520,-3.21,51.50058,-0.158837
+003433,"Sadlers Sports Centre, Finsbury",PM,5632,3966,520,-3.2,51.524868,-0.099489
+200157,"Fournier Street, Whitechapel",PM,6710,5044,520,-3.2,51.519362,-0.074431
+003500,"Baldwin Street, St. Luke's",PM,6030,4388,520,-3.16,51.527025,-0.088542
+000986,"Finsbury Library , Finsbury",PM,3988,2374,520,-3.1,51.526717,-0.104298
+001169,"Grosvenor Crescent, Belgravia",PM,2691,1099,520,-3.06,51.501352,-0.153194
+002695,"Cadogan Gardens, Chelsea",PM,6457,4892,520,-3.01,51.492462,-0.159919
+003452,"Panton Street, West End",PM,7976,6427,520,-2.98,51.509639,-0.13151
+000964,"Bath Street, St. Luke's",PM,9007,7479,520,-2.94,51.525893,-0.090847
+200230,"Maplin Street, Mile End",PM,6696,5177,520,-2.92,51.525501,-0.032267
+001002,"Holy Trinity Brompton, Knightsbridge",PM,4847,3353,520,-2.87,51.497056,-0.168917
+300018,"Charing Cross Hospital, Hammersmith",PM,5410,3937,520,-2.83,51.487285,-0.217995
+200197,"Barons Court Station, West Kensington",PM,5407,3943,520,-2.82,51.490217,-0.215087
+300093,"Park Lane, Mayfair",PM,2844,1418,520,-2.74,51.505426,-0.150817
+001007,"Drury Lane, Covent Garden",PM,10582,9175,520,-2.71,51.51477,-0.122219
+001109,"Wellington Arch, Hyde Park",PM,8013,6608,520,-2.7,51.50274,-0.149569
+000978,"Russell Square Station, Bloomsbury",PM,6226,4841,520,-2.66,51.523418,-0.124121
+010623,"Greycoat Street , Westminster",PM,2932,1595,520,-2.57,51.494591,-0.134234
+001141,"Kingsway, Covent Garden",PM,2257,941,520,-2.53,51.514409,-0.118478
+001207,"Tavistock Street, Covent Garden",PM,6289,5037,520,-2.41,51.511968,-0.120718
+001209,"Empire Square, The Borough",PM,6066,4870,520,-2.3,51.500823,-0.08974
+001231,"Queen's Gate, Kensington Gardens",PM,7978,6794,520,-2.28,51.501715,-0.179854
+003473,"Belgrave Square, Belgravia",PM,3438,2279,520,-2.23,51.499412,-0.152317
+010630,"George Place Mews, Marylebone",PM,3888,2742,520,-2.2,51.516892,-0.158249
+200090,"Pennington Street, Wapping",PM,3378,2253,520,-2.16,51.508622,-0.065006
+001022,"Brunswick Square, Bloomsbury",PM,7184,6088,520,-2.11,51.523951,-0.122502
+300201,"Coram Street, Bloomsbury",PM,3811,2719,520,-2.1,51.524,-0.126409
+001108,"North Wharf Road, Paddington",PM,4919,3840,520,-2.08,51.518623,-0.176603
+200010,"Manresa Road, Chelsea",PM,4018,2941,520,-2.07,51.486892,-0.170983
+000959,"Milroy Walk, South Bank",PM,5015,3952,520,-2.04,,
+001078,"Lambeth Road, Vauxhall",PM,3595,2535,520,-2.04,,
+001122,"Ashley Place, Victoria",PM,5767,4736,520,-1.98,51.49616,-0.140947
+022163,"Southwark Station 2, Southwark",PM,7672,6652,520,-1.96,,
+300022,"Evesham Street, Avondale",PM,2082,1061,520,-1.96,51.511486,-0.21819
+001059,"Albert Embankment, Vauxhall",PM,3366,2417,520,-1.82,51.490435,-0.122806
+001054,"East Road, Hoxton",PM,3506,2568,520,-1.8,51.528673,-0.087459
+022183,"Crinan Street, King's Cross",PM,2717,1795,520,-1.77,51.534474,-0.122203
+200068,"Somerset House, Strand",PM,4754,3849,520,-1.74,51.509943,-0.117619
+300243,"Good's Way, King's Cross",PM,8810,7906,520,-1.74,51.534667,-0.125078
+000976,"Longford Street, The Regent's Park",PM,3010,2155,520,-1.64,51.525595,-0.144083
+001144,"Poured Lines, Bankside",PM,3319,2483,520,-1.61,51.506692,-0.103137
+003465,"Eccleston Place, Victoria",PM,9830,9009,520,-1.58,51.49395,-0.147624
+010632,"Kensington Town Hall, Kensington",PM,2350,1540,520,-1.56,51.501945,-0.194392
+200183,"Battersea Park Road, Nine Elms",PM,13480,12675,520,-1.55,51.479501,-0.14177
+200189,"Phene Street, Chelsea",PM,4297,3496,520,-1.54,51.484984,-0.167919
+000996,"Borough High Street, The Borough",PM,4379,3611,520,-1.48,51.500694,-0.094524
+300005,"Ethelburga Estate, Battersea Park",PM,8424,7654,520,-1.48,51.477292,-0.164786
+001020444,"Leonard Circus , Shoreditch_OLD",PM,1177,412,520,-1.47,,
+001179,"Chelsea Green, Chelsea",PM,3311,2563,520,-1.44,51.490664,-0.166485
+003462,"Royal Avenue 2, Chelsea",PM,3916,3184,520,-1.41,51.490083,-0.162418
+200136444,"BBC White City, White City_OLD",PM,1006,280,520,-1.4,,
+001217,"Serpentine Car Park, Hyde Park",PM,8285,7565,520,-1.38,51.505014,-0.17306
+003429444,"Abbey Orchard Street, Westminster_OLD",PM,964,245,520,-1.38,,
+200138,"Heron Quays DLR, Canary Wharf",PM,1155,435,520,-1.38,51.502661,-0.021596
+001107,"Gloucester Road Station, South Kensington",PM,8097,7412,520,-1.32,51.494185,-0.18267
+300219,"Here East South, Queen Elizabeth Olympic Park",PM,1344,657,520,-1.32,51.546532,-0.020597
+001025,"Bolsover Street, Fitzrovia",PM,5395,4741,520,-1.26,51.523518,-0.143613
+001029,"Windsor Terrace, Hoxton",PM,4843,4214,520,-1.21,51.529154,-0.093421
+000967,"Golden Lane, Barbican",PM,4643,4023,520,-1.19,51.521747,-0.094475
+001085444,"Old Quebec Street, Marylebone_OLD",PM,1730,1118,520,-1.18,,
+003436,"Derry Street, Kensington",PM,10056,9444,520,-1.18,51.501364,-0.191462
+001082,"Borough Road, Elephant & Castle",PM,4166,3574,520,-1.14,51.498898,-0.10044
+001088,"Triangle Car Park, Hyde Park",PM,8291,7715,520,-1.11,51.506451,-0.170279
+200097,"Beryl Road, Hammersmith",PM,3989,3419,520,-1.1,51.488144,-0.222456
+200053,"Killick Street, King's Cross",PM,1621,1067,520,-1.07,51.5338,-0.118677
+003430,"Central House, Aldgate",PM,5651,5102,520,-1.06,51.515231,-0.07015
+200222,"Danvers Street, West Chelsea",PM,2858,2309,520,-1.06,51.482567,-0.172078
+0010684444,"Norton Folgate, Liverpool Street_OLD",PM,715,170,520,-1.05,,
+001138,"Elizabeth Bridge, Victoria",PM,6578,6048,520,-1.02,51.492369,-0.147478
+003440,"Royal Avenue 1, Chelsea",PM,2633,2100,520,-1.02,51.489932,-0.162727
+300217,"Here East North, Queen Elizabeth Olympic Park",PM,1392,876,520,-0.99,51.548731,-0.022606
+001222,"Goswell Road (City Uni), Finsbury",PM,3390,2898,520,-0.95,51.528246,-0.101026
+000991,"Crosswall, Tower",PM,13959,13472,520,-0.94,51.511594,-0.077121
+001024,"Park Street, Bankside",PM,2986,2520,520,-0.9,51.505974,-0.092754
+300099,"Adeline Place, Bloomsbury",PM,936,476,520,-0.88,51.517632,-0.129985
+001026,"Roscoe Street, St. Luke's",PM,3345,2891,520,-0.87,51.522954,-0.094934
+010621,"Upper Grosvenor Street, Mayfair",PM,1239,801,520,-0.84,51.51013,-0.155757
+001216,"Swan Street, The Borough",PM,3720,3290,520,-0.83,51.500296,-0.092762
+001077,"Royal London Hospital, Whitechapel",PM,10979,10550,520,-0.82,51.518675,-0.06111
+001037,"Park Lane , Hyde Park",PM,7959,7543,520,-0.8,51.510017,-0.157275
+002670,"Paddington Green, Paddington",PM,1409,1002,520,-0.78,51.520205,-0.174593
+003448,"Webber Street , Southwark",PM,5006,4607,520,-0.77,51.500693,-0.102091
+200141,"Westfield Ariel Way, White City",PM,3654,3255,520,-0.77,51.509158,-0.224103
+001069,"Eaton Square, Belgravia",PM,1273,878,520,-0.76,51.496544,-0.150905
+001199,"The Tennis Courts, The Regent's Park",PM,3053,2658,520,-0.76,51.525367,-0.153463
+003446,"De Vere Gardens, Kensington",PM,3657,3283,520,-0.72,51.501737,-0.18498
+003435,"Gloucester Road (Central), South Kensington",PM,2886,2517,520,-0.71,51.496462,-0.183289
+001033,"Paddington Street, Marylebone",PM,4796,4445,520,-0.68,51.520583,-0.154701
+001142,"Tooley Street, Bermondsey",PM,13741,13394,520,-0.67,51.503493,-0.07962
+300032444,"Victoria & Albert Museum, South Kensington_OLD",PM,406,90,520,-0.61,,
+001059444,"Albert Embankment, Vauxhall_OLD",PM,609,357,520,-0.48,,
+001083,"Commercial Street, Shoreditch",PM,3469,3221,520,-0.48,51.52127,-0.075578
+001158,"St. Martin's Street, West End",PM,3299,3047,520,-0.48,,
+300021,"Podium, Queen Elizabeth Olympic Park",PM,8302,8053,520,-0.48,51.538718,-0.011889
+001182,"Notting Hill Gate Station, Notting Hill",PM,5803,5565,520,-0.46,51.509353,-0.196422
+022169,"Wren Street, Holborn",PM,4485,4252,520,-0.45,51.524564,-0.116279
+300241444,"Handyside Street, King's Cross_OLD",PM,504,306,520,-0.38,,
+3429444,"Abbey Orchard Street, Westminster_OLD",PM,249,60,520,-0.36,,
+001094,"Wright's Lane, Kensington",PM,6749,6567,520,-0.35,51.500397,-0.193068
+200106,"Spanish Road, Clapham Junction",PM,925,742,520,-0.35,51.459225,-0.180884
+200230444,"Maplin Street, Mile End_OLD",PM,1013,833,520,-0.35,,
+010631,"Holland Park, Kensington",PM,2070,1895,520,-0.34,51.502319,-0.200742
+022161,"Vincent Street, Pimlico",PM,3906,3735,520,-0.33,51.493072,-0.129925
+200233,"South Quay East, Canary Wharf",PM,757,588,520,-0.33,51.50196,-0.016251
+1020444,"Leonard Circus , Shoreditch_OLD",PM,263,95,520,-0.32,,
+200141444,"Westfield Ariel Way, White City_OLD",PM,1023,857,520,-0.32,,
+003472,"Colombo Street, Southwark",PM,1742,1581,520,-0.31,,
+001057,"Hardwick Street, Clerkenwell",PM,2098,1944,520,-0.3,51.527842,-0.108068
+001136,"London Zoo,  The Regent's Park",PM,1917,1777,520,-0.27,51.535836,-0.156285
+200056,"Vauxhall Walk, Vauxhall",PM,2565,2427,520,-0.27,51.488124,-0.120903
+300030,"Thorndike Close, West Chelsea",PM,2341,2207,520,-0.26,51.480898,-0.183853
+300233,"Aquatic Centre, Queen Elizabeth Olympic Park",PM,4279,4156,520,-0.24,51.541482,-0.010437
+001097,"Northumberland Avenue, Strand",PM,5089,4970,520,-0.23,51.506767,-0.123702
+200193,"Snowsfields, London Bridge",PM,7153,7034,520,-0.23,51.502153,-0.083632
+001172,"Queen's Gate (South), South Kensington",PM,4028,3913,520,-0.22,51.492479,-0.178433
+022164,"Eaton Square (South), Belgravia",PM,2327,2212,520,-0.22,51.494561,-0.153933
+200200,"Great Suffolk Street, The Borough",PM,3958,3845,520,-0.22,51.501732,-0.100292
+200067,"Princedale Road , Holland Park",PM,2261,2179,520,-0.16,51.506465,-0.208486
+001018,"Phillimore Gardens, Kensington",PM,5311,5235,520,-0.15,51.499606,-0.197574
+300002,"Brook Green South, Brook Green",PM,2161,2089,520,-0.14,51.494347,-0.215804
+200060,"Drayton Gardens, West Chelsea",PM,7156,7095,520,-0.12,51.487196,-0.179369
+001066,"Calshot Street , King's Cross",PM,1978,1930,520,-0.09,51.53136,-0.117069
+001050,"Park Road (Baker Street), The Regent's Park",PM,6177,6140,520,-0.07,51.524517,-0.158963
+200033,"Philpot Street, Whitechapel",PM,3829,3805,520,-0.05,51.515256,-0.058641
+300072,"Broadley Terrace, Marylebone",PM,1978,1951,520,-0.05,51.524561,-0.165668
+001171,"New Road 1 , Whitechapel",PM,5642,5620,520,-0.04,51.518154,-0.062697
+000994,"Tanner Street, Bermondsey",PM,4794,4780,520,-0.03,51.500647,-0.0786
+022159,"Ebury Bridge, Pimlico",PM,3457,3443,520,-0.03,51.490491,-0.149186
+200076,"Westminster Bridge Road, Elephant & Castle",PM,1096,1079,520,-0.03,51.498386,-0.107913
+200171,"Peterborough Road, Sands End",PM,1477,1462,520,-0.03,51.46904,-0.196274
+003463,"Argyll Road, Kensington",PM,2837,2828,520,-0.02,51.500401,-0.195455
+200108,"Bishop's Bridge Road East, Bayswater",PM,1957,1954,520,-0.01,51.5171,-0.18377
+000992,"St. John Street, Finsbury",PM,2550,2550,520,0.0,51.52836,-0.104724
+001219444,"Lower Marsh, Waterloo_OLD",PM,36,38,520,0.0,,
+022168,Mechanical Workshop Clapham,PM,1,2,520,0.0,,
+300076,"Lots Road, West Chelsea",PM,2378,2376,520,-0.0,51.479573,-0.179038
+200150,"Cantrell Road, Bow",PM,984,988,520,0.01,51.521564,-0.022694
+0011274444,"Risinghill Street, Angel_OLD",PM,49,63,520,0.03,,
+003454,"Denyer Street, Knightsbridge",PM,2627,2648,520,0.04,51.493583,-0.165101
+001091,"St. John's Wood Church, The Regent's Park",PM,2525,2549,520,0.05,51.530529,-0.167515
+001163,"Wardour Street, Soho",PM,7118,7145,520,0.05,51.512515,-0.133201
+200191444,"Spencer Park, Wandsworth Common_OLD",PM,41,65,520,0.05,,
+001058,"Orchard Place, Blackwall Tunnel",PM,3060,3099,520,0.07,51.510212,0.004979
+0011884444,"London Zoo Car Park, The Regent's Park_OLD",PM,37,74,520,0.07,,
+200111,"Abbotsbury Road, Holland Park",PM,1244,1284,520,0.08,51.501391,-0.205991
+001115,"Ilchester Place, Kensington",PM,1207,1256,520,0.09,51.500743,-0.202759
+002701,"Columbia Road, Shoreditch",PM,4603,4651,520,0.09,51.528187,-0.075375
+200092,"Mudchute DLR, Cubitt Town",PM,671,718,520,0.09,51.490645,-0.014582
+200235,"Manbre Road, Hammersmith",PM,1803,1857,520,0.1,51.485743,-0.223616
+001110,"Palace Gate, Kensington Gardens",PM,6807,6882,520,0.14,51.502042,-0.1844
+200125,"Putney Bridge Station, Fulham",PM,2487,2560,520,0.14,51.468814,-0.210279
+003483,"Fashion Street, Whitechapel",PM,2728,2807,520,0.15,51.51838,-0.073438
+010626,Mechanical Workshop Penton,PM,0,95,520,0.18,,
+001196,"Vincent Square, Westminster",PM,1985,2082,520,0.19,51.493985,-0.136928
+002686,"Royal College Street, Camden Town",PM,3154,3253,520,0.19,51.536264,-0.133952
+300101,"Little Brook Green, Brook Green",PM,3164,3264,520,0.19,51.496664,-0.223868
+200015,"Ladbroke Grove Central, Ladbroke Grove",PM,763,869,520,0.2,51.511624,-0.205921
+200028,"Elysium Place, Fulham",PM,1407,1512,520,0.2,51.471079,-0.207842
+200236,"Greenberry Street, St.John's Wood",PM,1232,1342,520,0.21,51.53256,-0.16862
+001180,"Bourne Street, Belgravia",PM,3496,3632,520,0.26,51.490959,-0.153233
+001036,"Crawford Street, Marylebone",PM,5306,5448,520,0.27,51.52026,-0.157183
+300084,"Sirdar Road, Avondale",PM,474,614,520,0.27,51.510928,-0.214594
+002665,"Lord's, St. John's Wood",PM,1166,1315,520,0.29,51.529121,-0.171185
+002687,"Brick Lane Market, Shoreditch",PM,3407,3557,520,0.29,51.522617,-0.071653
+003439,"Tavistock Place, Bloomsbury",PM,3666,3824,520,0.3,51.52625,-0.123509
+300091,"Hortensia Road, West Brompton",PM,3225,3379,520,0.3,51.481765,-0.185273
+200046,"Napier Avenue, Millwall",PM,1071,1237,520,0.32,51.487679,-0.021582
+002585,"Orsett Terrace, Bayswater",PM,855,1025,520,0.33,51.517932,-0.183716
+200172,"Lansdowne Road, Ladbroke Grove",PM,3867,4038,520,0.33,51.507481,-0.205535
+200083444,"Pritchard's Road, Bethnal Green_OLD",PM,175,350,520,0.34,,
+200049,"St. Katharine's Way, Tower",PM,3068,3249,520,0.35,51.505697,-0.070542
+200134444,"Albany Street, The Regent's Park_OLD",PM,344,524,520,0.35,,
+001189,"Long Lane , Bermondsey",PM,3668,3862,520,0.37,51.499075,-0.085666
+200017,"Lancaster Gate , Bayswater",PM,3848,4047,520,0.38,51.511654,-0.179668
+200050,"Naval Row, Blackwall",PM,1670,1881,520,0.41,51.508981,-0.00699
+001046,"Vauxhall Bridge , Pimlico",PM,1791,2013,520,0.43,51.488365,-0.129361
+001010,"Cartwright Gardens , Bloomsbury",PM,4343,4574,520,0.44,51.526357,-0.125979
+000979,"Wenlock Road , Hoxton",PM,4544,4778,520,0.45,51.530991,-0.093903
+003496,"St Mary's Hospital, Paddington",PM,6845,7081,520,0.45,51.518268,-0.171103
+300052,"Parsons Green Station, Parsons Green",PM,5169,5403,520,0.45,51.475089,-0.201968
+300244,"The Metropolitan, Portobello",PM,1235,1479,520,0.47,51.520509,-0.200804
+200122,"Hawley Crescent, Camden Town",PM,2081,2337,520,0.49,51.541007,-0.14326
+200242,"Merchant Street, Bow",PM,1728,2009,520,0.54,51.526578,-0.027581
+200043,"Bishop's Avenue, Fulham",PM,2338,2629,520,0.56,51.473036,-0.214749
+200204,"Northfields, Wandsworth",PM,644,936,520,0.56,51.460951,-0.200667
+001111,"St. Pancras Way, Camden Town",PM,417,712,520,0.57,51.537071,-0.13285
+200078,"Aberfeldy Street, Poplar",PM,1361,1665,520,0.58,51.513548,-0.005659
+300058,"The Vale, Chelsea",PM,3772,4073,520,0.58,51.485121,-0.174971
+001143,"Kensington Church Street, Kensington",PM,3785,4094,520,0.59,51.503157,-0.191496
+200051,"Percival Street, Finsbury",PM,2559,2864,520,0.59,51.526153,-0.102208
+001175,"Mallory Street, Marylebone",PM,1399,1721,520,0.62,51.525051,-0.166304
+200031,"East Ferry Road, Cubitt Town",PM,1105,1427,520,0.62,51.49447,-0.014409
+200070,"Arlington Road, Camden Town",PM,2439,2775,520,0.65,51.539957,-0.145246
+200251,"Bow Road Station, Bow",PM,2938,3280,520,0.66,51.527058,-0.025296
+300033,"Putney Rail Station, Putney",PM,1224,1568,520,0.66,51.460717,-0.216526
+300226,"Copper Box Arena, Queen Elizabeth Olympic Park",PM,2766,3110,520,0.66,51.544909,-0.020542
+001104,"Claremont Square, Angel",PM,2297,2648,520,0.68,,
+002660,"Frith Street, Soho",PM,4891,5242,520,0.68,51.513103,-0.131213
+003485,"Tyers Gate, Bermondsey",PM,3116,3467,520,0.68,51.500889,-0.083159
+001023,"River Street , Clerkenwell",PM,2057,2417,520,0.69,51.529163,-0.10997
+200082,"St. Mary & St. Michael Church, Stepney",PM,668,1029,520,0.69,51.51417,-0.052099
+200102,"Harford Street, Mile End",PM,2646,3007,520,0.69,51.521564,-0.039264
+200019,"Malmesbury Road, Bow",PM,717,1082,520,0.7,51.529452,-0.027616
+200224,"Colet Gardens, Hammersmith",PM,388,762,520,0.72,51.491093,-0.216493
+200254,"Teviot Street, Poplar",PM,464,836,520,0.72,51.518811,-0.011662
+200142,"Hammersmith Road, Hammersmith",PM,5778,6157,520,0.73,51.493267,-0.21985
+300007,"Rifle Place, Avondale",PM,1456,1836,520,0.73,51.509224,-0.216016
+200058,"Northdown Street, King's Cross",PM,2881,3266,520,0.74,51.531066,-0.11934
+300089,"Ormonde Gate, Chelsea",PM,2948,3341,520,0.76,51.487964,-0.161765
+200243,"St. John's Park, Cubitt Town",PM,861,1259,520,0.77,51.496454,-0.009506
+003504,"Moor Street, Soho",PM,9009,9413,520,0.78,51.513527,-0.13011
+2001454444,"Gloucester Avenue, Camden Town_OLD",PM,501,904,520,0.78,,
+300085,"Freston Road, Avondale",PM,1160,1567,520,0.78,51.512981,-0.219486
+200089,"Chrisp Street Market, Poplar",PM,1868,2281,520,0.79,51.5112,-0.014438
+300055,"Stewart's Road, Wandsworth Road",PM,1465,1889,520,0.82,51.473116,-0.137235
+001155,"Regency Street, Westminster",PM,3660,4096,520,0.84,51.49206,-0.132224
+003445,"Shoreditch High Street, Shoreditch",PM,6652,7088,520,0.84,51.526377,-0.07813
+002639,"King Edward Walk, Waterloo",PM,1006,1453,520,0.86,51.453118,-0.104955
+300042,"Upper Richmond Road, Putney",PM,1484,1933,520,0.86,51.459715,-0.212145
+002635,"Agar Grove, Camden Town",PM,830,1282,520,0.87,51.542891,-0.132253
+200216,"Clements Road, Bermondsey",PM,1493,1950,520,0.88,51.4954,-0.061698
+001223,"Buxton Street 1, Shoreditch",PM,1289,1751,520,0.89,51.521776,-0.068856
+200205,"Montserrat Road , Putney",PM,1351,1816,520,0.89,51.463211,-0.21555
+300035,"Carnegie Street, King's Cross",PM,2148,2613,520,0.89,51.535467,-0.116191
+001028,"William IV Street, Strand",PM,8208,8684,520,0.92,51.509462,-0.124749
+003428,"Pancras Road, King's Cross",PM,2131,2610,520,0.92,51.534123,-0.129386
+001210,"Nevern Place, Earl's Court",PM,1459,1945,520,0.93,51.493343,-0.194757
+001112,"Nutford Place, Marylebone",PM,2345,2835,520,0.94,51.516517,-0.164393
+001127,"Risinghill Street, Angel",PM,1175,1663,520,0.94,,
+001219,"Lower Marsh, Waterloo",PM,3919,4413,520,0.95,51.500139,-0.113935
+003441,"Vicarage Gate, Kensington",PM,1857,2354,520,0.96,51.504723,-0.192538
+001146,"Tysoe Street, Clerkenwell",PM,4480,5007,520,1.01,51.526443,-0.109256
+200035,"Walmer Road, Avondale",PM,1078,1619,520,1.04,51.510101,-0.211358
+300057,"Westbourne Park Road, Portobello",PM,1591,2132,520,1.04,51.51787,-0.201005
+200143,"Lancaster Drive, Blackwall",PM,929,1477,520,1.05,51.503143,-0.008428
+200065,"Lansdowne Walk, Ladbroke Grove",PM,714,1273,520,1.07,51.509591,-0.204666
+200057,"Belford House, Haggerston",PM,766,1331,520,1.09,51.536654,-0.07023
+200063,"Mexfield Road, East Putney",PM,688,1255,520,1.09,51.45682,-0.202802
+300098,"Hurlingham Park, Parsons Green",PM,806,1373,520,1.09,51.470131,-0.20464
+001178,"Cleveland Gardens, Bayswater",PM,2206,2776,520,1.1,51.515607,-0.183118
+003498,"Geraldine Street, Elephant & Castle",PM,1886,2457,520,1.1,51.496127,-0.106
+003505,"Marloes Road, Kensington",PM,1316,1894,520,1.11,51.496481,-0.192404
+300224,"New Spring Gardens Walk, Vauxhall",PM,2187,2771,520,1.12,51.487807,-0.122759
+200061,"Westfield Southern Terrace ,Shepherd's Bush",PM,1251,1840,520,1.13,51.506256,-0.218337
+300087,"Imperial Road, Sands End",PM,1917,2506,520,1.13,51.475142,-0.187278
+200040,"Broomhouse Lane, Parsons Green",PM,1266,1866,520,1.15,51.468418,-0.199135
+200177,"Santos Road, Wandsworth",PM,504,1119,520,1.18,51.457059,-0.200806
+200191,"Spencer Park, Wandsworth Common",PM,619,1234,520,1.18,51.45787,-0.174691
+300026,"All Saints' Road, Portobello",PM,1514,2130,520,1.18,51.519042,-0.204764
+200166,"Southerton Road, Hammersmith",PM,3310,3936,520,1.2,51.494499,-0.228188
+200151,"Hoxton Station, Hoxton",PM,4709,5340,520,1.21,51.531091,-0.075901
+001060,"Torrens Street, Angel",PM,1458,2102,520,1.24,51.532199,-0.10548
+001137,"Harper Road, The Borough",PM,2280,2925,520,1.24,51.498597,-0.096191
+200161,"Clinton Road, Mile End",PM,2378,3029,520,1.25,51.525941,-0.036017
+300078,"Oxford Road, Putney",PM,576,1230,520,1.26,51.460792,-0.212607
+001194,"Westminster University, Marylebone",PM,2602,3265,520,1.27,51.522481,-0.154907
+022160,"Chelsea Bridge, Pimlico",PM,1921,2583,520,1.27,51.485821,-0.149004
+200148,"Ansell House, Stepney",PM,4258,4919,520,1.27,51.520019,-0.05438
+300245,"Clapham Road, Lingham Street, Stockwell",PM,1173,1831,520,1.27,51.471433,-0.12367
+200180,"South Park, Sands End",PM,2907,3572,520,1.28,51.467064,-0.193502
+003471,"Chadwell Street, Angel",PM,1900,2571,520,1.29,51.530515,-0.106408
+200025444,"London Fields, Hackney Central_OLD",PM,1074,1746,520,1.29,,
+300088,"Queensdale Road, Shepherd's Bush",PM,1066,1736,520,1.29,51.50659,-0.216104
+001190444,"Kennington Lane Rail Bridge, Vauxhall_OLD",PM,1234,1911,520,1.3,,
+001030,"Lisson Grove, St. John's Wood",PM,1345,2031,520,1.32,51.526448,-0.17219
+300234,"Stratford Station, Stratford",PM,5054,5742,520,1.32,51.541793,-0.00481
+002589,"Pembridge Villas, Notting Hill",PM,1939,2632,520,1.33,51.511084,-0.197524
+200071,"Hoxton Street, Hoxton",PM,2138,2829,520,1.33,51.52959,-0.0801
+003502,"Palissy Street, Shoreditch",PM,2478,3176,520,1.34,51.526293,-0.073955
+200184,"Erin Close, Walham Green",PM,3568,4266,520,1.34,51.479463,-0.195777
+001095,"LSBU (Borough Road), Elephant & Castle",PM,2121,2823,520,1.35,51.498744,-0.103132
+001188,"London Zoo Car Park, The Regent's Park",PM,1719,2422,520,1.35,51.536922,-0.150181
+200012,"Stepney Green Station, Stepney",PM,5954,6658,520,1.35,51.521889,-0.04667
+003470,"Great Percy Street, Clerkenwell",PM,2428,3142,520,1.37,51.528915,-0.11548
+200134,"Albany Street, The Regent's Park",PM,2915,3636,520,1.39,51.528302,-0.144465
+200217,"Disraeli Road, Putney",PM,2005,2727,520,1.39,51.46161,-0.216145
+003442,"Abingdon Villas, Kensington",PM,1969,2699,520,1.4,51.497387,-0.197245
+002636,"Prince Albert Road, The Regent's Park",PM,2767,3502,520,1.41,51.535892,-0.160854
+003487,"Campden Hill Road, Notting Hill",PM,1342,2076,520,1.41,51.506584,-0.199004
+200037,"Rectory Square, Stepney",PM,2059,2790,520,1.41,51.518369,-0.043371
+200146,"Newby Place, Poplar",PM,840,1571,520,1.41,51.508896,-0.012413
+300003,"Eel Brook Common, Walham Green",PM,1761,2495,520,1.41,51.476259,-0.193254
+200192,"Fawcett Close, Battersea",PM,1039,1776,520,1.42,51.469161,-0.174485
+003491,"Princes Square, Bayswater",PM,1876,2620,520,1.43,51.513489,-0.191351
+010625,"Penfold Street, Marylebone",PM,1385,2134,520,1.44,51.522892,-0.171681
+300095,"Michael Road, Walham Green",PM,2324,3073,520,1.44,51.477276,-0.18921
+003444,"Penywern Road, Earl's Court",PM,4021,4778,520,1.46,51.491593,-0.192369
+200170,"Esmond Street, Putney",PM,542,1302,520,1.46,51.462312,-0.211468
+300039,"Wendon Street, Old Ford",PM,1671,2440,520,1.48,51.536039,-0.026262
+200009,"Stebondale Street, Cubitt Town",PM,784,1560,520,1.49,51.489096,-0.009205
+003479,"Old Brompton Road, South Kensington",PM,3644,4432,520,1.52,51.490945,-0.18119
+200187,"Morie Street, Wandsworth",PM,462,1253,520,1.52,51.459953,-0.190184
+200195,"St Martins Close, Camden Town",PM,1335,2125,520,1.52,51.538792,-0.138535
+300012,"Irene Road, Parsons Green",PM,1564,2359,520,1.53,51.473763,-0.19701
+200042,"York Hall, Bethnal Green",PM,2900,3703,520,1.54,51.528936,-0.055894
+022167,"Millharbour, Millwall",PM,621,1425,520,1.55,51.496137,-0.019355
+200002,"Jubilee Street, Stepney",PM,2360,3165,520,1.55,51.515975,-0.053177
+200239,"Old Montague Street, Whitechapel",PM,3300,4107,520,1.55,51.51793,-0.067937
+001154,"Kennington Road, Vauxhall",PM,3105,3921,520,1.57,51.495718,-0.110889
+002641,"New North Road 2, Hoxton",PM,1721,2535,520,1.57,51.53114,-0.086016
+300253,"Bermondsey Station, Bermondsey",PM,3177,4009,520,1.6,51.497995,-0.063471
+001039,"Wapping High Street, Wapping",PM,1462,2301,520,1.61,51.504904,-0.06797
+003468,"Margery Street, Clerkenwell",PM,2319,3155,520,1.61,51.526599,-0.112432
+200168,"Southern Grove, Bow",PM,1271,2116,520,1.63,51.523538,-0.030556
+200186,"Nantes Close, Wandsworth",PM,782,1640,520,1.65,51.46193,-0.180791
+300064,"Ranelagh Gardens, Fulham",PM,1125,1985,520,1.65,51.467601,-0.206827
+300044,"Putney Bridge Road, East Putney",PM,875,1749,520,1.68,51.461999,-0.20624
+200160,"Langdon Park, Poplar",PM,1000,1886,520,1.7,51.51549,-0.013475
+300062,"South Bermondsey Station, Bermondsey",PM,1476,2359,520,1.7,51.488067,-0.057774
+200127,"East India DLR, Blackwall",PM,1764,2652,520,1.71,51.509474,-0.002275
+001208,"Dickens Square, Borough",PM,2020,2929,520,1.75,51.496791,-0.093913
+001038,"Harrington Square 1, Camden Town",PM,3203,4117,520,1.76,51.533019,-0.139174
+001099,"Frampton Street, Paddington",PM,2979,3899,520,1.77,51.523353,-0.175116
+200244,"Hollybush Gardens, Bethnal Green",PM,1331,2256,520,1.78,51.527607,-0.057133
+003459,"Collingham Gardens, Earl's Court",PM,2658,3588,520,1.79,51.491615,-0.186753
+001087,"Belgrave Road, Victoria",PM,5235,6174,520,1.81,,
+002682,"Turquoise Island, Notting Hill",PM,3020,3959,520,1.81,51.514311,-0.200838
+003467,"Dock Street, Wapping",PM,4645,5592,520,1.82,51.509786,-0.068161
+001140,"Grosvenor Road, Pimlico",PM,1756,2716,520,1.85,51.485357,-0.142207
+200218,"Addison Road, Holland Park",PM,1495,2459,520,1.85,51.504199,-0.210941
+001102,"Leman Street, Aldgate",PM,5150,6115,520,1.86,51.512363,-0.069542
+300090,"Blenheim Crescent, Ladbroke Grove",PM,2635,3610,520,1.88,51.515108,-0.208565
+300227,"Timber Lodge, Queen Elizabeth Olympic Park",PM,2380,3359,520,1.88,51.546805,-0.014691
+003481,"Rodney Road , Walworth",PM,2038,3026,520,1.9,51.491484,-0.09022
+001160,"Craven Street, Strand",PM,11207,12202,520,1.91,51.508103,-0.126021
+300046,"Alma Road, Wandsworth",PM,963,1956,520,1.91,51.457991,-0.184806
+300236,"Bevington Road West, North Kensington",PM,2872,3872,520,1.92,51.5212,-0.208888
+022173,"Old Ford Road, Bethnal Green",PM,1523,2529,520,1.93,51.531127,-0.048017
+200145,"Gloucester Avenue, Camden Town",PM,1723,2725,520,1.93,51.537349,-0.147154
+001105,"LMU Commercial Road, Whitechapel",PM,3788,4797,520,1.94,51.514924,-0.066078
+200093,"Thurtle Road, Haggerston",PM,1473,2482,520,1.94,51.534776,-0.071881
+300034,"St. Mark's Road, North Kensington",PM,2046,3065,520,1.96,51.51687,-0.213872
+001113,"Trebovir Road, Earl's Court",PM,2889,3923,520,1.99,51.490853,-0.19617
+022181,"Camley Street, Camden Town",PM,1624,2660,520,1.99,,
+001187,"St. John's Wood Road, St. John's Wood",PM,2056,3094,520,2.0,51.527294,-0.174653
+003422,"Charlbert Street, St. John's Wood",PM,1615,2664,520,2.02,51.5343,-0.168074
+200256,"Sutton Street, Shadwell",PM,3861,4924,520,2.04,51.511066,-0.053558
+200215,"Greyhound Road, Hammersmith",PM,3440,4507,520,2.05,51.486062,-0.214428
+001019,"Ampton Street , Clerkenwell",PM,2586,3657,520,2.06,51.52728,-0.118295
+300077,"Ingrave Street, Clapham Junction",PM,535,1605,520,2.06,51.467454,-0.172293
+300221,"Battersea Power Station, Battersea Park",PM,9478,10551,520,2.06,51.483507,-0.147714
+300232,"Riverlight South, Nine Elms",PM,2269,3345,520,2.07,,
+001116,"Emperor's Gate, South Kensington",PM,3975,5059,520,2.08,51.495362,-0.185296
+200014,"Gunmakers Lane, Old Ford",PM,2485,3572,520,2.09,51.535179,-0.03338
+200250,"Cleveland Way, Stepney",PM,7032,8119,520,2.09,51.520893,-0.051394
+002680,"Harrowby Street, Marylebone",PM,3136,4229,520,2.1,51.517372,-0.164207
+200073,"Cephas Street, Bethnal Green",PM,2736,3826,520,2.1,51.522561,-0.054883
+200135,"Selby Street, Whitechapel",PM,2135,3234,520,2.11,51.521905,-0.063386
+000973,"Bethnal Green Road, Shoreditch",PM,8278,9380,520,2.12,51.523648,-0.074754
+300080,"Culvert Road, Battersea",PM,1142,2244,520,2.12,51.471095,-0.15785
+022172,"Bromley High Street, Bow",PM,1942,3050,520,2.13,51.528828,-0.013258
+300049,"Aylward Street, Stepney",PM,1878,2992,520,2.14,51.51563,-0.049067
+001001,"West Cromwell Road, Earl's Court",PM,2082,3202,520,2.15,51.493724,-0.198286
+200013,"Aston Street, Stepney",PM,2601,3721,520,2.15,51.516,-0.038775
+001173,"Gloucester Terrace, Bayswater",PM,1938,3060,520,2.16,51.517919,-0.188098
+022170,"Kennington Station, Kennington",PM,2514,3636,520,2.16,51.488852,-0.105593
+200158,"Whiston Road, Haggerston",PM,2047,3182,520,2.18,51.534464,-0.076341
+200227,"Westfield Library Corner, Shepherd's Bush",PM,2624,3763,520,2.19,51.506093,-0.224223
+001117,"Lambeth North Station, Waterloo",PM,3440,4586,520,2.2,51.49914,-0.112031
+001120,"Chepstow Villas, Notting Hill",PM,2150,3299,520,2.21,51.512136,-0.201554
+200039,"Sail Street, Vauxhall",PM,2913,4061,520,2.21,51.495656,-0.114605
+200154,"Hansard Mews, Holland Park",PM,2040,3201,520,2.23,51.503802,-0.215808
+001214,"Kensington Olympia Station, Olympia",PM,2166,3330,520,2.24,51.498157,-0.209494
+200091,"Wandsworth Town Station, Wandsworth",PM,2692,3876,520,2.28,51.460864,-0.187427
+200123,"Burdett Road, Mile End",PM,2987,4171,520,2.28,51.516196,-0.029137
+300020,"West Kensington Station, West Kensington",PM,1662,2848,520,2.28,51.49087,-0.206029
+200007,"Holden Street, Battersea",PM,1038,2230,520,2.29,51.46879,-0.15823
+001121,"Lexham Gardens, Kensington",PM,3508,4717,520,2.33,51.495866,-0.191933
+001128,"Westbourne Green, Westbourne",PM,1685,2906,520,2.35,51.522168,-0.192814
+002693,"Shouldham Street, Marylebone",PM,2293,3516,520,2.35,51.51809,-0.163609
+200086,"Ilchester Gardens, Bayswater",PM,3237,4465,520,2.36,51.51244,-0.19096
+002698,"Aberdeen Place, St. John's Wood",PM,2025,3273,520,2.4,51.524826,-0.176268
+200124,"Clarendon Road, Avondale",PM,1006,2256,520,2.4,51.51323,-0.211593
+200047,"Bethnal Green Garden, Bethnal Green",PM,2791,4045,520,2.41,51.52568,-0.055312
+200129,"Charlotte Terrace, Angel",PM,1381,2637,520,2.42,51.536392,-0.112721
+200162,"Watney Market, Stepney",PM,1896,3158,520,2.43,51.514222,-0.055656
+200109,"Alpha Grove, Millwall",PM,1298,2577,520,2.46,51.497304,-0.022793
+200237,"Parson's Green , Parson's Green",PM,4473,5756,520,2.47,51.472817,-0.199783
+200255,"Devons Road, Bow",PM,2341,3624,520,2.47,51.52512,-0.015578
+022175,"Canton Street, Poplar",PM,1589,2877,520,2.48,51.511811,-0.025626
+200118,"Albert Street, Camden Town",PM,1686,2977,520,2.48,51.537706,-0.144801
+300067,"Grenfell Road, Avondale",PM,1343,2631,520,2.48,51.5129,-0.214762
+300239,"Victory Place, Walworth",PM,1500,2787,520,2.48,51.492807,-0.091938
+200054,"Jubilee Crescent, Cubitt Town",PM,1386,2683,520,2.49,51.493381,-0.007542
+200080,"Russell Gardens, Olympia",PM,1369,2663,520,2.49,51.500088,-0.211316
+200004,"Lightermans Road, Millwall",PM,2005,3317,520,2.52,51.499041,-0.020157
+300009,"World's End Place, West Chelsea",PM,3155,4465,520,2.52,51.481805,-0.180274
+200199,"Stanley Grove, Battersea",PM,1756,3077,520,2.54,51.470475,-0.15213
+300069,"Harcourt Terrace, West Brompton",PM,3250,4574,520,2.55,51.487958,-0.187404
+200030,"Driffield Road, Old Ford",PM,2818,4148,520,2.56,51.534137,-0.037366
+001005,"Eversholt Street , Camden Town",PM,2136,3472,520,2.57,51.533005,-0.136792
+200045,"Garnet Street, Shadwell",PM,2258,3602,520,2.58,51.508447,-0.055167
+300100,"Limburg Road, Clapham Junction",PM,1017,2357,520,2.58,51.461923,-0.165297
+300215,"St John's Crescent, Brixton",PM,1085,2424,520,2.58,51.466232,-0.113179
+200069,"Knaresborough Place, Earl's Court",PM,2838,4189,520,2.6,51.493631,-0.190603
+002586,"Cloudesley Road, Angel",PM,2021,3376,520,2.61,,
+001167,"South Wharf Road, Paddington",PM,6043,7403,520,2.62,,
+200018,"Spindrift Avenue, Millwall",PM,1120,2485,520,2.63,51.49109,-0.018716
+001106,"Rampayne Street, Pimlico",PM,3920,5294,520,2.64,51.489975,-0.132845
+003477,"Porchester Place, Paddington",PM,4824,6195,520,2.64,51.514746,-0.165164
+001049,"Finsbury Leisure Centre, St. Luke's",PM,6676,8056,520,2.65,51.526008,-0.096317
+022177,"Christian Street, Whitechapel",PM,3075,4454,520,2.65,51.513074,-0.064094
+200041,"Antill Road, Mile End",PM,1860,3241,520,2.66,51.528224,-0.037471
+200238,"Westferry DLR, Limehouse",PM,4290,5671,520,2.66,51.509303,-0.025996
+001183,"Bramham Gardens, Earl's Court",PM,5295,6690,520,2.68,51.490163,-0.190393
+200220,"Blythe Road West, Shepherd's Bush",PM,1723,3129,520,2.7,51.49968,-0.221791
+300230,"Wynne Road, Stockwell",PM,700,2103,520,2.7,51.469217,-0.112686
+001016,"Hereford Road, Bayswater",PM,2950,4366,520,2.72,51.513735,-0.193487
+200201,"Battersea Church Road, Battersea",PM,3820,5240,520,2.73,51.476964,-0.174347
+200221,"Crabtree Lane, Fulham",PM,2242,3659,520,2.73,51.482944,-0.219346
+300029,"Lee Valley VeloPark, Queen Elizabeth Olympic Park",PM,2123,3546,520,2.74,51.549369,-0.015717
+200003,"Cheshire Street, Bethnal Green",PM,1935,3367,520,2.75,51.52388,-0.065076
+200252,"Bow Church Station, Bow",PM,2882,4314,520,2.75,51.528169,-0.018703
+200114,"Orbel Street, Battersea",PM,2296,3729,520,2.76,51.474535,-0.17021
+003478,"Guildhouse Street, Victoria",PM,2751,4204,520,2.79,,
+200214,"Woodstock Grove, Shepherd's Bush",PM,4155,5604,520,2.79,51.504038,-0.2174
+001150,"Queensway, Kensington Gardens",PM,4725,6184,520,2.81,51.51031,-0.187402
+022174,"Granby Street, Shoreditch",PM,3531,5031,520,2.88,51.525645,-0.069543
+300040,"Ada Street, Hackney Central",PM,3071,4573,520,2.89,51.535716,-0.060291
+300056,"Mile End Stadium, Mile End",PM,2533,4043,520,2.9,51.518541,-0.034903
+200062,"William Morris Way, Sands End",PM,2187,3698,520,2.91,51.468819,-0.184318
+300086,"Fulham Broadway, Walham Green",PM,8012,9523,520,2.91,51.479932,-0.194116
+200022,"Saunders Ness Road, Cubitt Town",PM,2034,3550,520,2.92,51.487129,-0.009001
+200024,"Queensbridge Road, Haggerston",PM,1530,3050,520,2.92,51.53385,-0.06992
+200167,"Twig Folly Bridge, Mile End",PM,3020,4540,520,2.92,51.530326,-0.042744
+200229,"Fulham Park Road, Fulham",PM,1951,3469,520,2.92,51.473471,-0.20782
+300211,"Ossulston Street, Somers Town",PM,5749,7268,520,2.92,51.5293,-0.128279
+001047,"Falkirk Street, Hoxton",PM,2712,4237,520,2.93,51.53095,-0.078505
+300204,"Victoria Rise, Clapham Common",PM,1028,2553,520,2.93,51.461376,-0.147804
+001174,"Alderney Street, Pimlico",PM,4610,6138,520,2.94,51.488057,-0.140741
+001135,"Claverton Street, Pimlico",PM,2263,3799,520,2.95,51.484839,-0.138089
+200219,"Osiers Road, Wandsworth",PM,2283,3825,520,2.97,51.46067,-0.198735
+300060,"Brandon Street, Walworth",PM,2638,4186,520,2.98,51.489102,-0.091548
+200211,"Union Grove, Wandsworth Road",PM,1844,3405,520,3.0,51.472993,-0.133972
+300015,"Binfield Road, Stockwell",PM,4475,6036,520,3.0,51.472509,-0.122831
+300068,"Humbolt Road, Fulham",PM,2682,4255,520,3.02,51.483217,-0.21186
+001134,"Warwick Road, Olympia",PM,3896,5484,520,3.05,51.496712,-0.205284
+200083,"Pritchard's Road, Bethnal Green",PM,3047,4634,520,3.05,51.532091,-0.061419
+200131,"Clarkson Street, Bethnal Green",PM,1481,3069,520,3.05,51.528692,-0.059091
+200174,"Mostyn Grove, Bow",PM,1508,3095,520,3.05,51.530535,-0.025492
+001130,"Grove End Road, St. John's Wood",PM,2540,4138,520,3.07,51.530889,-0.17677
+010628,"Cleaver Street, Kennington",PM,1742,3336,520,3.07,51.488105,-0.110121
+200006,"Hewison Street, Old Ford",PM,2771,4367,520,3.07,51.533283,-0.028155
+200032,"Kennington Oval, Oval",PM,2628,4229,520,3.08,51.483145,-0.113134
+001041,"Westbourne Grove, Bayswater",PM,2354,3962,520,3.09,51.515529,-0.19024
+001227,"Devonshire Terrace, Bayswater",PM,4747,6361,520,3.1,51.51348,-0.17977
+200023,"Heath Road, Battersea",PM,891,2504,520,3.1,51.468669,-0.146544
+200194,"Clarence Walk, Stockwell",PM,1361,2975,520,3.1,51.470732,-0.126994
+300205,"Cromer Street, Bloomsbury",PM,1823,3435,520,3.1,51.528279,-0.119558
+300082,"Bridge Avenue, Hammersmith",PM,5221,6837,520,3.11,51.492084,-0.229116
+200234,"Bancroft Road, Bethnal Green",PM,2352,3972,520,3.12,51.526041,-0.047218
+300028,"Everington Street, Fulham",PM,1765,3387,520,3.12,51.483356,-0.216305
+002633,"Palace Gardens Terrace, Notting Hill",PM,4031,5657,520,3.13,51.508605,-0.193764
+200027,"Ford Road, Old Ford",PM,2561,4194,520,3.14,51.532513,-0.033085
+300083,"Duke Street Hill, London Bridge",PM,15067,16703,520,3.15,51.506304,-0.087262
+200153,"Blythe Road, Olympia",PM,2296,3948,520,3.18,51.496927,-0.2135
+200149,"Watney Street, Shadwell",PM,2972,4636,520,3.2,51.511542,-0.056667
+000989,"Murray Grove , Hoxton",PM,2622,4298,520,3.22,51.53089,-0.089782
+200247,"Globe Town Market, Bethnal Green",PM,3165,4838,520,3.22,51.528869,-0.047548
+300213,"Monier Road, Hackney Wick",PM,3293,4977,520,3.24,51.540311,-0.02163
+200182,"Rainville Road, Hammersmith",PM,1716,3413,520,3.26,51.483732,-0.223852
+001195,"St. George's Square, Pimlico",PM,3801,5499,520,3.27,51.488226,-0.135635
+300019,"Felsham Road, Putney",PM,1761,3463,520,3.27,51.464786,-0.215618
+200208,"Sugden Road, Clapham",PM,1943,3650,520,3.28,51.465123,-0.157788
+200232,"Preston's Road, Cubitt Town",PM,1223,2940,520,3.3,51.499286,-0.009152
+200241,"Bonner Gate, Victoria Park",PM,3778,5495,520,3.3,51.53341,-0.049591
+300004,"Harris Academy, Bermondsey",PM,2061,3783,520,3.31,51.492668,-0.07235
+200176,"Sheepcote Lane, Battersea",PM,1965,3689,520,3.32,51.470538,-0.163041
+002690,"City Road, Angel",PM,2566,4299,520,3.33,51.530344,-0.100168
+022178,"Lindfield Street, Poplar",PM,2801,4531,520,3.33,51.513757,-0.020467
+200147,"Salmon Lane, Limehouse",PM,3021,4766,520,3.36,51.514115,-0.033828
+001224,"Vauxhall Street, Vauxhall",PM,4338,6091,520,3.37,51.486965,-0.116625
+200121,"Shoreditch Court, Haggerston",PM,1758,3509,520,3.37,51.539083,-0.070329
+200113,"Smugglers Way, Wandsworth",PM,2351,4122,520,3.41,51.461083,-0.191722
+300097,"Gwendwr Road, West Kensington",PM,1735,3508,520,3.41,51.491026,-0.209121
+000990,"Cotton Garden Estate, Kennington",PM,1649,3429,520,3.42,51.490757,-0.106323
+200059,"Crisp Road, Hammersmith",PM,3619,5397,520,3.42,51.488108,-0.226606
+000965,"Tachbrook Street, Victoria",PM,3177,4960,520,3.43,51.492111,-0.138364
+001031,"Nesham Street, Wapping",PM,8077,9860,520,3.43,51.507131,-0.06691
+003434,"Sancroft Street, Vauxhall",PM,1320,3107,520,3.44,51.489479,-0.115156
+200112,"Cadogan Close, Victoria Park",PM,2600,4414,520,3.49,51.542118,-0.028941
+300053,"Stephendale Road, Sands End",PM,3310,5127,520,3.49,51.46822,-0.190346
+300200,"East Village, Queen Elizabeth Olympic Park",PM,2924,4737,520,3.49,51.546326,-0.009935
+300037,"Ravenscourt Park Station, Hammersmith",PM,3691,5520,520,3.52,51.494223,-0.236769
+300071,"Elgin Avenue, Maida Hill",PM,2567,4403,520,3.53,51.524309,-0.201234
+300048,"Stainsby Road , Poplar",PM,1980,3821,520,3.54,51.515427,-0.023565
+001148,"Queen Mother Sports Centre, Victoria",PM,3985,5835,520,3.56,51.493573,-0.139956
+200165,"Wellington Row, Bethnal Green",PM,2623,4481,520,3.57,51.528222,-0.069743
+001055,"Wellington Road, St. John's Wood",PM,2459,4324,520,3.59,51.533043,-0.172528
+300092,"Hertford Road, De Beauvoir Town",PM,2756,4636,520,3.62,,
+003427,"Fanshaw Street, Hoxton",PM,4499,6384,520,3.63,51.529537,-0.083353
+002648,"Waterloo Bridge, South Bank",PM,1469,3375,520,3.67,51.505354,-0.113656
+200179,"Silverthorne Road, Battersea",PM,2039,3961,520,3.7,51.472865,-0.148059
+001093,"Kennington Cross, Kennington",PM,5073,7001,520,3.71,51.48894,-0.111435
+300059,"The Blue, Bermondsey",PM,2095,4029,520,3.72,51.492221,-0.062513
+001226,"Macclesfield Rd, St Lukes",PM,4092,6033,520,3.73,51.529423,-0.097122
+300041,"Finnis Street, Bethnal Green",PM,1741,3679,520,3.73,51.524583,-0.058631
+300054,"Chesilton Road, Fulham",PM,2421,4367,520,3.74,51.475698,-0.205876
+300073,"Prince of Wales Drive, Battersea Park",PM,1827,3771,520,3.74,51.475153,-0.159169
+001203,"Eastbourne Mews, Paddington",PM,8176,10144,520,3.78,51.516417,-0.179135
+002667,"Tower Wharf, Bermondsey",PM,3679,5659,520,3.81,51.500845,-0.074704
+001205,"Black Prince Road, Vauxhall",PM,3236,5223,520,3.82,51.490867,-0.116911
+200011,"Furze Green, Bow",PM,3129,5116,520,3.82,51.519265,-0.021345
+200119,"Dorothy Road, Clapham Junction",PM,2701,4692,520,3.83,51.465064,-0.16375
+200156,"Pott Street, Bethnal Green",PM,3053,5045,520,3.83,51.527152,-0.058005
+300070,"Imperial Wharf Station, Sands End",PM,5048,7047,520,3.84,51.474665,-0.183165
+300235,"York Way, Kings Cross",PM,3260,5259,520,3.84,51.541596,-0.125441
+001076,"Walnut Tree Walk, Vauxhall",PM,2818,4821,520,3.85,51.493686,-0.111014
+200173,"Courland Grove, Wandsworth Road",PM,2380,4384,520,3.85,51.472918,-0.132102
+001103,"Gloucester Street, Pimlico",PM,3135,5183,520,3.94,51.490962,-0.139625
+300027,"Mile End Park Leisure Centre, Mile End",PM,2860,4907,520,3.94,51.520597,-0.032566
+300094,"Plough Terrace, Clapham Junction",PM,962,3033,520,3.98,51.462305,-0.175407
+200132,"Gaywood  Street, Elephant & Castle",PM,3151,5228,520,3.99,51.49605,-0.104193
+300036,"Teversham Lane, Stockwell",PM,1464,3551,520,4.01,51.476149,-0.123258
+001200,"Ontario Street, Elephant & Castle",PM,3219,5325,520,4.05,51.49652,-0.101384
+200038,"Ackroyd Drive, Bow",PM,4127,6234,520,4.05,51.520398,-0.026768
+200188,"Neville Gill Close, Wandsworth",PM,1472,3592,520,4.08,51.454752,-0.195197
+300010,"Surrey Lane, Battersea",PM,2767,4889,520,4.08,51.47518,-0.16716
+001166,"Bell Street , Marylebone",PM,3791,5920,520,4.09,51.522029,-0.165842
+003460,"Warwick Square, Pimlico",PM,2495,4635,520,4.12,51.489856,-0.141923
+300206,"Saltoun Road, Brixton",PM,2231,4376,520,4.13,51.460232,-0.115375
+200116,"Vereker Road, West Kensington",PM,3068,5230,520,4.16,,
+300047,"Alfreda Street, Battersea Park",PM,2131,4292,520,4.16,51.47505,-0.150908
+200155,"Gascoyne Road, Victoria Park",PM,2586,4756,520,4.17,51.541515,-0.038557
+200185,"St. John's Road, Clapham Junction",PM,3745,5920,520,4.18,51.462392,-0.168292
+300210,"Halford Road, West Kensington",PM,3591,5777,520,4.2,51.483911,-0.197609
+300011,"Victoria Park Road, Hackney Central",PM,2638,4833,520,4.22,51.536424,-0.054162
+200209,"Shepherd's Bush Road North, Shepherd's Bush",PM,2107,4306,520,4.23,51.501594,-0.222293
+200020,"Shadwell Station, Shadwell",PM,3149,5356,520,4.24,51.511088,-0.057159
+022166,"Albert Gardens, Stepney",PM,2284,4494,520,4.25,51.51328,-0.047784
+200126,"Usk Road, Clapham Junction",PM,1686,3898,520,4.25,51.463489,-0.182126
+300038,"Star Road, West Kensington",PM,1934,4146,520,4.25,51.487244,-0.205279
+300023,"All Saints Church, Portobello",PM,3554,5776,520,4.27,51.51632,-0.202608
+000983,"Euston Road, Euston",PM,2586,4826,520,4.31,51.526236,-0.134407
+200175,"Wandsworth Rd, Isley Court, Wandsworth Road",PM,1939,4182,520,4.31,51.469259,-0.141812
+001213,"Curlew Street, Shad Thames",PM,5602,7881,520,4.38,51.502279,-0.074189
+001096,"Bayswater Road, Hyde Park",PM,5839,8137,520,4.42,51.511933,-0.174411
+200029,"Finlay Street, Fulham",PM,2570,4869,520,4.42,51.476885,-0.215895
+003492,"Putney Pier, Wandsworth",PM,2118,4422,520,4.43,51.466907,-0.216573
+200240,"Ferndale Road, Brixton",PM,4099,6421,520,4.47,51.464019,-0.115781
+002637,"Bermondsey Street, Bermondsey",PM,4692,7022,520,4.48,51.497855,-0.081608
+001131,"Graham Street, Angel",PM,3606,5939,520,4.49,51.532661,-0.099981
+200016,"Castlehaven Road, Camden Town",PM,4680,7025,520,4.51,51.542138,-0.145393
+022176,"Reardon Street, Wapping",PM,1999,4354,520,4.53,51.506946,-0.058681
+200169,"Ashley Crescent, Battersea",PM,3062,5418,520,4.53,51.467185,-0.152248
+001013,"St. Chad's Street, King's Cross",PM,1975,4334,520,4.54,51.530059,-0.120973
+200084,"Doddington Grove, Kennington",PM,2725,5104,520,4.58,51.486929,-0.102996
+001073,"Kennington Road Post Office, Oval",PM,2894,5279,520,4.59,51.484788,-0.110683
+001000,"Vauxhall Cross, Vauxhall",PM,7424,9825,520,4.62,51.485917,-0.124469
+300065,"Clapham Common North Side, Clapham Common",PM,1697,4105,520,4.63,51.461343,-0.159322
+300247,"Cranmer Road, Stockwell",PM,5188,7597,520,4.63,51.479601,-0.111471
+200213,"Durant Street, Bethnal Green",PM,2541,4955,520,4.64,51.528681,-0.06555
+300001,"Sandilands Road, Walham Green",PM,2284,4727,520,4.7,51.473611,-0.191803
+200021,"Hermitage Court, Wapping",PM,2092,4539,520,4.71,51.504719,-0.063531
+200081,"Coomer Place, West Kensington",PM,3972,6438,520,4.74,51.48357,-0.202038
+200120,"Grant Road East, Clapham Junction",PM,3562,6039,520,4.76,51.464894,-0.173029
+200181,"Richmond Way, Shepherd's Bush",PM,2173,4670,520,4.8,51.500353,-0.217515
+001147,"Clifton Road, Maida Vale",PM,2468,5000,520,4.87,51.525575,-0.179592
+001212,"Concert Hall Approach, South Bank",PM,919,3452,520,4.87,51.504841,-0.115153
+000966,"New Kent Road, The Borough",PM,3063,5608,520,4.89,51.494436,-0.092921
+300043,"St. Peter's Terrace, Fulham",PM,3178,5743,520,4.93,51.478939,-0.208485
+300061,"Crimscott Street, Bermondsey",PM,3192,5769,520,4.96,51.495598,-0.078893
+300024,"Dunston Road , Haggerston",PM,3337,5935,520,5.0,51.536585,-0.075885
+001027,"Warwick Avenue Station, Maida Vale",PM,2787,5408,520,5.04,51.523344,-0.183846
+300006,"Clapham South, Clapham South",PM,2601,5235,520,5.07,51.452997,-0.148651
+300229,"Sidney Road, Stockwell",PM,1856,4497,520,5.08,51.469202,-0.119022
+200248,"Pitfield Street Central, Hoxton",PM,2670,5347,520,5.15,51.53213,-0.08299
+200079,"Ram Street, Wandsworth",PM,3260,5957,520,5.19,51.457529,-0.192165
+300079,"London Street, Paddington",PM,10093,12790,520,5.19,51.515117,-0.173712
+300216,"Gas Holders, Battersea Park",PM,5600,8321,520,5.23,51.477966,-0.147857
+300051,"Hibbert Street, Battersea",PM,2728,5486,520,5.3,51.46517,-0.180389
+001157,"Black Lion Gate, Kensington Gardens",PM,11228,14010,520,5.35,51.509908,-0.187842
+001162,"Dorset Square, Marylebone",PM,5166,7949,520,5.35,51.522596,-0.161113
+200077,"Vicarage Crescent, Battersea",PM,3377,6164,520,5.36,51.472876,-0.176267
+200223,"Ashmole Estate, Oval",PM,1823,4608,520,5.36,51.482678,-0.117661
+001051,"Shoreditch Park, Hoxton",PM,3327,6149,520,5.43,51.534042,-0.086379
+001176,"Waterloo Road, South Bank",PM,2352,5176,520,5.43,51.50486,-0.113001
+300013,"Austin Road, Battersea Park",PM,2395,5239,520,5.47,51.474376,-0.155442
+200098,"Aintree Street, Fulham",PM,2742,5593,520,5.48,51.481021,-0.209973
+300045,"Albert Bridge Road, Battersea Park",PM,3225,6078,520,5.49,51.474392,-0.163347
+300209,"Albert Square, Stockwell",PM,3054,5967,520,5.6,51.47659,-0.118256
+001165,"Riverlight North, Nine Elms",PM,4869,7789,520,5.62,51.482362,-0.136123
+200198,"Seymour Place, Marylebone",PM,4054,6981,520,5.63,51.520331,-0.163667
+003490,"Southwick Street, Paddington",PM,3351,6333,520,5.73,51.515953,-0.169249
+300248,"Sopwith Way, Battersea Park",PM,2498,5497,520,5.77,51.481121,-0.149035
+200190,"Queen's Circus, Battersea Park",PM,3827,6868,520,5.85,51.477619,-0.149551
+200159,"Goldsmith's Row, Haggerston",PM,3820,6893,520,5.91,51.531864,-0.066035
+000962,"Stamford Street, South Bank",PM,3923,7065,520,6.04,51.505569,-0.111606
+200196,"Simpson Street, Clapham Junction",PM,3347,6502,520,6.07,51.470847,-0.170703
+300246,"Belvedere Road 2, South Bank",PM,2579,5755,520,6.11,51.50621,-0.114842
+002694,"Clapham Common Station, Clapham Common",PM,5193,8393,520,6.15,51.461388,-0.139221
+200026,"Greenland Road, Camden Town",PM,4618,7816,520,6.15,51.539099,-0.141728
+300031,"Islington Green, Angel",PM,7442,10660,520,6.19,51.536384,-0.102757
+010629,"Rotherhithe Roundabout, Rotherhithe",PM,1803,5029,520,6.2,51.499169,-0.055846
+200207,"Hartington Road, Stockwell",PM,2262,5489,520,6.21,51.47787,-0.126874
+200110,"Bishop's Bridge Road West, Bayswater",PM,5234,8522,520,6.32,51.51616,-0.18697
+200152,"Pitfield Street North,Hoxton",PM,4363,7674,520,6.37,51.53558,-0.08249
+300008,"Normand Park, West Kensington",PM,3379,6705,520,6.4,51.484386,-0.204815
+001017,"Great Dover Street, The Borough",PM,3167,6556,520,6.52,51.497382,-0.089446
+200246,"Eagle Wharf Road, Hoxton",PM,6097,9532,520,6.61,51.53356,-0.09315
+200064,"Regent's Row , Haggerston",PM,5829,9279,520,6.63,51.535678,-0.062546
+001081,"Liverpool Road (N1 Centre), Angel",PM,5187,8707,520,6.77,51.534504,-0.106992
+200115,"Flamborough Street, Limehouse",PM,4896,8448,520,6.83,51.512871,-0.038986
+000998,"Lollard Street, Vauxhall",PM,2948,6522,520,6.87,51.49288,-0.114934
+200105,"Bonny Street, Camden Town",PM,4542,8117,520,6.88,51.541603,-0.138853
+300225,"Normandy Road, Stockwell",PM,2171,5778,520,6.94,51.473874,-0.11258
+200133,"South Lambeth Road, Vauxhall",PM,4676,8305,520,6.98,51.481747,-0.124642
+001070,"Bricklayers Arms, Borough",PM,3753,7388,520,6.99,51.495061,-0.085814
+002679,"George Row, Bermondsey",PM,4025,7668,520,7.01,51.498585,-0.068981
+300063,"Burgess Park Albany Road, Walworth",PM,3806,7452,520,7.01,51.48224,-0.094284
+001118,"Hampton Street, Walworth",PM,3196,6845,520,7.02,51.49217,-0.101536
+003426,"Lansdowne Drive, Hackney Central",PM,1538,5202,520,7.05,51.539834,-0.062806
+300081,"Haggerston Road, Haggerston",PM,3051,6728,520,7.07,51.539328,-0.074284
+200025,"London Fields, Hackney Central",PM,5729,9461,520,7.18,51.54119,-0.058826
+200137,"Caldwell Street, Stockwell",PM,2674,6435,520,7.23,51.477839,-0.116493
+000993,"Drummond Street , Euston",PM,1310,5091,520,7.27,51.527326,-0.136052
+003423,"Maida Vale, Maida Vale",PM,3527,7460,520,7.56,51.529857,-0.183486
+001190,"Kennington Lane Rail Bridge, Vauxhall",PM,5894,10175,520,8.23,51.486343,-0.122492
+300014,"Falcon Road, Clapham Junction",PM,5655,9935,520,8.23,51.466633,-0.169821
+001133,"Baylis Road, Waterloo",PM,9054,13357,520,8.28,51.501444,-0.110699
+001079,"Endsleigh Gardens, Euston",PM,5526,9837,520,8.29,51.526838,-0.130504
+010624,"Strata, Elephant & Castle",PM,5971,10281,520,8.29,51.493146,-0.099828
+200034,"Wapping Lane, Wapping",PM,3787,8148,520,8.39,51.504749,-0.057544
+300207,"Gauden Road, Clapham",PM,3290,7888,520,8.84,51.464995,-0.130908
+300203,"Euston Square Gardens, Euston",PM,2653,7438,520,9.2,51.527068,-0.131861
+300050,"Walworth Square, Walworth",PM,4949,9904,520,9.53,51.491327,-0.096518
+300212,"Birkenhead Street, King's Cross",PM,4109,9283,520,9.95,51.530199,-0.122299
+001186,"Belvedere Road 1, South Bank",PM,4384,9870,520,10.55,51.506133,-0.114686
+001035,"Boston Place, Marylebone",PM,6413,11938,520,10.63,51.522511,-0.162298
+300252,"Canada Water Station, Rotherhithe",PM,3451,9673,520,11.97,51.498439,-0.04915
+001004,"Doric Way , Somers Town",PM,3354,9966,520,12.72,51.528833,-0.13225
+002692,"Waterloo Station 2, Waterloo",PM,3327,18670,520,29.51,51.503919,-0.113426
+001011,"Argyle Street, Kings Cross",PM,8966,30841,520,42.07,51.529416,-0.123944
+002696,"Waterloo Station 1, Waterloo",PM,7954,38791,520,59.3,51.504027,-0.113864
+001072,"Waterloo Station 3, Waterloo",PM,3786,80861,520,148.22,51.503791,-0.112824
