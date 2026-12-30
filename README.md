@@ -1,6 +1,6 @@
-# London's Bike Share: When People Ride and Where Bikes Accumulate
+# London's Bike Share: Where Will the Next Bike Be?
 
-**Every Santander Cycles hire in London from June 2024 to May 2026, 18.1 million journeys, analysed in SQL. How is demand changing, are e-bikes replacing classic bikes, and where do departures most outweigh returns at rush hour?**
+**18.1 million Santander Cycles hires, analysed in SQL and joined to TfL's live feed. Which stations are about to run out of bikes or docks, which van trips would help most, and how many people will ride tomorrow?**
 
 [![tests](https://github.com/obaid-raja/london-cycle-hire/actions/workflows/tests.yml/badge.svg)](https://github.com/obaid-raja/london-cycle-hire/actions/workflows/tests.yml)
 ![SQL](https://img.shields.io/badge/SQL-DuckDB-FFF000?logo=duckdb&logoColor=black)
@@ -8,15 +8,28 @@
 ![Data](https://img.shields.io/badge/Data-TfL_Open_Data-0f9d8a)
 ![Rows](https://img.shields.io/badge/Journeys-18.1_million-7c4dff)
 
-**[Interactive station map](outputs/map.html)** · Select **Download raw file** on GitHub and open the saved HTML file in a browser. The map and rankings work offline. Switch between morning and evening, search for a station or select a circle to see its totals.
+[![Every hire on London's busiest day, moving across the map through the morning peak](docs/replay.gif)](docs/app.png)
 
-[![Morning bike flows across London, with net departures in orange and returns in teal](outputs/figures/station-map.png)](outputs/map.html)
+*Hires on 9 September 2025, the busiest day in the data (about 4% are not drawn because their station has since left TfL's list). Orange stations have lost bikes since midnight; blue stations have gained them.*
 
 ## At a glance
 
-| 18.1m | +0.8% | 15% → 19% | 0.29% |
+| 18.1m | 15% → 19% | 0.071 vs 0.110 | 9.0% vs 15.4% |
 |:---:|:---:|:---:|:---:|
-| hires in two years, 17.96m after cleaning | change in hires from the first year to the second: demand is flat | e-bike share of hires, first year to second; e-bike hires up 25%, classic down 3.5% | largest gap in any month between my count and TfL's official figure |
+| hires in two years, within 0.29% of TfL's own count in every month | e-bike share of hires, first year to second, while total hires stayed flat (+0.8%) | error of the run-empty/run-full risk on a year it had not seen, against a network average (Brier score, lower is better) | average error of the daily demand forecast over 18 unseen months, against the same day last year |
+
+## The app
+
+| Page | What it does |
+|---|---|
+| **Replay a day** | Animates every hire on a typical weekday, a typical weekend day, the busiest day or the wettest weekday, and shows bikes piling up and draining away |
+| **Live network** | Takes TfL's live stock and gives each station's chance of running empty or full in the next 1 to 3 hours, then plans the van trips that help most. Works as a what-if too |
+| **Stations** | When bikes leave and arrive, how many the station needs to hold at each hour, and where its riders go |
+| **Plan a ride** | Classic and e-bike times from real hires, and the chance of finding a bike and a free dock |
+| **Demand** | A seven-day forecast, a weather what-if and the full backtest |
+| **How it works** | Checks, calibration, limits and every SQL query |
+
+Run it with `streamlit run app.py`. If TfL's feed is down, the live page switches to a scenario. A [standalone station map](outputs/map.html) of rush-hour flows also works offline: download it and open it in a browser.
 
 ## The question
 
@@ -49,6 +62,12 @@ Bike share only works if there is a bike at the station when someone wants one, 
 
 Each wet day has equal weight. [Daily weather and hires](outputs/tables/weather.csv) cover all 730 days. Central London weather is a proxy for the network. Temperature, holidays and events may also explain differences, so this comparison cannot establish causation.
 
+**6. History predicts which stations will run out.** For each station, hour and kind of day, I counted how often riders alone would have emptied it from a given number of bikes. Rates learned from the first year held in the second: when the model said about 45%, it happened 44% of the time, and no band was out by more than 2 points. Splitting by season added almost nothing; knowing the station cut the error by 35% against a network average.
+
+**7. An e-bike saves about 3 minutes on a 3 to 4 km trip, and almost nothing under 1 km.** This compares median times on 35,531 routes ridden at least 15 times on each type of bike. Riders choose their bike, so some of the gap may reflect who rides what.
+
+**8. Weather and the calendar predict demand well, if tested fairly.** The forecast's average error was 9.0% over June 2025 to November 2026, against 15.4% for the same day last year and 21.8% for the last four weeks' average. It used only the weather forecast issued the day before, and counts TfL would already have published. It missed the September 2025 Tube strike, which it had no way of knowing about.
+
 ## The SQL
 
 All analysis is in [`sql/`](sql/), run in order by [`run_sql.py`](run_sql.py) on a DuckDB database.
@@ -66,14 +85,33 @@ All analysis is in [`sql/`](sql/), run in order by [`run_sql.py`](run_sql.py) on
 | [09_station_flows.sql](sql/09_station_flows.sql) | Where do bikes accumulate? | UNION ALL of endpoints, peak aggregation, terminal join |
 | [10_weather.sql](sql/10_weather.sql) | How do wet days compare? | Daily join and filtered window average |
 
+The app's tables come from [`sql/app/`](sql/app/), run by [`build_app_data.py`](build_app_data.py): station and route profiles, the replay days (picked by rule, not by eye) and the net change in bikes per station and quarter hour that feeds the risk model.
+
 ## How I built it
+
+```mermaid
+flowchart LR
+    A[48 TfL journey files<br>18.1m hires] --> B[SQL: load, clean,<br>reconcile with TfL]
+    B --> C[Risk of running<br>empty or full]
+    B --> D[Station and<br>route profiles]
+    E[Official daily counts<br>+ weather] --> F[Daily demand<br>forecast]
+    G[TfL live feed] --> H[App]
+    C --> H
+    D --> H
+    F --> H
+    H --> I[Van plan:<br>integer programme]
+```
+
 
 - **Data.** 48 fortnightly journey files from TfL's open data bucket (about 60 MB each as CSV), converted to Parquet on download (about 5 MB each), plus TfL's official daily hire counts from the London Datastore.
 - **Two date formats.** Older files write `14/08/2024 23:59`, newer ones `2026-05-31 23:59`. Both are parsed explicitly, and the pipeline stops if any start date fails.
 - **Reconciled with TfL.** My monthly counts match TfL's official published hire counts within **0.29%** in every month, and within 0.05% in 18 of 24 months.
 - **Cleaning, counted.** 0.83% of hires are excluded, and each rule is logged ([`cleaning_log.csv`](outputs/tables/cleaning_log.csv)): bikes re-docked at the same station within a minute (138,421), hires longer than 24 hours (12,321) and hires with no end station (184).
+- **Risk model** ([`risk.py`](cycles/risk.py)). The share of comparable past days on which arrivals minus departures would have emptied or filled the station. No distribution is assumed.
+- **Van plan** ([`plan.py`](cycles/plan.py)). A mixed-integer programme in SciPy picks the trips that remove the most shortage and overcrowding, within van capacity, a 3 km limit and the number of trips available.
+- **Demand forecast** ([`forecast.py`](cycles/forecast.py)). A regression on log hires, with strikes and closures down-weighted. I settled the design on June 2024 to May 2025, then scored it on later months. Days under 1,000 hires (5 August 2025 and 14 to 16 November 2026) are treated as outages and left out.
 
-**Tools:** SQL (DuckDB), Python, pandas, Matplotlib, pytest, GitHub Actions
+**Tools:** SQL (DuckDB), Python, pandas, NumPy, SciPy (HiGHS), Plotly, Streamlit, Canvas, pytest, GitHub Actions
 
 <details>
 <summary><b>Assumptions and limitations</b></summary>
@@ -81,6 +119,10 @@ All analysis is in [`sql/`](sql/), run in order by [`run_sql.py`](run_sql.py) on
 - **Duration, not distance.** TfL publishes start and end stations and times, not routes, so trip length is measured in minutes.
 - **Hires, not people.** A regular commuter makes hundreds of hires; the data has no rider identifiers.
 - **Re-docks.** A hire under a minute that ends where it started is treated as a bike being re-docked, not a journey. Short hires between two different stations are kept.
+- **Hidden demand.** Nobody can hire from an empty station, so the history understates how many people wanted a bike, and the true risk of running empty is probably higher.
+- **No stock history.** TfL doesn't publish past stock levels, so the risk is tested against rider movements, not against stations recorded as empty.
+- **Van plan.** It ignores traffic, van locations, crew shifts and moves TfL already has under way.
+- **Unusual days.** The live risk uses ordinary weekdays and weekends. Christmas week, strikes and events will differ.
 
 </details>
 
@@ -94,6 +136,8 @@ pip install -r requirements.txt
 python run_sql.py --download      # download two years of TfL files (about 3 GB of CSV, stored as 290 MB of Parquet)
 python -m cycles.context          # optional refresh of bundled station and weather snapshots before rerunning SQL
 python run_sql.py                 # re-run the SQL on files already downloaded
+python build_app_data.py          # rebuild the app's data and models (add --refresh for new weather and dock counts)
+streamlit run app.py              # open the app: its data is in the repo, so this works without the steps above
 pip install pytest && pytest      # tests: date formats, cleaning rules, hourly averages, TfL reconciliation, every query runs
 ```
 
